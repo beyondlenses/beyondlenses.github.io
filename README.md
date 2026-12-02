@@ -3,7 +3,7 @@
 A personal travel photo journal with a world map, dated photo essays, country filters,
 and a keyboard-accessible viewer. Works on desktop and mobile.
 
-The site contains **27 albums across 15 countries**, with **3,041 selected photographs**.
+The site contains **27 albums across 15 countries**, with **3,101 selected photographs**.
 
 | Album | Photographs | Dates | Places |
 | --- | ---: | --- | --- |
@@ -23,7 +23,7 @@ The site contains **27 albums across 15 countries**, with **3,041 selected photo
 | Around Ontario | 133 | 2024-03-24–2025-02-17 | Ontario · Montreal, Quebec |
 | Maharashtra in Monsoon | 277 | 2024-08-24–2024-09-02 | Pune · Panchgani · Mahabaleshwar · Lonavala · Mulshi · Tamhini · Matheran · Mumbai |
 | The quiet of Gros Morne | 80 | 2024-05-24–2024-05-27 | Gros Morne National Park, Newfoundland & Labrador |
-| France, between rain and light | 76 | 2024-04-26–2024-04-27 | Lorraine · Metz · Paris |
+| France, between rain and light | 136 | 2024-04-26–2024-04-28 | Lorraine · Metz · Paris |
 | Spring days in Saarland | 15 | 2024-04-25–2024-04-26 | Dagstuhl · Saarbrücken |
 | Vancouver | 116 | 2024-02-20–2024-02-27 | Vancouver · Bowen Island · Whistler · Deep Cove, British Columbia |
 | Dubai | 94 | 2023-12-28–2023-12-28 | Dubai |

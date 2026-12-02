@@ -2,14 +2,14 @@
   "slug": "france",
   "photoStorage": "r2",
   "title": "France, between rain and light",
-  "subtitle": "A railway arrival in Metz and a long day across Paris, from the Louvre and riverside palaces to the Eiffel Tower and the rain-lit streets of Montmartre.",
+  "subtitle": "A railway arrival in Metz and two days across Paris, from museums and riverfront palaces to Sunday markets, garden paths and the Eiffel Tower after dark.",
   "country": "France",
   "location": "Lorraine · Metz · Paris",
   "category": "From Lorraine to the streets of Paris",
   "order": 9,
   "demo": false,
   "startDate": "2024-04-26",
-  "endDate": "2024-04-27",
+  "endDate": "2024-04-28",
   "showChapterIndex": false,
   "cover": {
     "src": "/photos/france/2024-04-27-louvre-tuileries/louvre-pyramid.webp",
@@ -805,6 +805,634 @@
           "capturedOn": "2024-04-27",
           "location": "Place de Clichy, Paris",
           "wide": true
+        }
+      ]
+    },
+    {
+      "title": "A Sunday morning around Bastille",
+      "date": "2024-04-28",
+      "location": "Bastille · Sunday market, Paris",
+      "paragraphs": [
+        "Shop windows lead to a Sunday market of fruit, cheese, bread, fish and handmade objects."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/antique-shop-window.webp",
+          "alt": "An antique shop window filled with lamps and small objects.",
+          "caption": "An antique shop window filled with lamps and small objects.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/bastille-column.webp",
+          "alt": "The tall green July Column beneath an overcast sky.",
+          "caption": "The tall green July Column beneath an overcast sky.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/a-cafe-beneath-the-trees.webp",
+          "alt": "A Paris cafe beneath leafy street trees.",
+          "caption": "A Paris cafe beneath leafy street trees.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/fruit-at-the-market.webp",
+          "alt": "Colourful fruit displayed beneath a market canopy.",
+          "caption": "Colourful fruit displayed beneath a market canopy.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/cheese-counter.webp",
+          "alt": "A market cheese counter with customers and a vendor.",
+          "caption": "A market cheese counter with customers and a vendor.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/bread-stall.webp",
+          "alt": "Loaves and pastries beneath a market-stall awning.",
+          "caption": "Loaves and pastries beneath a market-stall awning.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/sculptures-at-the-market.webp",
+          "alt": "Wooden sculptures, masks and carved figures at an outdoor market stall.",
+          "caption": "Wooden sculptures, masks and carved figures at an outdoor market stall.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/fish-counter.webp",
+          "alt": "Fish displayed on ice at an open market counter.",
+          "caption": "Fish displayed on ice at an open market counter.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/food-under-the-awning.webp",
+          "alt": "Prepared food and bread displayed beneath a market awning.",
+          "caption": "Prepared food and bread displayed beneath a market awning.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-bastille-sunday-market-paris/clothes-beneath-the-trees.webp",
+          "alt": "Rows of colourful clothing at an outdoor market.",
+          "caption": "Rows of colourful clothing at an outdoor market.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Bastille · Sunday market, Paris"
+        }
+      ]
+    },
+    {
+      "title": "Arcades, trees and rooms of pattern",
+      "date": "2024-04-28",
+      "location": "Place des Vosges, Paris",
+      "paragraphs": [
+        "Brick arcades enclose green lawns and clipped trees; patterned walls and paintings fill the nearby historic rooms."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/france/2024-04-28-place-des-vosges-paris/brick-vaulted-arcade.webp",
+          "alt": "A long brick-vaulted arcade beside cafes and shopfronts.",
+          "caption": "A long brick-vaulted arcade beside cafes and shopfronts.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Place des Vosges, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-place-des-vosges-paris/fountain-and-green-lawns.webp",
+          "alt": "A fountain and clipped shrubs among the lawns of Place des Vosges.",
+          "caption": "A fountain and clipped shrubs among the lawns of Place des Vosges.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Place des Vosges, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-place-des-vosges-paris/statue-among-the-trees.webp",
+          "alt": "A stone statue surrounded by leafy trees and iron railings.",
+          "caption": "A stone statue surrounded by leafy trees and iron railings.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Place des Vosges, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-place-des-vosges-paris/rows-of-trees.webp",
+          "alt": "Rows of pollarded trees beside the paths of a Paris square.",
+          "caption": "Rows of pollarded trees beside the paths of a Paris square.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Place des Vosges, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-place-des-vosges-paris/patterned-historic-room.webp",
+          "alt": "An ornate historic room with patterned walls and a tall window.",
+          "caption": "An ornate historic room with patterned walls and a tall window.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Place des Vosges, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-place-des-vosges-paris/paintings-and-patterns.webp",
+          "alt": "Paintings and wooden furniture against richly patterned walls.",
+          "caption": "Paintings and wooden furniture against richly patterned walls.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Place des Vosges, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-place-des-vosges-paris/a-red-stairwell.webp",
+          "alt": "A curving stairwell beside deep red walls.",
+          "caption": "A curving stairwell beside deep red walls.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Place des Vosges, Paris"
+        }
+      ]
+    },
+    {
+      "title": "Along the Seine to Notre-Dame",
+      "date": "2024-04-28",
+      "location": "Seine · Île de la Cité, Paris",
+      "paragraphs": [
+        "Bookstalls and street performers line the route to Notre-Dame, where restoration work continues around the cathedral."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/a-corner-of-old-paris.webp",
+          "alt": "A narrow old building at a street corner.",
+          "caption": "A narrow old building at a street corner.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/a-bookshop-window.webp",
+          "alt": "Books displayed behind a broad black-framed shop window.",
+          "caption": "Books displayed behind a broad black-framed shop window.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/the-curving-riverbank.webp",
+          "alt": "A stone riverbank curving beside the Seine beneath a blue sky.",
+          "caption": "A stone riverbank curving beside the Seine beneath a blue sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/painted-wall-by-the-river.webp",
+          "alt": "A brightly painted wall beside the river route.",
+          "caption": "A brightly painted wall beside the river route.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/notre-dame-from-the-seine.webp",
+          "alt": "Notre-Dame and restoration cranes seen across the Seine.",
+          "caption": "Notre-Dame and restoration cranes seen across the Seine.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/books-along-the-river.webp",
+          "alt": "Open bookstalls displaying books and prints along the river.",
+          "caption": "Open bookstalls displaying books and prints along the river.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/street-performer.webp",
+          "alt": "A street performer beside the cathedral square.",
+          "caption": "A street performer beside the cathedral square.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/notre-dame-facade.webp",
+          "alt": "The twin towers of Notre-Dame above visitors and construction fencing.",
+          "caption": "The twin towers of Notre-Dame above visitors and construction fencing.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/people-in-the-square.webp",
+          "alt": "People gathered on temporary seating in the cathedral square.",
+          "caption": "People gathered on temporary seating in the cathedral square.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-le-de-la-cit-paris/golden-palace-gates.webp",
+          "alt": "Ornate golden gates and stone buildings on Île de la Cité.",
+          "caption": "Ornate golden gates and stone buildings on Île de la Cité.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Île de la Cité, Paris"
+        }
+      ]
+    },
+    {
+      "title": "Stone courtyards and the Panthéon",
+      "date": "2024-04-28",
+      "location": "Latin Quarter · Panthéon, Paris",
+      "paragraphs": [
+        "Old courtyards, university facades and the Panthéon lead to the pale stone interior of a nearby church."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/france/2024-04-28-latin-quarter-panth-on-paris/a-small-cafe-front.webp",
+          "alt": "A small cafe and shopfront beneath painted walls.",
+          "caption": "A small cafe and shopfront beneath painted walls.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Latin Quarter · Panthéon, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-latin-quarter-panth-on-paris/an-old-stone-courtyard.webp",
+          "alt": "Stone buildings and a cobbled courtyard in the Latin Quarter.",
+          "caption": "Stone buildings and a cobbled courtyard in the Latin Quarter.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Latin Quarter · Panthéon, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-latin-quarter-panth-on-paris/university-facade.webp",
+          "alt": "An ornate university facade with banners above the windows.",
+          "caption": "An ornate university facade with banners above the windows.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Latin Quarter · Panthéon, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-latin-quarter-panth-on-paris/pantheon-columns.webp",
+          "alt": "The columns and pediment of the Panthéon beneath blue sky.",
+          "caption": "The columns and pediment of the Panthéon beneath blue sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Latin Quarter · Panthéon, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-latin-quarter-panth-on-paris/seats-outside-the-library.webp",
+          "alt": "People resting beside a long stone library facade.",
+          "caption": "People resting beside a long stone library facade.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Latin Quarter · Panthéon, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-latin-quarter-panth-on-paris/church-beside-the-pantheon.webp",
+          "alt": "The elaborate facade of a church beside the Panthéon.",
+          "caption": "The elaborate facade of a church beside the Panthéon.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Latin Quarter · Panthéon, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-latin-quarter-panth-on-paris/light-in-the-church.webp",
+          "alt": "Pale stone arches and columns inside a sunlit church.",
+          "caption": "Pale stone arches and columns inside a sunlit church.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Latin Quarter · Panthéon, Paris"
+        }
+      ]
+    },
+    {
+      "title": "Small sails in the gardens",
+      "date": "2024-04-28",
+      "location": "Luxembourg Gardens, Paris",
+      "paragraphs": [
+        "Model boats cross the pond while visitors follow the paths between clipped trees, fountains and statues."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/france/2024-04-28-luxembourg-gardens-paris/small-sails-on-the-pond.webp",
+          "alt": "Small model sailing boats and ducks on a garden pond.",
+          "caption": "Small model sailing boats and ducks on a garden pond.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Luxembourg Gardens, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-luxembourg-gardens-paris/launching-a-model-boat.webp",
+          "alt": "A child pushing a model sailing boat from the edge of the pond.",
+          "caption": "A child pushing a model sailing boat from the edge of the pond.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Luxembourg Gardens, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-luxembourg-gardens-paris/palace-and-garden-square.webp",
+          "alt": "Visitors beside the pond with the Luxembourg Palace beyond.",
+          "caption": "Visitors beside the pond with the Luxembourg Palace beyond.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Luxembourg Gardens, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-luxembourg-gardens-paris/avenue-of-clipped-trees.webp",
+          "alt": "An avenue of tall, neatly clipped trees in the gardens.",
+          "caption": "An avenue of tall, neatly clipped trees in the gardens.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Luxembourg Gardens, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-luxembourg-gardens-paris/garden-fountain.webp",
+          "alt": "Water spraying around a bronze fountain figure.",
+          "caption": "Water spraying around a bronze fountain figure.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Luxembourg Gardens, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-luxembourg-gardens-paris/statue-beneath-red-leaves.webp",
+          "alt": "A stone statue beneath a tree with red leaves.",
+          "caption": "A stone statue beneath a tree with red leaves.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Luxembourg Gardens, Paris"
+        }
+      ]
+    },
+    {
+      "title": "Church colours and bookshop streets",
+      "date": "2024-04-28",
+      "location": "Saint-Sulpice · Saint-Germain · Latin Quarter, Paris",
+      "paragraphs": [
+        "Fountains and colourful church vaults give way to small stalls, mint-green scooters and the bookshops near the river."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/france/2024-04-28-saint-sulpice-saint-germain-latin-quarter-paris/saint-sulpice-and-fountain.webp",
+          "alt": "A fountain before the twin towers of Saint-Sulpice.",
+          "caption": "A fountain before the twin towers of Saint-Sulpice.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Saint-Sulpice · Saint-Germain · Latin Quarter, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-saint-sulpice-saint-germain-latin-quarter-paris/colourful-sweet-stall.webp",
+          "alt": "A brightly coloured stall selling sweets beside a church.",
+          "caption": "A brightly coloured stall selling sweets beside a church.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Saint-Sulpice · Saint-Germain · Latin Quarter, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-saint-sulpice-saint-germain-latin-quarter-paris/small-street-stalls.webp",
+          "alt": "Small green stalls displaying textiles and handmade goods.",
+          "caption": "Small green stalls displaying textiles and handmade goods.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Saint-Sulpice · Saint-Germain · Latin Quarter, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-saint-sulpice-saint-germain-latin-quarter-paris/blue-and-gold-church-vaults.webp",
+          "alt": "Blue and gold vaults above columns inside a church.",
+          "caption": "Blue and gold vaults above columns inside a church.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Saint-Sulpice · Saint-Germain · Latin Quarter, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-saint-sulpice-saint-germain-latin-quarter-paris/mint-green-scooters.webp",
+          "alt": "Mint-green scooters parked along a Paris street.",
+          "caption": "Mint-green scooters parked along a Paris street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Saint-Sulpice · Saint-Germain · Latin Quarter, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-saint-sulpice-saint-germain-latin-quarter-paris/shakespeare-and-company.webp",
+          "alt": "People outside the green Shakespeare and Company bookshop.",
+          "caption": "People outside the green Shakespeare and Company bookshop.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Saint-Sulpice · Saint-Germain · Latin Quarter, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-saint-sulpice-saint-germain-latin-quarter-paris/a-narrow-street.webp",
+          "alt": "A narrow street between tall pale buildings.",
+          "caption": "A narrow street between tall pale buildings.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Saint-Sulpice · Saint-Germain · Latin Quarter, Paris"
+        }
+      ]
+    },
+    {
+      "title": "Quiet paths between the tombs",
+      "date": "2024-04-28",
+      "location": "Père Lachaise Cemetery, Paris",
+      "paragraphs": [
+        "Stone chapels and memorials stand beneath the trees along quiet cobbled paths."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/france/2024-04-28-p-re-lachaise-cemetery-paris/cemetery-gates.webp",
+          "alt": "Broad cemetery gates beneath a dramatic clouded sky.",
+          "caption": "Broad cemetery gates beneath a dramatic clouded sky.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Père Lachaise Cemetery, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-p-re-lachaise-cemetery-paris/cobbled-cemetery-path.webp",
+          "alt": "A cobbled path curving between stone tombs beneath green trees.",
+          "caption": "A cobbled path curving between stone tombs beneath green trees.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Père Lachaise Cemetery, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-p-re-lachaise-cemetery-paris/small-stone-chapel.webp",
+          "alt": "An ornate stone funerary chapel among the tombs.",
+          "caption": "An ornate stone funerary chapel among the tombs.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Père Lachaise Cemetery, Paris"
+        },
+        {
+          "src": "/photos/france/2024-04-28-p-re-lachaise-cemetery-paris/a-carved-stone-memorial.webp",
+          "alt": "A large carved stone memorial beneath a blue sky.",
+          "caption": "A large carved stone memorial beneath a blue sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Père Lachaise Cemetery, Paris"
+        }
+      ]
+    },
+    {
+      "title": "The river after daylight",
+      "date": "2024-04-28",
+      "location": "Seine · Eiffel Tower · Paris Métro",
+      "paragraphs": [
+        "Evening brings a change of light along the Seine, musicians near the Eiffel Tower, and a ride back through the Métro."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/a-corner-cafe.webp",
+          "alt": "A corner cafe between two narrow streets.",
+          "caption": "A corner cafe between two narrow streets.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/metro-platform.webp",
+          "alt": "A train arriving beside a curved tiled Métro platform.",
+          "caption": "A train arriving beside a curved tiled Métro platform.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/eiffel-tower-through-the-trees.webp",
+          "alt": "The Eiffel Tower seen through trees beside the Seine.",
+          "caption": "The Eiffel Tower seen through trees beside the Seine.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/crossing-near-the-tower.webp",
+          "alt": "Visitors crossing a broad street near the Eiffel Tower.",
+          "caption": "Visitors crossing a broad street near the Eiffel Tower.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/sunset-at-the-end-of-the-street.webp",
+          "alt": "Warm sunset light at the far end of a narrow Paris street.",
+          "caption": "Warm sunset light at the far end of a narrow Paris street.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/eiffel-tower-in-blue-hour.webp",
+          "alt": "The Eiffel Tower illuminated gold against a deep blue evening sky.",
+          "caption": "The Eiffel Tower illuminated gold against a deep blue evening sky.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/music-under-the-evening-sky.webp",
+          "alt": "A musician performing near the Eiffel Tower after dusk.",
+          "caption": "A musician performing near the Eiffel Tower after dusk.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/inside-the-metro.webp",
+          "alt": "Empty seats and metal rails inside a Métro carriage.",
+          "caption": "Empty seats and metal rails inside a Métro carriage.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
+        },
+        {
+          "src": "/photos/france/2024-04-28-seine-eiffel-tower-paris-m-tro/river-lights-at-night.webp",
+          "alt": "Lights reflected on the Seine between illuminated riverbanks.",
+          "caption": "Lights reflected on the Seine between illuminated riverbanks.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-28",
+          "location": "Seine · Eiffel Tower · Paris Métro"
         }
       ]
     }
