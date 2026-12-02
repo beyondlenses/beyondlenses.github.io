@@ -3,7 +3,7 @@
 A personal travel photo journal with a world map, dated photo essays, country filters,
 and a keyboard-accessible viewer. Works on desktop and mobile.
 
-The site contains **27 albums across 15 countries**, with **3,264 selected photographs**.
+The site contains **28 albums across 15 countries**, with **3,333 selected photographs**.
 
 | Album | Photographs | Dates | Places |
 | --- | ---: | --- | --- |
@@ -20,8 +20,9 @@ The site contains **27 albums across 15 countries**, with **3,264 selected photo
 | Sonar Bangla | 79 | 2022-02-26–2025-07-13 | Mandarmani · Bolpur · Santiniketan · Surul · Raipur |
 | Turkey, from coast to Cappadocia | 189 | 2025-04-26–2025-05-10 | İstanbul · the Aegean · the Mediterranean · Cappadocia |
 | Daily life in Toronto | 399 | 2023-12-29–2025-04-25 | Toronto, Ontario |
-| Around Ontario | 133 | 2024-03-24–2025-02-17 | Ontario · Montreal, Quebec |
+| Around Ontario | 130 | 2024-03-24–2025-02-17 | Ontario |
 | Maharashtra in Monsoon | 277 | 2024-08-24–2024-09-02 | Pune · Panchgani · Mahabaleshwar · Lonavala · Mulshi · Tamhini · Matheran · Mumbai |
+| Montréal | 72 | 2024-07-21–2024-07-27 | Downtown · Biosphere · Old Montréal · Olympic Park · nature museums |
 | The quiet of Gros Morne | 80 | 2024-05-24–2024-05-27 | Gros Morne National Park, Newfoundland & Labrador |
 | France, between rain and light | 136 | 2024-04-26–2024-04-28 | Lorraine · Metz · Paris |
 | Spring days in Saarland | 15 | 2024-04-25–2024-04-26 | Dagstuhl · Saarbrücken |

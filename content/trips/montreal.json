@@ -1,0 +1,812 @@
+{
+  "slug": "montreal",
+  "photoStorage": "r2",
+  "demo": false,
+  "showChapterIndex": false,
+  "order": 30,
+  "chapters": [
+    {
+      "title": "Arriving by rail",
+      "date": "2024-07-21",
+      "location": "Montréal",
+      "paragraphs": [
+        "A rail arrival and the first stone facades in the city centre."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-21-montr-al/a-yellow-via-rail-train-beside-a-station-platform.webp",
+          "alt": "A yellow VIA Rail train beside a station platform.",
+          "caption": "A yellow VIA Rail train beside a station platform.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-21",
+          "location": "Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-21-montr-al/a-grand-stone-basilica-with-a-modern-tower-behind-it.webp",
+          "alt": "A grand stone basilica with a modern tower behind it.",
+          "caption": "A grand stone basilica with a modern tower behind it.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-21",
+          "location": "Montréal"
+        }
+      ]
+    },
+    {
+      "title": "An afternoon at Concordia",
+      "date": "2024-07-24",
+      "location": "Concordia University, Montréal",
+      "paragraphs": [
+        "A moment from the academic visit between walks through the city."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-24-concordia-university-montr-al/people-presenting-a-certificate-at-a-concordia-university-event.webp",
+          "alt": "People presenting a certificate at a Concordia University event.",
+          "caption": "People presenting a certificate at a Concordia University event.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-24",
+          "location": "Concordia University, Montréal"
+        }
+      ]
+    },
+    {
+      "title": "Inside the Biosphere",
+      "date": "2024-07-25",
+      "location": "Biosphere, Montréal",
+      "paragraphs": [
+        "The steel lattice curves around open sky, trees and the river beyond."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/a-circular-illuminated-museum-display-filled-with-small-images.webp",
+          "alt": "A circular illuminated museum display filled with small images.",
+          "caption": "A circular illuminated museum display filled with small images.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/the-biosphere-lattice-above-a-terrace-and-trees.webp",
+          "alt": "The Biosphere lattice above a terrace and trees.",
+          "caption": "The Biosphere lattice above a terrace and trees.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/geometric-steel-members-and-trees-seen-through-the-biosphere-frame.webp",
+          "alt": "Geometric steel members and trees seen through the Biosphere frame.",
+          "caption": "Geometric steel members and trees seen through the Biosphere frame.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        }
+      ]
+    },
+    {
+      "title": "Objects, textiles and installations",
+      "date": "2024-07-25",
+      "location": "Biosphere, Montréal",
+      "paragraphs": [
+        "Museum rooms bring together textiles, suspended objects, carved details and small boats."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/museum-displays-of-suspended-objects-textiles-and-carved-details.webp",
+          "alt": "Museum displays of suspended objects, textiles and carved details.",
+          "caption": "Museum displays of suspended objects, textiles and carved details.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/a-dark-textile-patterned-with-pale-bead-like-forms.webp",
+          "alt": "A dark textile patterned with pale bead-like forms.",
+          "caption": "A dark textile patterned with pale bead-like forms.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/a-dark-sculptural-installation-bordered-by-pale-round-objects.webp",
+          "alt": "A dark sculptural installation bordered by pale round objects.",
+          "caption": "A dark sculptural installation bordered by pale round objects.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/pale-spherical-objects-beside-a-dark-museum-installation.webp",
+          "alt": "Pale spherical objects beside a dark museum installation.",
+          "caption": "Pale spherical objects beside a dark museum installation.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/a-structure-built-with-wooden-poles-and-pale-fabric-inside-a-museum.webp",
+          "alt": "A structure built with wooden poles and pale fabric inside a museum.",
+          "caption": "A structure built with wooden poles and pale fabric inside a museum.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/a-cabinet-like-installation-filled-with-small-objects-and-images.webp",
+          "alt": "A cabinet-like installation filled with small objects and images.",
+          "caption": "A cabinet-like installation filled with small objects and images.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-biosphere-montr-al/a-small-wooden-boat-displayed-inside-a-museum-gallery.webp",
+          "alt": "A small wooden boat displayed inside a museum gallery.",
+          "caption": "A small wooden boat displayed inside a museum gallery.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Biosphere, Montréal"
+        }
+      ]
+    },
+    {
+      "title": "The dome and the river",
+      "date": "2024-07-25",
+      "location": "Parc Jean-Drapeau, Montréal",
+      "paragraphs": [
+        "The sphere rises over the trees, while paths and bridges open onto broad river views and the city skyline."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-25-parc-jean-drapeau-montr-al/a-broad-river-view-between-green-wooded-banks.webp",
+          "alt": "A broad river view between green wooded banks.",
+          "caption": "A broad river view between green wooded banks.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Parc Jean-Drapeau, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-parc-jean-drapeau-montr-al/the-biosphere-seen-across-a-green-riverbank-beneath-heavy-clouds.webp",
+          "alt": "The Biosphere seen across a green riverbank beneath heavy clouds.",
+          "caption": "The Biosphere seen across a green riverbank beneath heavy clouds.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Parc Jean-Drapeau, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-parc-jean-drapeau-montr-al/a-tall-abstract-metal-sculpture-beside-a-riverside-path.webp",
+          "alt": "A tall abstract metal sculpture beside a riverside path.",
+          "caption": "A tall abstract metal sculpture beside a riverside path.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Parc Jean-Drapeau, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-parc-jean-drapeau-montr-al/the-montr-al-skyline-framed-by-trees-across-the-river.webp",
+          "alt": "The Montréal skyline framed by trees across the river.",
+          "caption": "The Montréal skyline framed by trees across the river.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Parc Jean-Drapeau, Montréal"
+        }
+      ]
+    },
+    {
+      "title": "Through the Métro to Old Montréal",
+      "date": "2024-07-25",
+      "location": "Montréal Métro · Old Montréal",
+      "paragraphs": [
+        "Long underground corridors lead back to stone streets, music and colourful shopfronts."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-25-montr-al-m-tro-old-montr-al/a-long-illuminated-corridor-inside-a-m-tro-station.webp",
+          "alt": "A long illuminated corridor inside a Métro station.",
+          "caption": "A long illuminated corridor inside a Métro station.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Montréal Métro · Old Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-montr-al-m-tro-old-montr-al/stone-and-brick-facades-along-a-narrow-old-city-street.webp",
+          "alt": "Stone and brick facades along a narrow old city street.",
+          "caption": "Stone and brick facades along a narrow old city street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Montréal Métro · Old Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-montr-al-m-tro-old-montr-al/a-stone-monument-topped-by-a-flag-bearing-figure-in-an-old-city-square.webp",
+          "alt": "A stone monument topped by a flag-bearing figure in an old city square.",
+          "caption": "A stone monument topped by a flag-bearing figure in an old city square.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-25",
+          "location": "Montréal Métro · Old Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-montr-al-m-tro-old-montr-al/a-street-musician-performing-beside-an-open-square.webp",
+          "alt": "A street musician performing beside an open square.",
+          "caption": "A street musician performing beside an open square.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Montréal Métro · Old Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-montr-al-m-tro-old-montr-al/the-twin-towers-and-facade-of-notre-dame-basilica.webp",
+          "alt": "The twin towers and facade of Notre-Dame Basilica.",
+          "caption": "The twin towers and facade of Notre-Dame Basilica.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-25",
+          "location": "Montréal Métro · Old Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-montr-al-m-tro-old-montr-al/a-brightly-decorated-green-shopfront-beside-the-pavement.webp",
+          "alt": "A brightly decorated green shopfront beside the pavement.",
+          "caption": "A brightly decorated green shopfront beside the pavement.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Montréal Métro · Old Montréal"
+        }
+      ]
+    },
+    {
+      "title": "Along the old waterfront",
+      "date": "2024-07-25",
+      "location": "Old Port, Montréal",
+      "paragraphs": [
+        "Old rail tracks and sculpture share the waterfront with modern glass, stepped housing and a view back to the city."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/a-tall-museum-tower-beside-an-old-city-street.webp",
+          "alt": "A tall museum tower beside an old city street.",
+          "caption": "A tall museum tower beside an old city street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/a-metal-apple-like-sculpture-resting-beside-broad-steps.webp",
+          "alt": "A metal apple-like sculpture resting beside broad steps.",
+          "caption": "A metal apple-like sculpture resting beside broad steps.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/old-railway-tracks-between-grass-and-waterfront-buildings.webp",
+          "alt": "Old railway tracks between grass and waterfront buildings.",
+          "caption": "Old railway tracks between grass and waterfront buildings.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/open-metal-sculptures-beside-the-waterfront-promenade.webp",
+          "alt": "Open metal sculptures beside the waterfront promenade.",
+          "caption": "Open metal sculptures beside the waterfront promenade.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/stepped-concrete-housing-seen-across-the-river.webp",
+          "alt": "Stepped concrete housing seen across the river.",
+          "caption": "Stepped concrete housing seen across the river.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/a-narrow-glass-fronted-tower-rising-above-the-waterfront.webp",
+          "alt": "A narrow glass-fronted tower rising above the waterfront.",
+          "caption": "A narrow glass-fronted tower rising above the waterfront.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/a-montr-al-sign-with-the-city-skyline-beyond.webp",
+          "alt": "A Montréal sign with the city skyline beyond.",
+          "caption": "A Montréal sign with the city skyline beyond.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/a-large-colourful-mural-on-the-side-of-a-modern-building.webp",
+          "alt": "A large colourful mural on the side of a modern building.",
+          "caption": "A large colourful mural on the side of a modern building.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-25-old-port-montr-al/tall-modern-buildings-framing-a-downtown-street.webp",
+          "alt": "Tall modern buildings framing a downtown street.",
+          "caption": "Tall modern buildings framing a downtown street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-25",
+          "location": "Old Port, Montréal"
+        }
+      ]
+    },
+    {
+      "title": "Paint in an overnight corridor",
+      "date": "2024-07-26",
+      "location": "Montréal",
+      "paragraphs": [
+        "A bright mural brings colour to a quiet corridor after midnight."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-26-montr-al/a-long-colourful-mural-inside-an-illuminated-corridor.webp",
+          "alt": "A long colourful mural inside an illuminated corridor.",
+          "caption": "A long colourful mural inside an illuminated corridor.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Montréal"
+        }
+      ]
+    },
+    {
+      "title": "Olympic Park and the Biodôme",
+      "date": "2024-07-26",
+      "location": "Olympic Park · Biodôme, Montréal",
+      "paragraphs": [
+        "The leaning stadium tower leads to underwater habitats, penguins and a tropical forest beneath a broad roof."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/the-leaning-olympic-stadium-tower-beneath-a-clear-blue-sky.webp",
+          "alt": "The leaning Olympic Stadium tower beneath a clear blue sky.",
+          "caption": "The leaning Olympic Stadium tower beneath a clear blue sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/fish-swimming-through-a-rocky-underwater-habitat.webp",
+          "alt": "Fish swimming through a rocky underwater habitat.",
+          "caption": "Fish swimming through a rocky underwater habitat.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-large-fish-swimming-past-a-blue-aquarium-window.webp",
+          "alt": "A large fish swimming past a blue aquarium window.",
+          "caption": "A large fish swimming past a blue aquarium window.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/visitors-watching-fish-through-a-broad-aquarium-window.webp",
+          "alt": "Visitors watching fish through a broad aquarium window.",
+          "caption": "Visitors watching fish through a broad aquarium window.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/pink-sea-anemones-among-rocks-in-an-aquarium.webp",
+          "alt": "Pink sea anemones among rocks in an aquarium.",
+          "caption": "Pink sea anemones among rocks in an aquarium.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-penguin-swimming-close-to-the-aquarium-glass.webp",
+          "alt": "A penguin swimming close to the aquarium glass.",
+          "caption": "A penguin swimming close to the aquarium glass.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-colony-of-penguins-on-rocks-beside-the-water.webp",
+          "alt": "A colony of penguins on rocks beside the water.",
+          "caption": "A colony of penguins on rocks beside the water.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-keeper-feeding-penguins-on-a-rocky-ledge.webp",
+          "alt": "A keeper feeding penguins on a rocky ledge.",
+          "caption": "A keeper feeding penguins on a rocky ledge.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-penguin-standing-upright-beside-a-rocky-pool.webp",
+          "alt": "A penguin standing upright beside a rocky pool.",
+          "caption": "A penguin standing upright beside a rocky pool.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-broad-indoor-habitat-beneath-a-curved-roof.webp",
+          "alt": "A broad indoor habitat beneath a curved roof.",
+          "caption": "A broad indoor habitat beneath a curved roof.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-bright-red-bird-perched-among-green-branches.webp",
+          "alt": "A bright red bird perched among green branches.",
+          "caption": "A bright red bird perched among green branches.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-dark-bird-with-a-red-head-among-broad-tropical-leaves.webp",
+          "alt": "A dark bird with a red head among broad tropical leaves.",
+          "caption": "A dark bird with a red head among broad tropical leaves.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-turtle-resting-beside-a-pool.webp",
+          "alt": "A turtle resting beside a pool.",
+          "caption": "A turtle resting beside a pool.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-school-of-fish-viewed-through-aquarium-glass.webp",
+          "alt": "A school of fish viewed through aquarium glass.",
+          "caption": "A school of fish viewed through aquarium glass.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-blue-bird-perched-among-tropical-branches.webp",
+          "alt": "A blue bird perched among tropical branches.",
+          "caption": "A blue bird perched among tropical branches.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-crocodilian-resting-in-dark-water-beside-plants.webp",
+          "alt": "A crocodilian resting in dark water beside plants.",
+          "caption": "A crocodilian resting in dark water beside plants.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/a-red-bird-among-interlaced-branches-in-a-tropical-habitat.webp",
+          "alt": "A red bird among interlaced branches in a tropical habitat.",
+          "caption": "A red bird among interlaced branches in a tropical habitat.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-olympic-park-biod-me-montr-al/visitors-beneath-a-broad-roof-at-the-museum-entrance.webp",
+          "alt": "Visitors beneath a broad roof at the museum entrance.",
+          "caption": "Visitors beneath a broad roof at the museum entrance.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Olympic Park · Biodôme, Montréal"
+        }
+      ]
+    },
+    {
+      "title": "Small worlds behind glass",
+      "date": "2024-07-26",
+      "location": "Nature museums, Montréal",
+      "paragraphs": [
+        "Light displays, insect cases and a circular gallery introduce the smaller forms of the natural world."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/an-illuminated-interactive-display-inside-a-dark-museum-room.webp",
+          "alt": "An illuminated interactive display inside a dark museum room.",
+          "caption": "An illuminated interactive display inside a dark museum room.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/colourful-glowing-shapes-projected-across-a-dark-floor.webp",
+          "alt": "Colourful glowing shapes projected across a dark floor.",
+          "caption": "Colourful glowing shapes projected across a dark floor.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/colourful-insects-arranged-in-a-glass-display-case.webp",
+          "alt": "Colourful insects arranged in a glass display case.",
+          "caption": "Colourful insects arranged in a glass display case.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/a-dense-grid-of-colourful-insect-forms-in-a-museum-display.webp",
+          "alt": "A dense grid of colourful insect forms in a museum display.",
+          "caption": "A dense grid of colourful insect forms in a museum display.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/insects-resembling-leaves-and-twigs-in-a-display-case.webp",
+          "alt": "Insects resembling leaves and twigs in a display case.",
+          "caption": "Insects resembling leaves and twigs in a display case.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/visitors-inside-a-broad-circular-museum-gallery.webp",
+          "alt": "Visitors inside a broad circular museum gallery.",
+          "caption": "Visitors inside a broad circular museum gallery.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        }
+      ]
+    },
+    {
+      "title": "Butterflies in the greenhouse",
+      "date": "2024-07-26",
+      "location": "Nature museums, Montréal",
+      "paragraphs": [
+        "Leafy paths lead past hanging butterflies, feeding stations and small encounters among the plants."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/lush-plants-and-a-walkway-beneath-a-greenhouse-roof.webp",
+          "alt": "Lush plants and a walkway beneath a greenhouse roof.",
+          "caption": "Lush plants and a walkway beneath a greenhouse roof.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/a-leaf-like-insect-resting-on-a-branch.webp",
+          "alt": "A leaf-like insect resting on a branch.",
+          "caption": "A leaf-like insect resting on a branch.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/brown-butterflies-resting-along-a-tree-trunk.webp",
+          "alt": "Brown butterflies resting along a tree trunk.",
+          "caption": "Brown butterflies resting along a tree trunk.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/a-butterfly-with-patterned-wings-resting-on-a-green-leaf.webp",
+          "alt": "A butterfly with patterned wings resting on a green leaf.",
+          "caption": "A butterfly with patterned wings resting on a green leaf.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/visitors-watching-an-educator-at-a-nature-exhibit.webp",
+          "alt": "Visitors watching an educator at a nature exhibit.",
+          "caption": "Visitors watching an educator at a nature exhibit.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/millipedes-feeding-on-fruit-inside-a-display.webp",
+          "alt": "Millipedes feeding on fruit inside a display.",
+          "caption": "Millipedes feeding on fruit inside a display.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/a-black-butterfly-with-orange-and-pale-wing-markings.webp",
+          "alt": "A black butterfly with orange and pale wing markings.",
+          "caption": "A black butterfly with orange and pale wing markings.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/a-child-watching-a-blue-butterfly-on-the-ground.webp",
+          "alt": "A child watching a blue butterfly on the ground.",
+          "caption": "A child watching a blue butterfly on the ground.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-26-nature-museums-montr-al/a-large-butterfly-sculpture-beside-a-leafy-outdoor-path.webp",
+          "alt": "A large butterfly sculpture beside a leafy outdoor path.",
+          "caption": "A large butterfly sculpture beside a leafy outdoor path.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Nature museums, Montréal"
+        }
+      ]
+    },
+    {
+      "title": "A projection above the street",
+      "date": "2024-07-26",
+      "location": "Montréal",
+      "paragraphs": [
+        "Large monochrome figures are projected above a car park after dark."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-26-montr-al/large-monochrome-figures-projected-onto-a-building-above-a-car-park.webp",
+          "alt": "Large monochrome figures projected onto a building above a car park.",
+          "caption": "Large monochrome figures projected onto a building above a car park.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-26",
+          "location": "Montréal"
+        }
+      ]
+    },
+    {
+      "title": "A final afternoon downtown",
+      "date": "2024-07-27",
+      "location": "Montréal",
+      "paragraphs": [
+        "A public march passes through the city centre before the final walk beside the water."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/montreal/2024-07-27-montr-al/people-carrying-flags-and-placards-through-a-downtown-street.webp",
+          "alt": "People carrying flags and placards through a downtown street.",
+          "caption": "People carrying flags and placards through a downtown street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-27",
+          "location": "Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-27-montreal/montreal-city-view.webp",
+          "alt": "A large stone city building and modern towers rising above leafy trees.",
+          "caption": "A large stone city building and modern towers rising above leafy trees.",
+          "width": 2400,
+          "height": 1350,
+          "capturedOn": "2024-07-27",
+          "location": "Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-27-montreal/underground-wall-art.webp",
+          "alt": "Outlined figures with flower-like heads painted across an underground wall.",
+          "caption": "Outlined figures with flower-like heads painted across an underground wall.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-27",
+          "location": "Montréal"
+        },
+        {
+          "src": "/photos/montreal/2024-07-27-montreal/tree-lined-waterway.webp",
+          "alt": "A small boat on a narrow waterway between leafy banks.",
+          "caption": "A small boat on a narrow waterway between leafy banks.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-27",
+          "location": "Montréal"
+        }
+      ]
+    }
+  ],
+  "title": "Montréal",
+  "subtitle": "The Biosphere and the river, old city streets, animal habitats, greenhouses and the small details of a summer visit.",
+  "country": "Canada",
+  "location": "Downtown · Biosphere · Old Montréal · Olympic Park · nature museums",
+  "category": "A summer city visit",
+  "mapLocation": {
+    "label": "Montréal",
+    "latitude": 45.5,
+    "longitude": -73.57
+  },
+  "cover": {
+    "src": "/photos/montreal/2024-07-25-parc-jean-drapeau-montr-al/the-biosphere-rising-above-green-trees-beneath-a-clouded-blue-sky.webp",
+    "alt": "The Biosphere rising above green trees beneath a clouded blue sky.",
+    "caption": "The Biosphere rising above green trees beneath a clouded blue sky.",
+    "width": 2400,
+    "height": 1350,
+    "capturedOn": "2024-07-25",
+    "location": "Parc Jean-Drapeau, Montréal"
+  },
+  "startDate": "2024-07-21",
+  "endDate": "2024-07-27"
+}

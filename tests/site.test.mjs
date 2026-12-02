@@ -176,20 +176,20 @@ test('the journal separates India from Asia and groups albums under matching reg
   }
 });
 
-test('Around Ontario preserves the four collections and keeps the snowy Niagara concert together', async () => {
+test('Around Ontario preserves its Ontario collections and keeps the snowy Niagara concert together', async () => {
   const trip = content.trips.find((item) => item.slug === 'around-ontario');
   const manifest = JSON.parse(await readFile(path.join(root, 'content/selections/around-ontario.json'), 'utf8'));
   assert.equal(trip.title, 'Around Ontario');
   assert.equal(trip.showChapterIndex, false);
-  assert.deepEqual([...trip.legacySlugs].sort(), ['algonquin', 'montreal', 'moosonee', 'niagara-falls']);
+  assert.deepEqual([...trip.legacySlugs].sort(), ['algonquin', 'moosonee', 'niagara-falls']);
   assert.ok(trip.legacySlugs.every((slug) => !content.trips.some((item) => item.slug === slug)));
-  assert.equal(allPhotos(trip).length, 133);
-  assert.equal(manifest.selectedImageCount, 133);
-  assert.equal(new Set(manifest.photos.map((photo) => photo.source)).size, 133);
+  assert.equal(allPhotos(trip).length, 130);
+  assert.equal(manifest.selectedImageCount, 130);
+  assert.equal(new Set(manifest.photos.map((photo) => photo.source)).size, 130);
   assert.deepEqual(new Set(manifest.photos.map((photo) => photo.src)), new Set(allPhotos(trip).map((photo) => photo.src)));
-  assert.equal(manifest.photos.filter((photo) => photo.previousSrc).length, 95);
+  assert.equal(manifest.photos.filter((photo) => photo.previousSrc).length, 92);
   assert.equal(manifest.photos.filter((photo) => photo.role === 'cover').length, 1);
-  assert.equal(Object.values(manifest.dailyCounts).reduce((a, b) => a + b, 0), 133);
+  assert.equal(Object.values(manifest.dailyCounts).reduce((a, b) => a + b, 0), 130);
   const concert = trip.chapters.find((chapter) => chapter.title.includes('Lumineers'));
   assert.equal(concert.date, '2025-02-16');
   assert.match(concert.location, /Niagara Falls/);

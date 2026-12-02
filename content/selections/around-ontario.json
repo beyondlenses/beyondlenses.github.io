@@ -1,7 +1,7 @@
 {
   "trip": "around-ontario",
   "sourceDirectoryHint": "../dump/Canada",
-  "selectedImageCount": 133,
+  "selectedImageCount": 130,
   "dateSource": "EXIF DateTimeOriginal interpreted in camera-local time, with the recorded phone offset; UTC-looking filenames are not used as local calendar dates.",
   "locationNotes": [
     "All source photographs were reviewed in chronological contact sheets, with shortlisted frames reviewed again at larger size.",
@@ -24,7 +24,6 @@
   "dailyCounts": {
     "2024-03-24": 23,
     "2024-04-08": 9,
-    "2024-07-27": 3,
     "2024-10-13": 12,
     "2024-10-14": 21,
     "2024-12-25": 5,
@@ -34,84 +33,79 @@
   },
   "chapterCounts": [
     {
+      "title": "The falls in late winter",
       "date": "2024-03-24",
-      "location": "Niagara Falls, Ontario",
-      "galleryCount": 10
+      "count": 10
     },
     {
+      "title": "Down into the Niagara gorge",
       "date": "2024-03-24",
-      "location": "Niagara Glen, Ontario",
-      "galleryCount": 11
+      "count": 11
     },
     {
+      "title": "Back above the gorge",
       "date": "2024-03-24",
-      "location": "Niagara area, Ontario",
-      "galleryCount": 2
+      "count": 2
     },
     {
+      "title": "Kingston before the eclipse",
       "date": "2024-04-08",
-      "location": "Kingston, Ontario",
-      "galleryCount": 5
+      "count": 5
     },
     {
+      "title": "The light changes",
       "date": "2024-04-08",
-      "location": "Kingston, Ontario",
-      "galleryCount": 4
+      "count": 4
     },
     {
-      "date": "2024-07-27",
-      "location": "Montreal",
-      "galleryCount": 3
-    },
-    {
+      "title": "A stop in Orillia",
       "date": "2024-10-13",
-      "location": "Orillia · On the way north",
-      "galleryCount": 12
+      "count": 12
     },
     {
+      "title": "Autumn at Arrowhead",
       "date": "2024-10-14",
-      "location": "Arrowhead Provincial Park",
-      "galleryCount": 11
+      "count": 11
     },
     {
+      "title": "Towards Algonquin",
       "date": "2024-10-14",
-      "location": "Algonquin Provincial Park · Surrounding lakes",
-      "galleryCount": 9
+      "count": 9
     },
     {
+      "title": "North through the snow",
       "date": "2024-12-25",
-      "location": "Northern Ontario · On the way to Cochrane",
-      "galleryCount": 5
+      "count": 5
     },
     {
+      "title": "On the Polar Bear Express",
       "date": "2024-12-26",
-      "location": "Cochrane–Moosonee railway",
-      "galleryCount": 9
+      "count": 9
     },
     {
+      "title": "Moosonee and the river",
       "date": "2024-12-26",
-      "location": "Moosonee · Moose River area",
-      "galleryCount": 18
+      "count": 18
     },
     {
+      "title": "Back to Cochrane",
       "date": "2024-12-26",
-      "location": "Moosonee–Cochrane railway · Cochrane",
-      "galleryCount": 6
+      "count": 6
     },
     {
+      "title": "Snow beside the falls",
       "date": "2025-02-16",
-      "location": "Niagara Falls",
-      "galleryCount": 7
+      "count": 7
     },
     {
+      "title": "The Lumineers at the OLG Stage",
       "date": "2025-02-16",
-      "location": "OLG Stage · Niagara Falls",
-      "galleryCount": 13
+      "count": 13
     },
     {
+      "title": "The falls beneath a blue sky",
       "date": "2025-02-17",
-      "location": "Niagara Falls",
-      "galleryCount": 7
+      "count": 7
     }
   ],
   "omissionReasons": [
@@ -122,60 +116,6 @@
     "Undated imports and transit photographs outside Canada were omitted."
   ],
   "photos": [
-    {
-      "source": "PXL_20240727_202854209.MP.jpg",
-      "sourceSha256": "a55476f870b7faa9c84986e66a5de8bb6829d92384638441bc3ddf9b9698e202",
-      "src": "/photos/around-ontario/2024-07-27-montreal/montreal-city-view.webp",
-      "role": "gallery",
-      "maxEdge": 2400,
-      "quality": 86,
-      "capturedOn": "2024-07-27",
-      "capturedAtLocal": "2024-07-27T16:28:54",
-      "originalCameraTimestamp": "2024:07:27 16:28:54",
-      "camera": "Pixel 7",
-      "utcOffset": "-04:00",
-      "location": "Montreal",
-      "locationBasis": "Visible signs, landmarks and chronological route review; GPS where available. Broader regional labels are used when the exact site is uncertain.",
-      "selectionReason": "Distinct scenery, architecture, wildlife, food or detail selected after contact-sheet and larger-frame review; similar bursts omitted.",
-      "sourceAlbum": "montreal",
-      "previousSrc": "/photos/montreal/2024-07-27-montreal/montreal-city-view.webp"
-    },
-    {
-      "source": "PXL_20240727_203440884.jpg",
-      "sourceSha256": "ad54ec77d27d6b9b08e8e7a97d5ce0998197df7bc5980113bf354935861f8e47",
-      "src": "/photos/around-ontario/2024-07-27-montreal/underground-wall-art.webp",
-      "role": "gallery",
-      "maxEdge": 2000,
-      "quality": 84,
-      "capturedOn": "2024-07-27",
-      "capturedAtLocal": "2024-07-27T16:34:40",
-      "originalCameraTimestamp": "2024:07:27 16:34:40",
-      "camera": "Pixel 7",
-      "utcOffset": "-04:00",
-      "location": "Montreal",
-      "locationBasis": "Visible signs, landmarks and chronological route review; GPS where available. Broader regional labels are used when the exact site is uncertain.",
-      "selectionReason": "Distinct scenery, architecture, wildlife, food or detail selected after contact-sheet and larger-frame review; similar bursts omitted.",
-      "sourceAlbum": "montreal",
-      "previousSrc": "/photos/montreal/2024-07-27-montreal/underground-wall-art.webp"
-    },
-    {
-      "source": "PXL_20240727_211112252.jpg",
-      "sourceSha256": "3ee750fe49c2c7f0b5bddc302c88b17cc341c0c73b9cae5f71661b3ab12ff2f7",
-      "src": "/photos/around-ontario/2024-07-27-montreal/tree-lined-waterway.webp",
-      "role": "gallery",
-      "maxEdge": 2000,
-      "quality": 84,
-      "capturedOn": "2024-07-27",
-      "capturedAtLocal": "2024-07-27T17:11:12",
-      "originalCameraTimestamp": "2024:07:27 17:11:12",
-      "camera": "Pixel 7",
-      "utcOffset": "-04:00",
-      "location": "Montreal",
-      "locationBasis": "Visible signs, landmarks and chronological route review; GPS where available. Broader regional labels are used when the exact site is uncertain.",
-      "selectionReason": "Distinct scenery, architecture, wildlife, food or detail selected after contact-sheet and larger-frame review; similar bursts omitted.",
-      "sourceAlbum": "montreal",
-      "previousSrc": "/photos/montreal/2024-07-27-montreal/tree-lined-waterway.webp"
-    },
     {
       "source": "PXL_20241013_163236041.jpg",
       "sourceSha256": "4ba354a2f4b772c1ed7839c528b7c45551a23b46b6687c1fe61dd6c6d2af41af",
@@ -2629,7 +2569,8 @@
     "Existing WebP bytes are reused at the new album paths. Former covers become gallery photographs at their existing 2400-pixel export size, with the Arrowhead Big Bend cover used once.",
     "The snowy Niagara visit and its Lumineers concert remain together here at the owner’s request; Toronto festival photographs remain in Daily life in Toronto.",
     "The album title is owner-provided. Montreal remains correctly labelled as Montreal, Quebec.",
-    "Original album URLs redirect to this album. Old remote objects are retained for the existing published site until the new paths are uploaded."
+    "Original album URLs redirect to this album. Old remote objects are retained for the existing published site until the new paths are uploaded.",
+    "2026-12-02: Restore Montréal as its own album after reviewing the complete camera backup. Its three July 27 photographs move back to their original Montréal paths without re-encoding. Around Ontario now contains only Ontario photographs; the Montréal URL is an active album again."
   ],
   "initialReview": {
     "reviewedImageCount": 1419,
@@ -2652,5 +2593,10 @@
   ],
   "sourceCollections": {
     "Canada": "../dump/Canada"
-  }
+  },
+  "pendingRemoteCleanup": [
+    "/photos/around-ontario/2024-07-27-montreal/montreal-city-view.webp",
+    "/photos/around-ontario/2024-07-27-montreal/underground-wall-art.webp",
+    "/photos/around-ontario/2024-07-27-montreal/tree-lined-waterway.webp"
+  ]
 }
