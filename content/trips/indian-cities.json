@@ -1,0 +1,554 @@
+{
+  "slug": "indian-cities",
+  "photoStorage": "r2",
+  "demo": false,
+  "showChapterIndex": false,
+  "order": 30,
+  "chapters": [
+    {
+      "title": "Durga Puja colours",
+      "date": "2023-10-24",
+      "location": "Kharagpur area",
+      "paragraphs": [
+        "Decorated pandals and bright street ornaments bring festival colour to the afternoon."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2023-10-24-kharagpur-area/durga-puja-pandal.webp",
+          "alt": "A Durga Puja tableau beneath a patterned canopy.",
+          "caption": "A Durga Puja tableau beneath a patterned canopy.",
+          "width": 2000,
+          "height": 1502,
+          "capturedOn": "2023-10-24",
+          "location": "Kharagpur area"
+        },
+        {
+          "src": "/photos/indian-cities/2023-10-24-kharagpur-area/patterned-pandal-ceiling.webp",
+          "alt": "Geometric panels and hanging decorations across a pandal ceiling.",
+          "caption": "Geometric panels and hanging decorations across a pandal ceiling.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-10-24",
+          "location": "Kharagpur area"
+        },
+        {
+          "src": "/photos/indian-cities/2023-10-24-kharagpur-area/festival-street.webp",
+          "alt": "Colourful festival decorations above a neighbourhood street.",
+          "caption": "Colourful festival decorations above a neighbourhood street.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-10-24",
+          "location": "Kharagpur area"
+        }
+      ]
+    },
+    {
+      "title": "Lights in Medinipur",
+      "date": "2023-11-24",
+      "location": "Medinipur",
+      "paragraphs": [
+        "Illuminated signs and a bright waterfront promenade mark an evening outing."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2023-11-24-medinipur/evening-by-the-lit-promenade.webp",
+          "alt": "A visitor beside the illuminated railings and statues of an evening promenade.",
+          "caption": "A visitor beside the illuminated railings and statues of an evening promenade.",
+          "width": 2000,
+          "height": 1502,
+          "capturedOn": "2023-11-24",
+          "location": "Medinipur"
+        },
+        {
+          "src": "/photos/indian-cities/2023-11-24-medinipur/midnapore-after-dark.webp",
+          "alt": "An illuminated Midnapore sign against the night sky.",
+          "caption": "An illuminated Midnapore sign against the night sky.",
+          "width": 2000,
+          "height": 1502,
+          "capturedOn": "2023-11-24",
+          "location": "Medinipur"
+        }
+      ]
+    },
+    {
+      "title": "A busy street corner",
+      "date": "2023-11-29",
+      "location": "Medinipur area",
+      "paragraphs": [
+        "A tall shopfront rises above cycle rickshaws and passing pedestrians."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2023-11-29-medinipur-area/shops-and-rickshaws.webp",
+          "alt": "A tall commercial building above a busy street with pedestrians and motorcycles.",
+          "caption": "A tall commercial building above a busy street with pedestrians and motorcycles.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-11-29",
+          "location": "Medinipur area"
+        }
+      ]
+    },
+    {
+      "title": "A meal after the day",
+      "date": "2023-12-15",
+      "location": "Hyderabad",
+      "paragraphs": [
+        "Steel trays, rice and curries at the end of the day."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2023-12-15-hyderabad/rice-and-curries.webp",
+          "alt": "Rice and curries served on a steel tray.",
+          "caption": "Rice and curries served on a steel tray.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-12-15",
+          "location": "Hyderabad"
+        }
+      ]
+    },
+    {
+      "title": "Dinner in Hyderabad",
+      "date": "2023-12-16",
+      "location": "Hyderabad",
+      "paragraphs": [
+        "A plate of yellow rice and small side dishes fills the dinner table."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2023-12-16-hyderabad/biryani-at-dinner.webp",
+          "alt": "A plate of biryani with small bowls of accompaniments.",
+          "caption": "A plate of biryani with small bowls of accompaniments.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-12-16",
+          "location": "Hyderabad"
+        }
+      ]
+    },
+    {
+      "title": "Painted campus walls",
+      "date": "2023-12-18",
+      "location": "Hyderabad",
+      "paragraphs": [
+        "Murals brighten the boundary wall beneath large trees."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2023-12-18-hyderabad/murals-beneath-the-trees.webp",
+          "alt": "Colourful character murals painted along a campus boundary wall.",
+          "caption": "Colourful character murals painted along a campus boundary wall.",
+          "width": 2000,
+          "height": 1502,
+          "capturedOn": "2023-12-18",
+          "location": "Hyderabad"
+        },
+        {
+          "src": "/photos/indian-cities/2023-12-18-hyderabad/warrior-on-the-wall.webp",
+          "alt": "A painted warrior mural beneath spreading tree branches.",
+          "caption": "A painted warrior mural beneath spreading tree branches.",
+          "width": 2000,
+          "height": 1502,
+          "capturedOn": "2023-12-18",
+          "location": "Hyderabad"
+        }
+      ]
+    },
+    {
+      "title": "A colourful thali",
+      "date": "2023-12-19",
+      "location": "Hyderabad",
+      "paragraphs": [
+        "Puris, rice and small bowls of side dishes fill a colourful dinner tray."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2023-12-19-hyderabad/a-colourful-thali.webp",
+          "alt": "A thali with puris, rice and several colourful side dishes.",
+          "caption": "A thali with puris, rice and several colourful side dishes.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-12-19",
+          "location": "Hyderabad"
+        }
+      ]
+    },
+    {
+      "title": "Peacocks and green paths",
+      "date": "2025-07-03",
+      "location": "Gandhinagar",
+      "paragraphs": [
+        "Peacocks move between the lawn and a winding campus path. The evening ends around a Gujarati thali."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2025-07-03-gandhinagar/peacock-by-the-bench.webp",
+          "alt": "A peacock perched on a bench on a green campus lawn.",
+          "caption": "A peacock perched on a bench on a green campus lawn.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-07-03",
+          "location": "Gandhinagar"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-03-gandhinagar/branches-over-the-path.webp",
+          "alt": "Spreading leafy branches above a campus path.",
+          "caption": "Spreading leafy branches above a campus path.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-03",
+          "location": "Gandhinagar"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-03-gandhinagar/lizard-in-the-leaf-litter.webp",
+          "alt": "A lizard resting among dry leaves and bare earth.",
+          "caption": "A lizard resting among dry leaves and bare earth.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-07-03",
+          "location": "Gandhinagar"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-03-gandhinagar/peacock-on-the-path.webp",
+          "alt": "A peacock with a long train crossing a paved path.",
+          "caption": "A peacock with a long train crossing a paved path.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-03",
+          "location": "Gandhinagar"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-03-gandhinagar/thali-settings.webp",
+          "alt": "Empty brass bowls arranged around a thali setting.",
+          "caption": "Empty brass bowls arranged around a thali setting.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-07-03",
+          "location": "Gandhinagar"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-03-gandhinagar/gujarati-thali.webp",
+          "alt": "A Gujarati thali with small bowls, flatbreads and side dishes.",
+          "caption": "A Gujarati thali with small bowls, flatbreads and side dishes.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-07-03",
+          "location": "Gandhinagar"
+        }
+      ]
+    },
+    {
+      "title": "Handmade details and evening shops",
+      "date": "2025-07-04",
+      "location": "Gandhinagar area",
+      "paragraphs": [
+        "Small handmade objects, a green riverbank and busy evening food shops."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2025-07-04-gandhinagar-area/handmade-puzzles.webp",
+          "alt": "A man displaying small handmade wooden objects and puzzles.",
+          "caption": "A man displaying small handmade wooden objects and puzzles.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-04",
+          "location": "Gandhinagar area"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-04-gandhinagar-area/wooden-puzzle-detail.webp",
+          "alt": "Hands demonstrating a small wooden puzzle with coloured cords.",
+          "caption": "Hands demonstrating a small wooden puzzle with coloured cords.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-04",
+          "location": "Gandhinagar area"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-04-gandhinagar-area/green-riverbank.webp",
+          "alt": "Dense green vegetation along the edge of a river.",
+          "caption": "Dense green vegetation along the edge of a river.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-04",
+          "location": "Gandhinagar area"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-04-gandhinagar-area/snack-shop-front.webp",
+          "alt": "An illuminated snack shop with jars and packets behind the counter.",
+          "caption": "An illuminated snack shop with jars and packets behind the counter.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-04",
+          "location": "Gandhinagar area"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-04-gandhinagar-area/evening-food-stop.webp",
+          "alt": "People gathered outside a brightly lit food shop in the evening.",
+          "caption": "People gathered outside a brightly lit food shop in the evening.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-04",
+          "location": "Gandhinagar area"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-04-gandhinagar-area/shelves-of-snacks.webp",
+          "alt": "Rows of bags and packets of snacks on shop shelves.",
+          "caption": "Rows of bags and packets of snacks on shop shelves.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-04",
+          "location": "Gandhinagar area"
+        }
+      ]
+    },
+    {
+      "title": "Repair benches and a tea stop",
+      "date": "2025-07-23",
+      "location": "Kharagpur area",
+      "paragraphs": [
+        "A repair counter, an evening tea shop and the people at work around them."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2025-07-23-kharagpur-area/at-the-repair-bench.webp",
+          "alt": "A technician working among circuit boards, wires and test equipment.",
+          "caption": "A technician working among circuit boards, wires and test equipment.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-23",
+          "location": "Kharagpur area"
+        },
+        {
+          "src": "/photos/indian-cities/2025-07-23-kharagpur-area/an-evening-tea-shop.webp",
+          "alt": "People outside an illuminated tea-shop entrance in the evening.",
+          "caption": "People outside an illuminated tea-shop entrance in the evening.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-07-23",
+          "location": "Kharagpur area"
+        }
+      ]
+    },
+    {
+      "title": "At the food counter",
+      "date": "2025-07-26",
+      "location": "Kharagpur area",
+      "paragraphs": [
+        "A small counter opens onto a busy kitchen."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2025-07-26-kharagpur-area/busy-food-counter.webp",
+          "alt": "People gathered at a food counter in front of a kitchen.",
+          "caption": "People gathered at a food counter in front of a kitchen.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-07-26",
+          "location": "Kharagpur area"
+        }
+      ]
+    },
+    {
+      "title": "A bridge across the river",
+      "date": "2026-01-01",
+      "location": "Medinipur area",
+      "paragraphs": [
+        "A long bridge and its reflections cross the quiet water."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2026-01-01-medinipur-area/bridge-and-river.webp",
+          "alt": "Bridge piers and a long bridge crossing a broad river.",
+          "caption": "Bridge piers and a long bridge crossing a broad river.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-01-01",
+          "location": "Medinipur area"
+        }
+      ]
+    },
+    {
+      "title": "An afternoon by the water",
+      "date": "2026-05-24",
+      "location": "Kharagpur area",
+      "paragraphs": [
+        "An outing beside a blue-and-white balustrade overlooking the lake."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2026-05-24-kharagpur-area/an-outing-by-the-water.webp",
+          "alt": "A family group beside blue-and-white railings overlooking a lake.",
+          "caption": "A family group beside blue-and-white railings overlooking a lake.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-24",
+          "location": "Kharagpur area"
+        }
+      ]
+    },
+    {
+      "title": "A neighbourhood food shop",
+      "date": "2026-06-20",
+      "location": "Kharagpur area",
+      "paragraphs": [
+        "A cow stands outside a brightly lit food shop as people gather at the counter."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2026-06-20-kharagpur-area/cow-outside-the-food-shop.webp",
+          "alt": "A cow standing outside an illuminated neighbourhood food shop.",
+          "caption": "A cow standing outside an illuminated neighbourhood food shop.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-06-20",
+          "location": "Kharagpur area"
+        }
+      ]
+    },
+    {
+      "title": "The coast from above",
+      "date": "2026-07-01",
+      "location": "Chennai",
+      "paragraphs": [
+        "The approach opens onto waterways, city blocks and the long beach."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2026-07-01-chennai/waterways-from-the-air.webp",
+          "alt": "An aircraft wing above Chennai waterways and the coast.",
+          "caption": "An aircraft wing above Chennai waterways and the coast.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-07-01",
+          "location": "Chennai"
+        },
+        {
+          "src": "/photos/indian-cities/2026-07-01-chennai/city-and-long-beach.webp",
+          "alt": "A broad sandy beach and dense city blocks seen from an aircraft.",
+          "caption": "A broad sandy beach and dense city blocks seen from an aircraft.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-07-01",
+          "location": "Chennai"
+        }
+      ]
+    },
+    {
+      "title": "In the library",
+      "date": "2026-07-04",
+      "location": "Chennai",
+      "paragraphs": [
+        "Books and journals line the shelves during a short campus visit."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2026-07-04-chennai/library-shelves.webp",
+          "alt": "Books and journals arranged on library shelves.",
+          "caption": "Books and journals arranged on library shelves.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-07-04",
+          "location": "Chennai"
+        }
+      ]
+    },
+    {
+      "title": "A curved city facade",
+      "date": "2026-07-06",
+      "location": "Chennai",
+      "paragraphs": [
+        "A tall building curves around an open-sided facade beneath a clear sky."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2026-07-06-chennai/curved-building-facade.webp",
+          "alt": "A modern building with a curved, open-sided facade beneath a blue sky.",
+          "caption": "A modern building with a curved, open-sided facade beneath a blue sky.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-07-06",
+          "location": "Chennai"
+        }
+      ]
+    },
+    {
+      "title": "A Chennai dinner",
+      "date": "2026-07-07",
+      "location": "Chennai",
+      "paragraphs": [
+        "A steel tray of rice, vegetables and small bowls at dinner."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2026-07-07-chennai/dinner-on-a-steel-tray.webp",
+          "alt": "Rice, vegetables, flatbread and small bowls on a steel dinner tray.",
+          "caption": "Rice, vegetables, flatbread and small bowls on a steel dinner tray.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-07-07",
+          "location": "Chennai"
+        }
+      ]
+    },
+    {
+      "title": "Breakfast before departure",
+      "date": "2026-07-08",
+      "location": "Chennai",
+      "paragraphs": [
+        "A breakfast plate and coffee before the journey home."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/indian-cities/2026-07-08-chennai/breakfast-and-coffee.webp",
+          "alt": "A breakfast plate with a croissant, vegetables and a small metal coffee cup.",
+          "caption": "A breakfast plate with a croissant, vegetables and a small metal coffee cup.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-07-08",
+          "location": "Chennai"
+        }
+      ]
+    }
+  ],
+  "title": "Indian Cities",
+  "subtitle": "Festival colours and river walks in Bengal, campus murals in Hyderabad, peacocks and food in Gandhinagar, and a short visit to Chennai.",
+  "country": "India",
+  "location": "Kharagpur · Medinipur · Hyderabad · Gandhinagar · Chennai",
+  "category": "City visits, campus walks and everyday details",
+  "mapLocation": {
+    "label": "Indian Cities",
+    "latitude": 21.0,
+    "longitude": 78.5
+  },
+  "cover": {
+    "src": "/photos/indian-cities/2026-06-12-medinipur/clock-tower-over-the-street.webp",
+    "alt": "A tall clock tower above a busy street and roadside signs.",
+    "caption": "A tall clock tower above a busy street and roadside signs.",
+    "width": 1807,
+    "height": 2400,
+    "capturedOn": "2026-06-12",
+    "location": "Medinipur"
+  },
+  "startDate": "2023-10-24",
+  "endDate": "2026-07-08"
+}

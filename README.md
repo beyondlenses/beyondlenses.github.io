@@ -1,73 +1,45 @@
 # Beyond Lenses
 
-A personal travel photo journal inspired by the spacious photo essays on
-[Exposure](https://exposure.co/). Includes a world map of the albums, country filters,
-chapter-based trip pages, a keyboard-accessible photo viewer, photo credits,
-social preview metadata, and a sitemap. Works on mobile and without JavaScript;
-JavaScript adds linked map highlights, filters, the viewer, and reading progress.
+A personal travel photo journal with a world map, dated photo essays, country filters,
+and a keyboard-accessible viewer. Works on desktop and mobile.
 
-The Japan album contains **37 curated original photographs** in six chapters,
-captured **4–8 February 2026**. All 37 dates were read from the original photos'
-camera-local EXIF timestamps (+09:00) and their source hashes were verified.
-**Turkey, from coast to Cappadocia** contains **189 original photographs** organized into 15
-daily sections from **26 April to 10 May 2025**, with date and location labels.
-**The long road to Spiti** contains **151 original photographs** in nine daily
-sections from **15–23 September 2026**, following the journey through Shimla,
-Kinnaur, Spiti, Chandratal, and Manali.
-**Nagaland** contains **158 original photographs** in 22 dated sections from
-**8–13 December 2023**, covering Dimapur, Kigwema, Kisama, Dzükou Valley,
-Kohima, Dzüleke and Khonoma.
-**Along the coast of Victoria** contains **130 original photographs** in 13 dated sections from
-**10–18 November 2025**, covering Melbourne, Williamstown, St Kilda,
-Westerfolds Park, and the Great Ocean Road.
-**Britain, from stone to skyline** contains **176 original photographs** in 17 dated sections from
-**10–18 August 2025**, following Glasgow, Edinburgh, and London.
-**Malaysia, beyond the city lights** contains **113 original photographs** in ten dated sections from
-**12 October–25 November 2019**, covering Melaka, Kuala Lumpur and Batu Caves,
-George Town, Penang National Park, Penang Hill, and Langkawi.
-The Europe collections add **187 original photographs**, grouped by country:
+The site contains **27 albums across 15 countries**, with **3,041 selected photographs**.
 
 | Album | Photographs | Dates | Places |
 | --- | ---: | --- | --- |
-| Spring days in Saarland | 15 | 25–26 April 2024 | Dagstuhl and Saarbrücken |
-| France, between rain and light | 76 | 26–27 April 2024 | Lorraine, Metz and Paris |
-| Lisbon, in the evening light | 61 | 17–27 July 2026 | Lisbon |
-| Summer light in Helsinki | 35 | 28–30 July 2026 | Helsinki |
+| The long road to Spiti | 151 | 2026-09-15–2026-09-23 | Shimla · Kinnaur · Spiti · Chandratal · Manali |
+| Summer light in Helsinki | 35 | 2026-07-28–2026-07-30 | Helsinki |
+| Lisbon, in the evening light | 61 | 2026-07-17–2026-07-27 | Lisbon |
+| Indian Cities | 36 | 2023-10-24–2026-07-08 | Kharagpur · Medinipur · Hyderabad · Gandhinagar · Chennai |
+| Darjeeling | 81 | 2026-06-26–2026-06-28 | Darjeeling · Margaret’s Deck · Ghum · Chowrasta |
+| Arigato, Japan! | 37 | 2026-02-04–2026-02-08 | Tokyo, Nikkō & the coast |
+| Andhra Pradesh and Chhattisgarh | 134 | 2026-01-04–2026-01-08 | Visakhapatnam · Araku · Kanger Valley · Dantewada · Barsur · Chitrakote |
+| Atlanta | 97 | 2025-08-23–2025-12-23 | Atlanta, Georgia |
+| Along the coast of Victoria | 130 | 2025-11-10–2025-11-18 | Melbourne · Williamstown · St Kilda · Great Ocean Road |
+| Britain, from stone to skyline | 176 | 2025-08-10–2025-08-18 | Glasgow · Edinburgh · London |
+| Sonar Bangla | 79 | 2022-02-26–2025-07-13 | Mandarmani · Bolpur · Santiniketan · Surul · Raipur |
+| Turkey, from coast to Cappadocia | 189 | 2025-04-26–2025-05-10 | İstanbul · the Aegean · the Mediterranean · Cappadocia |
+| Daily life in Toronto | 236 | 2023-12-29–2025-04-13 | Toronto, Ontario |
+| Around Ontario | 133 | 2024-03-24–2025-02-17 | Ontario · Montreal, Quebec |
+| Maharashtra in Monsoon | 277 | 2024-08-24–2024-09-02 | Pune · Panchgani · Mahabaleshwar · Lonavala · Mulshi · Tamhini · Matheran · Mumbai |
+| The quiet of Gros Morne | 80 | 2024-05-24–2024-05-27 | Gros Morne National Park, Newfoundland & Labrador |
+| France, between rain and light | 76 | 2024-04-26–2024-04-27 | Lorraine · Metz · Paris |
+| Spring days in Saarland | 15 | 2024-04-25–2024-04-26 | Dagstuhl · Saarbrücken |
+| Vancouver | 116 | 2024-02-20–2024-02-27 | Vancouver · Bowen Island · Whistler · Deep Cove, British Columbia |
+| Dubai | 94 | 2023-12-28–2023-12-28 | Dubai |
+| Nagaland | 158 | 2023-12-08–2023-12-13 | Dimapur · Kisama · Dzükou · Kohima · Dzüleke · Khonoma |
+| Singapore | 175 | 2019-07-15–2023-10-18 | Marina Bay · Chinatown · Kent Ridge · Southern Islands |
+| Vietnam, from lanterns to terraces | 146 | 2023-05-27–2023-06-01 | Mỹ Sơn · Hội An · Huế · Ninh Bình · Sa Pa · Hà Nội |
+| California | 97 | 2023-04-08–2023-05-07 | Berkeley · San Francisco · Marin County |
+| Hente Dekho Kolkata | 58 | 2021-10-02–2022-12-22 | Kumortuli · Hooghly riverfront · College Street · Metcalfe Hall · Park Street |
+| Sikkim | 61 | 2022-04-01–2022-04-03 | Gangtok · Tsomgo Lake · Nathu La · Teesta Valley |
+| Malaysia, beyond the city lights | 113 | 2019-10-12–2019-11-25 | Melaka · Kuala Lumpur · Penang · Langkawi |
 
-The Atlanta, California and Vietnam collections add **340 original photographs**:
-
-| Album | Photographs | Dates | Places |
-| --- | ---: | --- | --- |
-| Atlanta | 97 | 23 August–23 December 2025 | Georgia Tech, Sweet Auburn, downtown and Piedmont Park |
-| California | 97 | 8 April–7 May 2023 | Berkeley, Sibley, San Francisco, Sausalito and Bolinas |
-| Vietnam, from lanterns to terraces | 146 | 27 May–1 June 2023 | Mỹ Sơn, Hội An, Huế, Ninh Bình, Sa Pa and Hà Nội |
-
-The Canada collections contain **565 original photographs**:
-
-| Album | Photographs | Dates |
-| --- | ---: | --- |
-| Daily life in Toronto | 236 | 29 December 2023–13 April 2025 |
-| Around Ontario | 133 | 24 March 2024–17 February 2025 |
-| The quiet of Gros Morne | 80 | 24–27 May 2024 |
-| Vancouver | 116 | 20–27 February 2024 |
-
-**Dubai** adds **94 original photographs** from **28 December 2023**, covering
-Downtown Dubai, Jumeirah, Al Fahidi, Al Seef and Dubai Creek.
-**Singapore** adds **175 original photographs** in **47 dated sections** from
-**15 July 2019–18 October 2023**, covering river walks, Chinatown, Little India,
-the Botanic Gardens, campus life, the Southern Ridges and coastal visits.
-**Andhra Pradesh and Chhattisgarh** adds **134 original photographs** in **22 dated sections** from
-**4–8 January 2026**, following Visakhapatnam and Araku into Bastar,
-Kanger Valley, Dantewada, Barsur and Chitrakote.
-**Sikkim** adds **61 photographs** from **1–3 April 2022**, and **Darjeeling** adds **81 photographs** from **26–28 June 2026**.
-**Sonar Bangla** adds **79 photographs** from Mandarmani and the Bolpur–Santiniketan area,
-captured **26–27 February 2022** and **12–13 July 2025**. **Hente Dekho Kolkata** adds
-**58 photographs** from **2 October 2021, 5 February 2022 and 22 December 2022**.
-The site contains **26 albums across 15 countries**.
-
-All albums except Japan use Cloudflare R2; their local WebP exports are ignored
-by Git. The existing Japan photographs remain in the repository. Gros Morne’s
-stock placeholders and sample text have been replaced with original photographs.
+Camera-backup additions are selected after full chronological contact sheets and larger
+shortlist checks. Original capture dates and source hashes are recorded in the selection
+manifests. Originals and private review sheets stay outside the website. New exports
+use Cloudflare R2; local WebP files remain ignored by Git. Existing tracked Japan
+photographs are retained.
 
 ## Run locally
 
