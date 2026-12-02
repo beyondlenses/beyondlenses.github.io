@@ -2,14 +2,14 @@
   "slug": "toronto",
   "photoStorage": "r2",
   "title": "Daily life in Toronto",
-  "subtitle": "First winter walks, island sunsets, shared meals and games, autumn festivals and the return of spring.",
+  "subtitle": "Winter walks, spring blossoms and summer streets, public gatherings, music by the harbour and daily life across the seasons.",
   "country": "Canada",
   "location": "Toronto, Ontario",
   "category": "A city through the seasons",
   "order": 6,
   "demo": false,
   "startDate": "2023-12-29",
-  "endDate": "2025-04-13",
+  "endDate": "2025-04-25",
   "showChapterIndex": false,
   "cover": {
     "src": "/photos/toronto/2024-09-27-toronto/toronto-skyline.webp",
@@ -1331,6 +1331,2042 @@
           "width": 1125,
           "height": 2000,
           "capturedOn": "2024-04-13",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Music with friends",
+      "date": "2024-04-14",
+      "location": "Toronto",
+      "paragraphs": [
+        "An afternoon of music and conversation indoors."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-04-14-toronto/friends-playing-guitar-and-singing-together.webp",
+          "alt": "Friends playing guitar and singing together.",
+          "caption": "Friends playing guitar and singing together.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-14",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Painted streets and a night skyline",
+      "date": "2024-04-15",
+      "location": "Toronto",
+      "paragraphs": [
+        "Painted walls in daylight and lights across the city after dark."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-04-15-toronto/a-painted-wall-beside-a-quiet-toronto-street.webp",
+          "alt": "A painted wall beside a quiet Toronto street.",
+          "caption": "A painted wall beside a quiet Toronto street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-15",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-04-15-toronto/city-lights-beneath-scattered-clouds-after-dark.webp",
+          "alt": "City lights beneath scattered clouds after dark.",
+          "caption": "City lights beneath scattered clouds after dark.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-15",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Spring on campus",
+      "date": "2024-04-16",
+      "location": "Toronto",
+      "paragraphs": [
+        "Stone buildings and pink blossoms against a clear spring sky."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-04-16-toronto/historic-university-buildings-beneath-a-clear-blue-sky.webp",
+          "alt": "Historic university buildings beneath a clear blue sky.",
+          "caption": "Historic university buildings beneath a clear blue sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-16",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-04-16-toronto/visitors-beneath-pink-flowering-trees-on-a-campus-lawn.webp",
+          "alt": "Visitors beneath pink flowering trees on a campus lawn.",
+          "caption": "Visitors beneath pink flowering trees on a campus lawn.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-16",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-04-16-toronto/pink-blossoms-against-the-blue-spring-sky.webp",
+          "alt": "Pink blossoms against the blue spring sky.",
+          "caption": "Pink blossoms against the blue spring sky.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-16",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A table with friends",
+      "date": "2024-04-19",
+      "location": "Toronto",
+      "paragraphs": [
+        "A shared dinner around a long restaurant table."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-04-19-toronto/friends-gathered-around-a-restaurant-table-for-dinner.webp",
+          "alt": "Friends gathered around a restaurant table for dinner.",
+          "caption": "Friends gathered around a restaurant table for dinner.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-19",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "On the way out of the city",
+      "date": "2024-04-20",
+      "location": "Toronto",
+      "paragraphs": [
+        "Glass-roofed walkways, colourful murals and large sculptural forms along the journey."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-04-20-toronto/a-long-glass-roofed-pedestrian-walkway.webp",
+          "alt": "A long glass-roofed pedestrian walkway.",
+          "caption": "A long glass-roofed pedestrian walkway.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-04-20",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-04-20-toronto/a-colourful-mural-with-the-words-love-always-wins.webp",
+          "alt": "A colourful mural with the words Love Always Wins.",
+          "caption": "A colourful mural with the words Love Always Wins.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-20",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-04-20-toronto/large-dark-sculptural-forms-beneath-an-airport-terminal-roof.webp",
+          "alt": "Large dark sculptural forms beneath an airport terminal roof.",
+          "caption": "Large dark sculptural forms beneath an airport terminal roof.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-04-20",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Tulips by the house",
+      "date": "2024-05-01",
+      "location": "Toronto",
+      "paragraphs": [
+        "Tulips bring colour to a small front garden."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-01-toronto/yellow-and-red-tulips-outside-a-brick-house.webp",
+          "alt": "Yellow and red tulips outside a brick house.",
+          "caption": "Yellow and red tulips outside a brick house.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-01",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "City streets and a campus gathering",
+      "date": "2024-05-02",
+      "location": "Toronto",
+      "paragraphs": [
+        "Shopfront murals and billboards lead to an evening among tents and placards on the university grounds."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-02-toronto/a-brightly-painted-mural-beside-a-shop-entrance.webp",
+          "alt": "A brightly painted mural beside a shop entrance.",
+          "caption": "A brightly painted mural beside a shop entrance.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-02",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-02-toronto/a-painted-portrait-on-a-yellow-wall.webp",
+          "alt": "A painted portrait on a yellow wall.",
+          "caption": "A painted portrait on a yellow wall.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-05-02",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-02-toronto/large-billboards-above-a-busy-downtown-intersection.webp",
+          "alt": "Large billboards above a busy downtown intersection.",
+          "caption": "Large billboards above a busy downtown intersection.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-02",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-02-toronto/placards-among-the-trees-at-a-campus-demonstration.webp",
+          "alt": "Placards among the trees at a campus demonstration.",
+          "caption": "Placards among the trees at a campus demonstration.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-02",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-02-toronto/a-campus-lawn-and-tents-beneath-the-evening-sky.webp",
+          "alt": "A campus lawn and tents beneath the evening sky.",
+          "caption": "A campus lawn and tents beneath the evening sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-02",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Front gardens and a rainy gathering",
+      "date": "2024-05-03",
+      "location": "Toronto",
+      "paragraphs": [
+        "Small front gardens and umbrellas around the campus grounds."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-03-toronto/spring-flowers-behind-an-iron-fence-outside-a-brick-house.webp",
+          "alt": "Spring flowers behind an iron fence outside a brick house.",
+          "caption": "Spring flowers behind an iron fence outside a brick house.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-03",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-03-toronto/people-gathered-with-umbrellas-in-front-of-stone-campus-buildings.webp",
+          "alt": "People gathered with umbrellas in front of stone campus buildings.",
+          "caption": "People gathered with umbrellas in front of stone campus buildings.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-03",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-03-toronto/a-banner-displayed-on-fencing-around-the-campus-lawn.webp",
+          "alt": "A banner displayed on fencing around the campus lawn.",
+          "caption": "A banner displayed on fencing around the campus lawn.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-03",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Red tulips",
+      "date": "2024-05-05",
+      "location": "Toronto",
+      "paragraphs": [
+        "A bright patch of red beside a neighbourhood garden fence."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-05-toronto/red-tulips-beside-an-iron-garden-fence.webp",
+          "alt": "Red tulips beside an iron garden fence.",
+          "caption": "Red tulips beside an iron garden fence.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-05-05",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A flowering neighbourhood tree",
+      "date": "2024-05-06",
+      "location": "Toronto",
+      "paragraphs": [
+        "Pink blossoms brighten a residential street."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-06-toronto/a-pink-flowering-tree-beside-a-house.webp",
+          "alt": "A pink flowering tree beside a house.",
+          "caption": "A pink flowering tree beside a house.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-05-06",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A march through downtown",
+      "date": "2024-05-07",
+      "location": "Toronto",
+      "paragraphs": [
+        "Crowds, flags and banners move between the buildings of downtown Toronto."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-07-toronto/flags-and-placards-above-a-dense-downtown-crowd.webp",
+          "alt": "Flags and placards above a dense downtown crowd.",
+          "caption": "Flags and placards above a dense downtown crowd.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-07",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-07-toronto/a-march-filling-a-street-between-tall-buildings.webp",
+          "alt": "A march filling a street between tall buildings.",
+          "caption": "A march filling a street between tall buildings.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-07",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-07-toronto/demonstrators-carrying-a-large-banner-along-a-shopping-street.webp",
+          "alt": "Demonstrators carrying a large banner along a shopping street.",
+          "caption": "Demonstrators carrying a large banner along a shopping street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-07",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-07-toronto/people-gathered-around-a-downtown-square.webp",
+          "alt": "People gathered around a downtown square.",
+          "caption": "People gathered around a downtown square.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-07",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Tents and a street portrait",
+      "date": "2024-05-09",
+      "location": "Toronto",
+      "paragraphs": [
+        "A campus encampment in the evening and a painted portrait on a nearby street."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-09-toronto/colourful-tents-on-a-university-lawn-in-the-evening.webp",
+          "alt": "Colourful tents on a university lawn in the evening.",
+          "caption": "Colourful tents on a university lawn in the evening.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-09",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-09-toronto/a-large-monochrome-portrait-on-a-street-display.webp",
+          "alt": "A large monochrome portrait on a street display.",
+          "caption": "A large monochrome portrait on a street display.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-05-09",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Handmade banners",
+      "date": "2024-05-12",
+      "location": "Toronto",
+      "paragraphs": [
+        "Handmade signs and painted banners line the campus fencing."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-12-toronto/handmade-posters-displayed-on-fencing-around-a-campus-lawn.webp",
+          "alt": "Handmade posters displayed on fencing around a campus lawn.",
+          "caption": "Handmade posters displayed on fencing around a campus lawn.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-12",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-12-toronto/a-painted-watermelon-banner-on-campus-fencing.webp",
+          "alt": "A painted watermelon banner on campus fencing.",
+          "caption": "A painted watermelon banner on campus fencing.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-12",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A piano on the pavement",
+      "date": "2024-05-13",
+      "location": "Toronto",
+      "paragraphs": [
+        "An upright piano waits beside the pavement."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-13-toronto/an-upright-piano-standing-outside-a-neighbourhood-shop.webp",
+          "alt": "An upright piano standing outside a neighbourhood shop.",
+          "caption": "An upright piano standing outside a neighbourhood shop.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-13",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A painted interior",
+      "date": "2024-05-16",
+      "location": "Toronto",
+      "paragraphs": [
+        "A warm-toned architectural mural fills an interior wall."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-16-toronto/a-painted-architectural-mural-on-an-interior-wall.webp",
+          "alt": "A painted architectural mural on an interior wall.",
+          "caption": "A painted architectural mural on an interior wall.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-16",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "At the fruit shop",
+      "date": "2024-05-17",
+      "location": "Toronto",
+      "paragraphs": [
+        "Rows of colourful fruit fill the shop display."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-17-toronto/melons-and-other-fruit-arranged-in-a-grocery-shop.webp",
+          "alt": "Melons and other fruit arranged in a grocery shop.",
+          "caption": "Melons and other fruit arranged in a grocery shop.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-17",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Garden flowers and a painted pub",
+      "date": "2024-05-18",
+      "location": "Toronto",
+      "paragraphs": [
+        "Flowering shrubs and a brightly painted building along a neighbourhood walk."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-18-toronto/pink-flowering-shrubs-beside-a-house-and-iron-fence.webp",
+          "alt": "Pink flowering shrubs beside a house and iron fence.",
+          "caption": "Pink flowering shrubs beside a house and iron fence.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-18",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-18-toronto/a-pub-facade-covered-with-colourful-murals.webp",
+          "alt": "A pub facade covered with colourful murals.",
+          "caption": "A pub facade covered with colourful murals.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-18",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Red leaves in spring",
+      "date": "2024-05-20",
+      "location": "Toronto",
+      "paragraphs": [
+        "A red-leaved tree stands out against the surrounding green."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-20-toronto/a-red-leaved-tree-beside-the-green-campus-lawn.webp",
+          "alt": "A red-leaved tree beside the green campus lawn.",
+          "caption": "A red-leaved tree beside the green campus lawn.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-05-20",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-20-toronto/red-and-green-leaves-in-close-detail.webp",
+          "alt": "Red and green leaves in close detail.",
+          "caption": "Red and green leaves in close detail.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-05-20",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A campus march",
+      "date": "2024-05-22",
+      "location": "Toronto",
+      "paragraphs": [
+        "The route passes stone college buildings, broad lawns and tree-lined paths."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-22-toronto/people-carrying-placards-in-front-of-university-college.webp",
+          "alt": "People carrying placards in front of University College.",
+          "caption": "People carrying placards in front of University College.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-22",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-22-toronto/a-long-banner-carried-along-a-campus-path.webp",
+          "alt": "A long banner carried along a campus path.",
+          "caption": "A long banner carried along a campus path.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-22",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-22-toronto/marchers-carrying-a-varsity-blues-banner.webp",
+          "alt": "Marchers carrying a Varsity Blues banner.",
+          "caption": "Marchers carrying a Varsity Blues banner.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-22",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-22-toronto/a-crowd-passing-a-broad-columned-campus-building.webp",
+          "alt": "A crowd passing a broad columned campus building.",
+          "caption": "A crowd passing a broad columned campus building.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-22",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-22-toronto/flags-and-placards-among-trees-and-old-campus-buildings.webp",
+          "alt": "Flags and placards among trees and old campus buildings.",
+          "caption": "Flags and placards among trees and old campus buildings.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-22",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "The city from above",
+      "date": "2024-05-27",
+      "location": "Toronto",
+      "paragraphs": [
+        "A grid of street lights appears beneath the aircraft after dark."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-27-toronto/a-wide-grid-of-city-lights-seen-from-an-aircraft-at-night.webp",
+          "alt": "A wide grid of city lights seen from an aircraft at night.",
+          "caption": "A wide grid of city lights seen from an aircraft at night.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-27",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A small street illustration",
+      "date": "2024-05-29",
+      "location": "Toronto",
+      "paragraphs": [
+        "An illustrated poster adds colour beside the pavement."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-29-toronto/a-colourful-illustrated-poster-attached-to-a-street-pole.webp",
+          "alt": "A colourful illustrated poster attached to a street pole.",
+          "caption": "A colourful illustrated poster attached to a street pole.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-05-29",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Paint along the pavement",
+      "date": "2024-05-30",
+      "location": "Toronto",
+      "paragraphs": [
+        "Painted walls and evening light along the neighbourhood streets."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-30-toronto/a-mural-covered-wall-beside-a-city-pavement.webp",
+          "alt": "A mural-covered wall beside a city pavement.",
+          "caption": "A mural-covered wall beside a city pavement.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-30",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-30-toronto/evening-light-along-a-street-with-tram-wires.webp",
+          "alt": "Evening light along a street with tram wires.",
+          "caption": "Evening light along a street with tram wires.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-30",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A church garden and painted shops",
+      "date": "2024-05-31",
+      "location": "Toronto",
+      "paragraphs": [
+        "A small church garden, colourful shopfronts and a stone facade."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-05-31-toronto/a-garden-and-sculpture-outside-a-stone-church.webp",
+          "alt": "A garden and sculpture outside a stone church.",
+          "caption": "A garden and sculpture outside a stone church.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-31",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-31-toronto/a-shopfront-decorated-with-colourful-painted-panels.webp",
+          "alt": "A shopfront decorated with colourful painted panels.",
+          "caption": "A shopfront decorated with colourful painted panels.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-31",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-05-31-toronto/a-stone-church-beside-a-sunny-city-street.webp",
+          "alt": "A stone church beside a sunny city street.",
+          "caption": "A stone church beside a sunny city street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-05-31",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A June march",
+      "date": "2024-06-08",
+      "location": "Toronto",
+      "paragraphs": [
+        "A march passes city shopfronts and gathers between downtown buildings."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-08-toronto/people-marching-past-downtown-shopfronts-with-flags-and-placards.webp",
+          "alt": "People marching past downtown shopfronts with flags and placards.",
+          "caption": "People marching past downtown shopfronts with flags and placards.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-08",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-08-toronto/a-crowd-beneath-flags-at-a-busy-city-intersection.webp",
+          "alt": "A crowd beneath flags at a busy city intersection.",
+          "caption": "A crowd beneath flags at a busy city intersection.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-08",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-08-toronto/a-broad-crowd-gathered-in-front-of-downtown-buildings.webp",
+          "alt": "A broad crowd gathered in front of downtown buildings.",
+          "caption": "A broad crowd gathered in front of downtown buildings.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-08",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Buildings and harbour light",
+      "date": "2024-06-09",
+      "location": "Toronto",
+      "paragraphs": [
+        "Evening light reaches the waterfront and city buildings."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-09-toronto/tall-city-buildings-reflecting-the-evening-sky.webp",
+          "alt": "Tall city buildings reflecting the evening sky.",
+          "caption": "Tall city buildings reflecting the evening sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-09",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-09-toronto/clouds-and-evening-light-above-the-harbour.webp",
+          "alt": "Clouds and evening light above the harbour.",
+          "caption": "Clouds and evening light above the harbour.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-09",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Brickwork, roses and handmade signs",
+      "date": "2024-06-12",
+      "location": "Toronto",
+      "paragraphs": [
+        "A neighbourhood walk passes decorative brickwork, roses and campus posters."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-12-toronto/a-brick-building-with-decorative-domed-roof-details.webp",
+          "alt": "A brick building with decorative domed roof details.",
+          "caption": "A brick building with decorative domed roof details.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-12",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-12-toronto/red-roses-flowering-beside-an-iron-fence.webp",
+          "alt": "Red roses flowering beside an iron fence.",
+          "caption": "Red roses flowering beside an iron fence.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-12",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-12-toronto/handmade-posters-covering-a-section-of-campus-fencing.webp",
+          "alt": "Handmade posters covering a section of campus fencing.",
+          "caption": "Handmade posters covering a section of campus fencing.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-12",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A summer fair and a journey downtown",
+      "date": "2024-06-16",
+      "location": "Toronto",
+      "paragraphs": [
+        "Animal pens, food stalls, music and kites fill Downsview Park before the journey downtown."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/visitors-beside-a-camel-in-a-fenced-enclosure.webp",
+          "alt": "Visitors beside a camel in a fenced enclosure.",
+          "caption": "Visitors beside a camel in a fenced enclosure.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/visitors-watching-animals-inside-a-small-fenced-pen.webp",
+          "alt": "Visitors watching animals inside a small fenced pen.",
+          "caption": "Visitors watching animals inside a small fenced pen.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/a-long-mural-covered-wall-beside-the-park.webp",
+          "alt": "A long mural-covered wall beside the park.",
+          "caption": "A long mural-covered wall beside the park.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/a-takeaway-sandwich-served-in-an-open-carton.webp",
+          "alt": "A takeaway sandwich served in an open carton.",
+          "caption": "A takeaway sandwich served in an open carton.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/visitors-gathered-in-front-of-an-outdoor-stage.webp",
+          "alt": "Visitors gathered in front of an outdoor stage.",
+          "caption": "Visitors gathered in front of an outdoor stage.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/a-small-red-and-white-kite-against-a-cloud-streaked-sky.webp",
+          "alt": "A small red and white kite against a cloud-streaked sky.",
+          "caption": "A small red and white kite against a cloud-streaked sky.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/rows-of-white-tents-on-the-grass-at-an-outdoor-fair.webp",
+          "alt": "Rows of white tents on the grass at an outdoor fair.",
+          "caption": "Rows of white tents on the grass at an outdoor fair.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/a-green-park-landscape-beneath-a-wide-blue-sky.webp",
+          "alt": "A green park landscape beneath a wide blue sky.",
+          "caption": "A green park landscape beneath a wide blue sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/a-path-climbing-a-broad-grassy-hill.webp",
+          "alt": "A path climbing a broad grassy hill.",
+          "caption": "A path climbing a broad grassy hill.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downsview Park, Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-16-toronto/an-ornate-historic-corner-building-beneath-a-blue-sky.webp",
+          "alt": "An ornate historic corner building beneath a blue sky.",
+          "caption": "An ornate historic corner building beneath a blue sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-16",
+          "location": "Downtown Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Souvenirs behind the counter",
+      "date": "2024-06-19",
+      "location": "Toronto",
+      "paragraphs": [
+        "Small souvenirs fill a brightly lit shop."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-19-toronto/rows-of-souvenirs-behind-a-shop-counter.webp",
+          "alt": "Rows of souvenirs behind a shop counter.",
+          "caption": "Rows of souvenirs behind a shop counter.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-19",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A carving and a city park",
+      "date": "2024-06-20",
+      "location": "Toronto",
+      "paragraphs": [
+        "A carved wooden figure and an open green square along the walk."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-20-toronto/a-carved-wooden-figure-beside-a-neighbourhood-pavement.webp",
+          "alt": "A carved wooden figure beside a neighbourhood pavement.",
+          "caption": "A carved wooden figure beside a neighbourhood pavement.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-20",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-20-toronto/trees-and-a-fountain-in-a-green-city-square.webp",
+          "alt": "Trees and a fountain in a green city square.",
+          "caption": "Trees and a fountain in a green city square.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-20",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A painted portrait on the pavement",
+      "date": "2024-06-21",
+      "location": "Toronto",
+      "paragraphs": [
+        "A colourful portrait brightens the wall beside a pedestrian route."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-21-toronto/a-colourful-painted-portrait-on-a-low-wall.webp",
+          "alt": "A colourful painted portrait on a low wall.",
+          "caption": "A colourful painted portrait on a low wall.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-21",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Night streets and garden roses",
+      "date": "2024-06-22",
+      "location": "Toronto",
+      "paragraphs": [
+        "A quiet street after midnight, followed by pink roses in a front garden."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-22-toronto/a-quiet-tree-lined-city-street-illuminated-at-night.webp",
+          "alt": "A quiet tree-lined city street illuminated at night.",
+          "caption": "A quiet tree-lined city street illuminated at night.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-22",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-22-toronto/pink-roses-growing-beside-a-garden-fence.webp",
+          "alt": "Pink roses growing beside a garden fence.",
+          "caption": "Pink roses growing beside a garden fence.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-22",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Small details in the neighbourhood",
+      "date": "2024-06-23",
+      "location": "Toronto",
+      "paragraphs": [
+        "New buildings, a handmade food display and a cat in a garden."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-23-toronto/a-stepped-modern-building-above-a-neighbourhood-street.webp",
+          "alt": "A stepped modern building above a neighbourhood street.",
+          "caption": "A stepped modern building above a neighbourhood street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-23",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-23-toronto/handmade-knitted-fast-food-items-in-a-display-case.webp",
+          "alt": "Handmade knitted fast-food items in a display case.",
+          "caption": "Handmade knitted fast-food items in a display case.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-23",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-23-toronto/a-narrow-residential-lane-beneath-overhead-wires.webp",
+          "alt": "A narrow residential lane beneath overhead wires.",
+          "caption": "A narrow residential lane beneath overhead wires.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-23",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-23-toronto/a-black-cat-walking-through-a-leafy-garden.webp",
+          "alt": "A black cat walking through a leafy garden.",
+          "caption": "A black cat walking through a leafy garden.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-23",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A blue tower after dark",
+      "date": "2024-06-24",
+      "location": "Toronto",
+      "paragraphs": [
+        "The illuminated CN Tower rises beyond the neighbourhood streets."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-24-toronto/the-cn-tower-illuminated-blue-above-a-street-at-night.webp",
+          "alt": "The CN Tower illuminated blue above a street at night.",
+          "caption": "The CN Tower illuminated blue above a street at night.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-24",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Summer garden flowers",
+      "date": "2024-06-26",
+      "location": "Toronto",
+      "paragraphs": [
+        "White daisies and orange lilies line the pavement."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-26-toronto/white-daisies-in-a-small-front-garden.webp",
+          "alt": "White daisies in a small front garden.",
+          "caption": "White daisies in a small front garden.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-26",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-26-toronto/orange-lilies-flowering-beside-a-garden-fence.webp",
+          "alt": "Orange lilies flowering beside a garden fence.",
+          "caption": "Orange lilies flowering beside a garden fence.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-26",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Tower and streetcar wires",
+      "date": "2024-06-27",
+      "location": "Toronto",
+      "paragraphs": [
+        "The skyline appears between rooftops and tram wires."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-27-toronto/the-cn-tower-rising-beyond-neighbourhood-rooftops.webp",
+          "alt": "The CN Tower rising beyond neighbourhood rooftops.",
+          "caption": "The CN Tower rising beyond neighbourhood rooftops.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-27",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-27-toronto/a-city-street-beneath-overhead-streetcar-wires.webp",
+          "alt": "A city street beneath overhead streetcar wires.",
+          "caption": "A city street beneath overhead streetcar wires.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-27",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Leaves and a painted wall",
+      "date": "2024-06-28",
+      "location": "Toronto",
+      "paragraphs": [
+        "Garden leaves and a painted wall along the neighbourhood route."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-28-toronto/patterned-green-leaves-and-small-purple-flowers.webp",
+          "alt": "Patterned green leaves and small purple flowers.",
+          "caption": "Patterned green leaves and small purple flowers.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-28",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-28-toronto/a-painted-mural-on-a-low-brick-wall.webp",
+          "alt": "A painted mural on a low brick wall.",
+          "caption": "A painted mural on a low brick wall.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-28",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Shops and music by the harbour",
+      "date": "2024-06-29",
+      "location": "Toronto",
+      "paragraphs": [
+        "Souvenir shops and a simple meal lead to an outdoor concert beside the water."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-29-toronto/a-spanish-flag-draped-across-the-bonnet-of-a-parked-car.webp",
+          "alt": "A Spanish flag draped across the bonnet of a parked car.",
+          "caption": "A Spanish flag draped across the bonnet of a parked car.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-29",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-29-toronto/rows-of-colourful-souvenir-magnets-in-a-shop-display.webp",
+          "alt": "Rows of colourful souvenir magnets in a shop display.",
+          "caption": "Rows of colourful souvenir magnets in a shop display.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-29",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-29-toronto/toronto-and-canada-shirts-hanging-in-a-souvenir-shop.webp",
+          "alt": "Toronto and Canada shirts hanging in a souvenir shop.",
+          "caption": "Toronto and Canada shirts hanging in a souvenir shop.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-29",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-29-toronto/a-takeaway-snack-served-on-a-paper-lined-tray.webp",
+          "alt": "A takeaway snack served on a paper-lined tray.",
+          "caption": "A takeaway snack served on a paper-lined tray.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-29",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-29-toronto/an-outdoor-stage-beneath-a-broad-metal-canopy.webp",
+          "alt": "An outdoor stage beneath a broad metal canopy.",
+          "caption": "An outdoor stage beneath a broad metal canopy.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-29",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-29-toronto/musicians-performing-on-an-illuminated-waterfront-stage.webp",
+          "alt": "Musicians performing on an illuminated waterfront stage.",
+          "caption": "Musicians performing on an illuminated waterfront stage.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-29",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-29-toronto/a-tall-masted-sailing-ship-beside-the-waterfront.webp",
+          "alt": "A tall-masted sailing ship beside the waterfront.",
+          "caption": "A tall-masted sailing ship beside the waterfront.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-29",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-06-29-toronto/an-audience-watching-a-concert-beneath-an-illuminated-canopy.webp",
+          "alt": "An audience watching a concert beneath an illuminated canopy.",
+          "caption": "An audience watching a concert beneath an illuminated canopy.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-29",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Pride: crowds, flags and floats",
+      "date": "2024-06-30",
+      "location": "Downtown Toronto · Pride parade",
+      "paragraphs": [
+        "Crowds line the route as colourful floats, dance groups and flags pass through downtown."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/the-historic-clock-tower-of-old-city-hall-above-visitors.webp",
+          "alt": "The historic clock tower of Old City Hall above visitors.",
+          "caption": "The historic clock tower of Old City Hall above visitors.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-spectator-watching-the-parade-from-another-person-s-shoulders.webp",
+          "alt": "A spectator watching the parade from another person's shoulders.",
+          "caption": "A spectator watching the parade from another person's shoulders.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/crowds-and-rainbow-flags-filling-a-downtown-street.webp",
+          "alt": "Crowds and rainbow flags filling a downtown street.",
+          "caption": "Crowds and rainbow flags filling a downtown street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/marchers-carrying-rainbow-flags-along-the-parade-route.webp",
+          "alt": "Marchers carrying rainbow flags along the parade route.",
+          "caption": "Marchers carrying rainbow flags along the parade route.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/marchers-beneath-large-flower-shaped-balloons.webp",
+          "alt": "Marchers beneath large flower-shaped balloons.",
+          "caption": "Marchers beneath large flower-shaped balloons.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-performer-moving-with-long-flowing-ribbons.webp",
+          "alt": "A performer moving with long flowing ribbons.",
+          "caption": "A performer moving with long flowing ribbons.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-dance-group-in-coordinated-blue-and-purple-outfits.webp",
+          "alt": "A dance group in coordinated blue and purple outfits.",
+          "caption": "A dance group in coordinated blue and purple outfits.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/people-riding-a-rainbow-decorated-pedal-trolley.webp",
+          "alt": "People riding a rainbow-decorated pedal trolley.",
+          "caption": "People riding a rainbow-decorated pedal trolley.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-parade-float-framed-by-a-large-rainbow-heart.webp",
+          "alt": "A parade float framed by a large rainbow heart.",
+          "caption": "A parade float framed by a large rainbow heart.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/marchers-in-colourful-tennis-outfits-carrying-rackets.webp",
+          "alt": "Marchers in colourful tennis outfits carrying rackets.",
+          "caption": "Marchers in colourful tennis outfits carrying rackets.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/performers-riding-on-a-bright-red-parade-float.webp",
+          "alt": "Performers riding on a bright red parade float.",
+          "caption": "Performers riding on a bright red parade float.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/people-on-a-float-decorated-with-green-and-white-balloons.webp",
+          "alt": "People on a float decorated with green and white balloons.",
+          "caption": "People on a float decorated with green and white balloons.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-marcher-waving-a-large-rainbow-flag.webp",
+          "alt": "A marcher waving a large rainbow flag.",
+          "caption": "A marcher waving a large rainbow flag.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-performer-in-a-red-feathered-headdress-beside-a-vehicle.webp",
+          "alt": "A performer in a red feathered headdress beside a vehicle.",
+          "caption": "A performer in a red feathered headdress beside a vehicle.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/performers-waving-large-flowing-rainbow-coloured-flags.webp",
+          "alt": "Performers waving large flowing rainbow-coloured flags.",
+          "caption": "Performers waving large flowing rainbow-coloured flags.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/marchers-moving-along-the-parade-route-beside-spectators.webp",
+          "alt": "Marchers moving along the parade route beside spectators.",
+          "caption": "Marchers moving along the parade route beside spectators.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        }
+      ]
+    },
+    {
+      "title": "Pride: music and street celebrations",
+      "date": "2024-06-30",
+      "location": "Downtown Toronto · Pride parade",
+      "paragraphs": [
+        "Drums, costumes, flags and dancing continue along the afternoon route."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/people-waving-from-a-brightly-decorated-pride-float.webp",
+          "alt": "People waving from a brightly decorated Pride float.",
+          "caption": "People waving from a brightly decorated Pride float.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/marchers-carrying-a-banner-and-flags.webp",
+          "alt": "Marchers carrying a banner and flags.",
+          "caption": "Marchers carrying a banner and flags.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-performer-in-orange-robes-beside-rainbow-balloons.webp",
+          "alt": "A performer in orange robes beside rainbow balloons.",
+          "caption": "A performer in orange robes beside rainbow balloons.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-performer-in-a-bright-pink-dress-above-the-parade-route.webp",
+          "alt": "A performer in a bright pink dress above the parade route.",
+          "caption": "A performer in a bright pink dress above the parade route.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/smiling-marchers-waving-rainbow-flags.webp",
+          "alt": "Smiling marchers waving rainbow flags.",
+          "caption": "Smiling marchers waving rainbow flags.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/an-oversized-inflatable-animal-passing-through-the-parade.webp",
+          "alt": "An oversized inflatable animal passing through the parade.",
+          "caption": "An oversized inflatable animal passing through the parade.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/spectators-watching-the-parade-from-a-shopfront-ledge.webp",
+          "alt": "Spectators watching the parade from a shopfront ledge.",
+          "caption": "Spectators watching the parade from a shopfront ledge.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-performer-dancing-in-a-red-dress.webp",
+          "alt": "A performer dancing in a red dress.",
+          "caption": "A performer dancing in a red dress.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/a-performer-in-yellow-beside-colourful-balloons.webp",
+          "alt": "A performer in yellow beside colourful balloons.",
+          "caption": "A performer in yellow beside colourful balloons.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/drummers-marching-in-matching-green-shirts.webp",
+          "alt": "Drummers marching in matching green shirts.",
+          "caption": "Drummers marching in matching green shirts.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/marchers-wearing-colourful-animal-costumes.webp",
+          "alt": "Marchers wearing colourful animal costumes.",
+          "caption": "Marchers wearing colourful animal costumes.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/large-rainbow-flags-above-a-busy-parade-street.webp",
+          "alt": "Large rainbow flags above a busy parade street.",
+          "caption": "Large rainbow flags above a busy parade street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/marchers-in-bright-red-outfits-beside-a-parade-vehicle.webp",
+          "alt": "Marchers in bright red outfits beside a parade vehicle.",
+          "caption": "Marchers in bright red outfits beside a parade vehicle.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        },
+        {
+          "src": "/photos/toronto/2024-06-30-downtown-toronto-pride-parade/marchers-carrying-rainbow-umbrellas-and-flags.webp",
+          "alt": "Marchers carrying rainbow umbrellas and flags.",
+          "caption": "Marchers carrying rainbow umbrellas and flags.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Downtown Toronto · Pride parade"
+        }
+      ]
+    },
+    {
+      "title": "After the parade",
+      "date": "2024-06-30",
+      "location": "Toronto",
+      "paragraphs": [
+        "Wraps and coffee at the end of the afternoon."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-06-30-toronto/wraps-and-cups-of-coffee-on-a-restaurant-tray.webp",
+          "alt": "Wraps and cups of coffee on a restaurant tray.",
+          "caption": "Wraps and cups of coffee on a restaurant tray.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-06-30",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Summer colour in the front gardens",
+      "date": "2024-07-01",
+      "location": "Toronto",
+      "paragraphs": [
+        "White hydrangeas and bright lilies fill small neighbourhood gardens."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-01-toronto/white-hydrangeas-flowering-beside-a-house.webp",
+          "alt": "White hydrangeas flowering beside a house.",
+          "caption": "White hydrangeas flowering beside a house.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-01",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-01-toronto/red-and-yellow-lilies-in-a-front-garden.webp",
+          "alt": "Red and yellow lilies in a front garden.",
+          "caption": "Red and yellow lilies in a front garden.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-01",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A neighbourhood cafe",
+      "date": "2024-07-02",
+      "location": "Toronto",
+      "paragraphs": [
+        "A cafe terrace opens onto a sunlit street."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-02-toronto/an-outdoor-cafe-terrace-beside-a-neighbourhood-street.webp",
+          "alt": "An outdoor cafe terrace beside a neighbourhood street.",
+          "caption": "An outdoor cafe terrace beside a neighbourhood street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-02",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A July gathering",
+      "date": "2024-07-03",
+      "location": "Toronto",
+      "paragraphs": [
+        "People gather in a campus courtyard before moving through downtown streets."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-03-toronto/a-crowd-gathered-in-a-leafy-campus-courtyard.webp",
+          "alt": "A crowd gathered in a leafy campus courtyard.",
+          "caption": "A crowd gathered in a leafy campus courtyard.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-03",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-03-toronto/flags-above-marchers-in-a-downtown-street.webp",
+          "alt": "Flags above marchers in a downtown street.",
+          "caption": "Flags above marchers in a downtown street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-03",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Streetcars, glass and dinner",
+      "date": "2024-07-04",
+      "location": "Toronto",
+      "paragraphs": [
+        "A streetcar passes beneath wires, glass reflects the evening sky, and dinner follows."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-04-toronto/a-red-and-white-streetcar-beneath-overhead-wires.webp",
+          "alt": "A red and white streetcar beneath overhead wires.",
+          "caption": "A red and white streetcar beneath overhead wires.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-04",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-04-toronto/a-glass-fronted-building-reflecting-the-evening-sky.webp",
+          "alt": "A glass-fronted building reflecting the evening sky.",
+          "caption": "A glass-fronted building reflecting the evening sky.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-04",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-04-toronto/rice-flatbread-and-small-bowls-of-curry-at-dinner.webp",
+          "alt": "Rice, flatbread and small bowls of curry at dinner.",
+          "caption": "Rice, flatbread and small bowls of curry at dinner.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-04",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-04-toronto/an-illuminated-stone-building-after-dark.webp",
+          "alt": "An illuminated stone building after dark.",
+          "caption": "An illuminated stone building after dark.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-04",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Summer streets and a high view",
+      "date": "2024-07-05",
+      "location": "Toronto",
+      "paragraphs": [
+        "Gelato, a painted wall and the skyline as evening changes into night."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-05-toronto/a-cup-of-gelato-held-in-front-of-a-shop-counter.webp",
+          "alt": "A cup of gelato held in front of a shop counter.",
+          "caption": "A cup of gelato held in front of a shop counter.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-05",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-05-toronto/a-colourful-mural-painted-on-a-low-brick-building.webp",
+          "alt": "A colourful mural painted on a low brick building.",
+          "caption": "A colourful mural painted on a low brick building.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-05",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-05-toronto/the-toronto-skyline-above-tree-lined-neighbourhood-streets-at-sunset.webp",
+          "alt": "The Toronto skyline above tree-lined neighbourhood streets at sunset.",
+          "caption": "The Toronto skyline above tree-lined neighbourhood streets at sunset.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-05",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-05-toronto/city-lights-stretching-across-the-skyline-after-dark.webp",
+          "alt": "City lights stretching across the skyline after dark.",
+          "caption": "City lights stretching across the skyline after dark.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-05",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Brunch and painted walls",
+      "date": "2024-07-07",
+      "location": "Toronto",
+      "paragraphs": [
+        "A late breakfast followed by a walk past painted neighbourhood walls."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-07-toronto/a-brunch-plate-with-eggs-potatoes-and-vegetables.webp",
+          "alt": "A brunch plate with eggs, potatoes and vegetables.",
+          "caption": "A brunch plate with eggs, potatoes and vegetables.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-07",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-07-toronto/painted-figures-and-flowers-across-a-brick-wall.webp",
+          "alt": "Painted figures and flowers across a brick wall.",
+          "caption": "Painted figures and flowers across a brick wall.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-07",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-07-toronto/a-colourful-mural-beside-a-barred-doorway.webp",
+          "alt": "A colourful mural beside a barred doorway.",
+          "caption": "A colourful mural beside a barred doorway.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-07",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A green route through the city",
+      "date": "2024-07-09",
+      "location": "Toronto",
+      "paragraphs": [
+        "Wooded paths, a small bridge and a train in the evening light."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-09-toronto/a-bicycle-beside-a-gravel-path-in-a-leafy-park.webp",
+          "alt": "A bicycle beside a gravel path in a leafy park.",
+          "caption": "A bicycle beside a gravel path in a leafy park.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-09",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-09-toronto/a-shaded-path-beneath-tall-trees.webp",
+          "alt": "A shaded path beneath tall trees.",
+          "caption": "A shaded path beneath tall trees.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-09",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-09-toronto/a-small-pedestrian-bridge-surrounded-by-trees.webp",
+          "alt": "A small pedestrian bridge surrounded by trees.",
+          "caption": "A small pedestrian bridge surrounded by trees.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-09",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-09-toronto/a-park-path-curving-beside-rocks-and-large-trees.webp",
+          "alt": "A park path curving beside rocks and large trees.",
+          "caption": "A park path curving beside rocks and large trees.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-09",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-09-toronto/a-subway-train-crossing-tracks-in-warm-evening-light.webp",
+          "alt": "A subway train crossing tracks in warm evening light.",
+          "caption": "A subway train crossing tracks in warm evening light.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-09",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-09-toronto/clouds-above-a-quiet-residential-street.webp",
+          "alt": "Clouds above a quiet residential street.",
+          "caption": "Clouds above a quiet residential street.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-09",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Clouds above the shops",
+      "date": "2024-07-11",
+      "location": "Toronto",
+      "paragraphs": [
+        "Heavy clouds gather above a row of city shops."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-11-toronto/dark-clouds-above-shops-and-a-brick-apartment-building.webp",
+          "alt": "Dark clouds above shops and a brick apartment building.",
+          "caption": "Dark clouds above shops and a brick apartment building.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-11",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A garden cat and an evening skyline",
+      "date": "2024-07-12",
+      "location": "Toronto",
+      "paragraphs": [
+        "A cat explores the garden; ivy climbs a brick wall and the skyline catches the last light."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-12-toronto/a-grey-cat-walking-across-a-small-green-lawn.webp",
+          "alt": "A grey cat walking across a small green lawn.",
+          "caption": "A grey cat walking across a small green lawn.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-12",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-12-toronto/bare-ivy-stems-climbing-a-tall-brick-wall.webp",
+          "alt": "Bare ivy stems climbing a tall brick wall.",
+          "caption": "Bare ivy stems climbing a tall brick wall.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-12",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-12-toronto/an-orange-sunset-behind-the-city-skyline.webp",
+          "alt": "An orange sunset behind the city skyline.",
+          "caption": "An orange sunset behind the city skyline.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-12",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A board game after midnight",
+      "date": "2024-07-13",
+      "location": "Toronto",
+      "paragraphs": [
+        "A patterned game board spread out on the floor."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-13-toronto/a-colourful-board-game-arranged-on-a-patterned-rug.webp",
+          "alt": "A colourful board game arranged on a patterned rug.",
+          "caption": "A colourful board game arranged on a patterned rug.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-13",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Music and candlelight on campus",
+      "date": "2024-07-14",
+      "location": "Toronto",
+      "paragraphs": [
+        "An outdoor audience gathers as daylight fades into rows of warm lights."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-14-toronto/an-audience-seated-in-a-stone-campus-courtyard-before-dusk.webp",
+          "alt": "An audience seated in a stone campus courtyard before dusk.",
+          "caption": "An audience seated in a stone campus courtyard before dusk.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-14",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-14-toronto/a-campus-courtyard-illuminated-during-an-evening-performance.webp",
+          "alt": "A campus courtyard illuminated during an evening performance.",
+          "caption": "A campus courtyard illuminated during an evening performance.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-14",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-14-toronto/rows-of-warm-candle-like-lights-across-a-performance-area.webp",
+          "alt": "Rows of warm candle-like lights across a performance area.",
+          "caption": "Rows of warm candle-like lights across a performance area.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-14",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A Greek dinner",
+      "date": "2024-07-15",
+      "location": "Toronto",
+      "paragraphs": [
+        "Shared platters of grilled food, flatbread and sides at dinner."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-15-toronto/grilled-skewers-flatbread-and-fries-on-a-restaurant-table.webp",
+          "alt": "Grilled skewers, flatbread and fries on a restaurant table.",
+          "caption": "Grilled skewers, flatbread and fries on a restaurant table.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-15",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Food, patterns and a painted car",
+      "date": "2024-07-18",
+      "location": "Toronto",
+      "paragraphs": [
+        "A meal at a patterned table, cafe details and a brightly painted car along the street."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-18-toronto/a-skillet-meal-and-toasted-bread-on-a-colourful-patterned-table.webp",
+          "alt": "A skillet meal and toasted bread on a colourful patterned table.",
+          "caption": "A skillet meal and toasted bread on a colourful patterned table.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-18",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-18-toronto/a-small-cafe-table-covered-with-a-colourful-patterned-cloth.webp",
+          "alt": "A small cafe table covered with a colourful patterned cloth.",
+          "caption": "A small cafe table covered with a colourful patterned cloth.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-18",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-18-toronto/a-brightly-painted-car-parked-beside-the-pavement.webp",
+          "alt": "A brightly painted car parked beside the pavement.",
+          "caption": "A brightly painted car parked beside the pavement.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-18",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "Painted lanes after dark",
+      "date": "2024-07-19",
+      "location": "Toronto",
+      "paragraphs": [
+        "Murals cover the walls of a narrow lane illuminated at night."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-19-toronto/a-narrow-mural-covered-lane-illuminated-after-dark.webp",
+          "alt": "A narrow mural-covered lane illuminated after dark.",
+          "caption": "A narrow mural-covered lane illuminated after dark.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-19",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2024-07-19-toronto/colourful-graffiti-wrapped-around-a-street-corner.webp",
+          "alt": "Colourful graffiti wrapped around a street corner.",
+          "caption": "Colourful graffiti wrapped around a street corner.",
+          "width": 2000,
+          "height": 1125,
+          "capturedOn": "2024-07-19",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A shared dinner platter",
+      "date": "2024-07-20",
+      "location": "Toronto",
+      "paragraphs": [
+        "Flatbread and several colourful dishes share a large platter."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2024-07-20-toronto/a-large-platter-with-flatbread-and-colourful-vegetable-and-pulse-dishe.webp",
+          "alt": "A large platter with flatbread and colourful vegetable and pulse dishes.",
+          "caption": "A large platter with flatbread and colourful vegetable and pulse dishes.",
+          "width": 1125,
+          "height": 2000,
+          "capturedOn": "2024-07-20",
           "location": "Toronto"
         }
       ]
@@ -3025,6 +5061,75 @@
           "height": 2000,
           "capturedOn": "2025-04-13",
           "location": "University of Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A later spring visit",
+      "date": "2025-04-21",
+      "location": "Toronto",
+      "paragraphs": [
+        "City towers and downtown lights during a return visit in April."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2025-04-21-toronto/tall-city-buildings-in-clear-spring-evening-light.webp",
+          "alt": "Tall city buildings in clear spring evening light.",
+          "caption": "Tall city buildings in clear spring evening light.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-04-21",
+          "location": "Toronto"
+        },
+        {
+          "src": "/photos/toronto/2025-04-21-toronto/downtown-billboards-and-traffic-in-the-evening.webp",
+          "alt": "Downtown billboards and traffic in the evening.",
+          "caption": "Downtown billboards and traffic in the evening.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-04-21",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A farewell meal",
+      "date": "2025-04-24",
+      "location": "Toronto",
+      "paragraphs": [
+        "A shared restaurant table before departure."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2025-04-24-toronto/friends-gathered-around-a-table-for-a-farewell-meal.webp",
+          "alt": "Friends gathered around a table for a farewell meal.",
+          "caption": "Friends gathered around a table for a farewell meal.",
+          "width": 2000,
+          "height": 1500,
+          "capturedOn": "2025-04-24",
+          "location": "Toronto"
+        }
+      ]
+    },
+    {
+      "title": "A last pub visit",
+      "date": "2025-04-25",
+      "location": "Toronto",
+      "paragraphs": [
+        "An evening pub visit before leaving the city."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/toronto/2025-04-25-toronto/an-illuminated-pub-interior-after-dark.webp",
+          "alt": "An illuminated pub interior after dark.",
+          "caption": "An illuminated pub interior after dark.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-04-25",
+          "location": "Toronto"
         }
       ]
     }

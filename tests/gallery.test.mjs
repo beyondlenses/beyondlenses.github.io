@@ -33,7 +33,14 @@ test('every packed chapter preserves sequence, aspect ratios and bounds at seven
         assert.ok(Math.abs(photoWidths.reduce((sum, value) => sum + value, 0) + 24 * (photoWidths.length - 1) - row.width) < 0.001);
         row.indices.forEach((index, i) => assert.ok(Math.abs(photoWidths[i] / row.height - chapter.photos[index].width / chapter.photos[index].height) < 1e-8));
         if (width <= 660) assert.equal(row.indices.length, 1, 'Small screens keep one readable photo per row');
-        else if (chapter.photos.length > 1) assert.ok(row.indices.length > 1, 'Look-ahead avoids stranded photos in the current albums');
+        else if (chapter.photos.length > 1 && row.indices.length === 1) {
+          const index = row.indices[0];
+          const neighbours = [index - 1, index + 1].filter((i) => i >= 0 && i < chapter.photos.length);
+          const ratio = (i) => chapter.photos[i].width / chapter.photos[i].height;
+          assert.ok(neighbours.every((i) => (width - 24) / (ratio(index) + ratio(i)) > 570),
+            `${trip.slug}: ${chapter.title} only separates photos when a pair exceeds the single-photo height cap`);
+          assert.ok(row.height <= 570);
+        }
       }
       checked += 1;
     }
@@ -46,6 +53,12 @@ test('a lone portrait stays modest on desktop and uses the full mobile width', (
   const desktop = packGallery(portrait, { width: 1328 })[0];
   assert.ok(desktop.width < 650 && desktop.height <= 570);
   assert.equal(packGallery(portrait, { width: 350 })[0].width, 350);
+});
+
+test('a pair of tall portraits stays modest on a wide desktop', () => {
+  const rows = packGallery([{ width: 1125, height: 2000 }, { width: 1125, height: 2000 }], { width: 2000 });
+  assert.deepEqual(rows.map(({ indices }) => indices), [[0], [1]]);
+  assert.ok(rows.every(({ height }) => height <= 570));
 });
 
 test('every gallery photo fits the screen height on phones, tablets, desktops and short landscape windows', () => {

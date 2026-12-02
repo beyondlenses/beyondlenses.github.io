@@ -197,7 +197,7 @@ test('Around Ontario preserves the four collections and keeps the snowy Niagara 
   assert.ok(concert.photos.every((photo) => photo.capturedOn === concert.date));
   assert.equal(trip.chapters[trip.chapters.indexOf(concert) - 1].title, 'Snow beside the falls');
   const toronto = content.trips.find((item) => item.slug === 'toronto');
-  assert.equal(allPhotos(toronto).length, 236);
+  assert.equal(allPhotos(toronto).length, 399);
   assert.ok(!toronto.chapters.some((chapter) => chapter.title.includes('Lumineers')));
   assert.ok(allPhotos(toronto).some((photo) => photo.src.endsWith('/concert-lights.webp')));
 });

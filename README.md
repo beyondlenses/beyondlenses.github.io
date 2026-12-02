@@ -3,7 +3,7 @@
 A personal travel photo journal with a world map, dated photo essays, country filters,
 and a keyboard-accessible viewer. Works on desktop and mobile.
 
-The site contains **27 albums across 15 countries**, with **3,101 selected photographs**.
+The site contains **27 albums across 15 countries**, with **3,264 selected photographs**.
 
 | Album | Photographs | Dates | Places |
 | --- | ---: | --- | --- |
@@ -19,7 +19,7 @@ The site contains **27 albums across 15 countries**, with **3,101 selected photo
 | Britain, from stone to skyline | 176 | 2025-08-10–2025-08-18 | Glasgow · Edinburgh · London |
 | Sonar Bangla | 79 | 2022-02-26–2025-07-13 | Mandarmani · Bolpur · Santiniketan · Surul · Raipur |
 | Turkey, from coast to Cappadocia | 189 | 2025-04-26–2025-05-10 | İstanbul · the Aegean · the Mediterranean · Cappadocia |
-| Daily life in Toronto | 236 | 2023-12-29–2025-04-13 | Toronto, Ontario |
+| Daily life in Toronto | 399 | 2023-12-29–2025-04-25 | Toronto, Ontario |
 | Around Ontario | 133 | 2024-03-24–2025-02-17 | Ontario · Montreal, Quebec |
 | Maharashtra in Monsoon | 277 | 2024-08-24–2024-09-02 | Pune · Panchgani · Mahabaleshwar · Lonavala · Mulshi · Tamhini · Matheran · Mumbai |
 | The quiet of Gros Morne | 80 | 2024-05-24–2024-05-27 | Gros Morne National Park, Newfoundland & Labrador |
