@@ -14,7 +14,7 @@
   "distinctSourceContentCount": 716,
   "shortlistedImageCount": 83,
   "largerCandidateReviewCount": 83,
-  "selectedImageCount": 79,
+  "selectedImageCount": 89,
   "omittedImageCount": 637,
   "videoFileCount": 18,
   "rawFileCount": 0,
@@ -46,105 +46,101 @@
   "dailyCounts": {
     "2022-02-26": 12,
     "2022-02-27": 12,
+    "2023-10-28": 6,
+    "2023-10-29": 4,
     "2025-07-12": 15,
     "2025-07-13": 40
   },
   "chapterCounts": [
     {
-      "date": "2022-02-26",
-      "location": "Mandarmani",
       "title": "Boats along the broad beach",
-      "galleryCount": 8
-    },
-    {
       "date": "2022-02-26",
-      "location": "Mandarmani",
+      "count": 8
+    },
+    {
       "title": "After the beach",
-      "galleryCount": 4
+      "date": "2022-02-26",
+      "count": 4
     },
     {
-      "date": "2022-02-27",
-      "location": "Mandarmani",
       "title": "Morning in the sea mist",
-      "galleryCount": 5
-    },
-    {
       "date": "2022-02-27",
-      "location": "Mandarmani",
+      "count": 5
+    },
+    {
       "title": "Small waves and bright cottages",
-      "galleryCount": 7
+      "date": "2022-02-27",
+      "count": 7
     },
     {
-      "date": "2025-07-12",
-      "location": "Gitanjali Rail Museum, Bolpur",
+      "title": "Painted walls and a forest walk",
+      "date": "2023-10-28",
+      "count": 6
+    },
+    {
+      "title": "Green hills around Ajodhya",
+      "date": "2023-10-29",
+      "count": 4
+    },
+    {
       "title": "A railway museum in Bolpur",
-      "galleryCount": 5
+      "date": "2025-07-12",
+      "count": 5
     },
     {
-      "date": "2025-07-12",
-      "location": "Bolpur",
       "title": "Between the station and lunch",
-      "galleryCount": 2
+      "date": "2025-07-12",
+      "count": 2
     },
     {
-      "date": "2025-07-12",
-      "location": "Sonajhuri market area, Santiniketan",
       "title": "The market beneath the trees",
-      "galleryCount": 4
-    },
-    {
       "date": "2025-07-12",
-      "location": "Bolpur area",
+      "count": 4
+    },
+    {
       "title": "Blue water and a moonlit sky",
-      "galleryCount": 4
+      "date": "2025-07-12",
+      "count": 4
     },
     {
-      "date": "2025-07-13",
-      "location": "Prakriti Bhavan, Santiniketan area",
       "title": "Sculpture and green spaces",
-      "galleryCount": 6
+      "date": "2025-07-13",
+      "count": 6
     },
     {
-      "date": "2025-07-13",
-      "location": "Santiniketan · Sriniketan area",
       "title": "Gardens and small stops",
-      "galleryCount": 5
+      "date": "2025-07-13",
+      "count": 5
     },
     {
-      "date": "2025-07-13",
-      "location": "Santiniketan area",
       "title": "Painted walls and still water",
-      "galleryCount": 3
+      "date": "2025-07-13",
+      "count": 3
     },
     {
-      "date": "2025-07-13",
-      "location": "Visva-Bharati, Santiniketan",
       "title": "Art along the campus paths",
-      "galleryCount": 12
+      "date": "2025-07-13",
+      "count": 12
     },
     {
-      "date": "2025-07-13",
-      "location": "Uttarayan, Santiniketan",
       "title": "Verandas, colour and garden sculpture",
-      "galleryCount": 4
+      "date": "2025-07-13",
+      "count": 4
     },
     {
-      "date": "2025-07-13",
-      "location": "Santiniketan",
       "title": "Glass, thatch and a tree canopy",
-      "galleryCount": 3
+      "date": "2025-07-13",
+      "count": 3
     },
     {
-      "date": "2025-07-13",
-      "location": "Surul Rajbari area",
       "title": "Arches and terracotta at Surul",
-      "galleryCount": 4
+      "date": "2025-07-13",
+      "count": 4
     },
     {
-      "date": "2025-07-13",
-      "location": "Raipur Rajbari, Birbhum",
       "title": "Trees within the old walls",
-      "galleryCount": 2
+      "date": "2025-07-13",
+      "count": 2
     }
   ],
   "omissionReasons": [
@@ -5364,6 +5360,156 @@
       "timeZone": "Asia/Kolkata",
       "utcOffset": "+05:30",
       "utcOffsetBasis": "Original EXIF OffsetTimeOriginal tag; preserve the camera-local day."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231028_104632.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "f7e16b6328d8d80f6d3183bc820a7baa3355bd3476abdd819e89363a2d135ee0",
+      "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/a-portrait-beside-a-brightly-painted-red-wall-and-doorway.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-28",
+      "capturedAtLocal": "2023-10-28T10:46:32",
+      "utcOffset": "",
+      "location": "Purulia district, West Bengal",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231028_104708.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "0fc8e248a7192faca33c5507bc9adc79892dd870a3888b8a990e206672a552a5",
+      "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/painted-wall-panels-beneath-a-shaded-veranda-roof.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-28",
+      "capturedAtLocal": "2023-10-28T10:47:08",
+      "utcOffset": "",
+      "location": "Purulia district, West Bengal",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231028_151900.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "eb9c9005fd5ffec48dbf6509c0d4164e4fb6d06669a9e919b5c51889738b2f4a",
+      "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/a-colourful-building-beyond-a-small-green-lawn.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-28",
+      "capturedAtLocal": "2023-10-28T15:19:00",
+      "utcOffset": "",
+      "location": "Purulia district, West Bengal",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231028_155329.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "0e5f57b1920063765315d180be2c4dfff4041040945cc007eebb873012ee99f4",
+      "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/walking-along-a-leaf-covered-woodland-path.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-28",
+      "capturedAtLocal": "2023-10-28T15:53:29",
+      "utcOffset": "",
+      "location": "Purulia district, West Bengal",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231028_155719.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "7f39f2d7daee4c9ce97271ed65a45559ec88d8cb0051ccbbd94c8816003d089c",
+      "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/carved-patterns-on-a-large-rock-among-trees.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-28",
+      "capturedAtLocal": "2023-10-28T15:57:19",
+      "utcOffset": "",
+      "location": "Purulia district, West Bengal",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231028_164654.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "c1f192d2aaad205c54ceb93af93f2f8757a925e4bc5bf1246891ab0c93f30970",
+      "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/a-steep-rocky-hill-rising-beyond-a-wooded-landscape.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-28",
+      "capturedAtLocal": "2023-10-28T16:46:54",
+      "utcOffset": "",
+      "location": "Purulia district, West Bengal",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231029_094743.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "07f08826549bca66a0377be157f4a18c68caec318bc0eefc59455218eda91c43",
+      "src": "/photos/west-bengal/2023-10-29-ajodhya-hills-area-purulia/green-wooded-hills-beneath-a-clear-blue-sky.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-29",
+      "capturedAtLocal": "2023-10-29T09:47:43",
+      "utcOffset": "",
+      "location": "Ajodhya Hills area, Purulia",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231029_124249.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "479535200c9395093f899e57f78574a19788d02f108bfd651fb2efeccad2cd4e",
+      "src": "/photos/west-bengal/2023-10-29-ajodhya-hills-area-purulia/a-person-in-a-red-sari-standing-in-a-sunny-woodland-clearing.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-29",
+      "capturedAtLocal": "2023-10-29T12:42:49",
+      "utcOffset": "",
+      "location": "Ajodhya Hills area, Purulia",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231029_160114.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "9bb915cbcddc0f89362453a85c207f33afba539fb30d6529498a25629a014d0b",
+      "src": "/photos/west-bengal/2023-10-29-ajodhya-hills-area-purulia/rocky-hills-beyond-open-green-fields-and-trees.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-29",
+      "capturedAtLocal": "2023-10-29T14:23:55",
+      "utcOffset": "",
+      "location": "Ajodhya Hills area, Purulia",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_dec_2023/IMG_20231029_145854.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "f9b83842b9bfda992ab6b1689ba11560497b0afa3e753124ffb30a973065000e",
+      "src": "/photos/west-bengal/2023-10-29-ajodhya-hills-area-purulia/colourful-doors-and-shutters-on-a-small-village-shopfront.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2023-10-29",
+      "capturedAtLocal": "2023-10-29T14:58:54",
+      "utcOffset": "",
+      "location": "Ajodhya Hills area, Purulia",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
     }
   ],
   "peoplePhotoSources": [
@@ -5392,7 +5538,11 @@
     "Santiniketan july’25/IMG_5195.JPG",
     "Santiniketan july’25/IMG_5248.JPG",
     "Santiniketan july’25/IMG_5341.JPG",
-    "Santiniketan july’25/IMG_5407.JPG"
+    "Santiniketan july’25/IMG_5407.JPG",
+    "arijit_camera_dec_2023/IMG_20231028_104632.jpg",
+    "arijit_camera_dec_2023/IMG_20231028_155329.jpg",
+    "arijit_camera_dec_2023/IMG_20231029_124249.jpg",
+    "arijit_camera_dec_2023/IMG_20231029_145854.jpg"
   ],
   "shortlistOmissions": [
     {
@@ -5410,6 +5560,52 @@
     {
       "source": "Santiniketan july’25/IMG_5467.JPG",
       "reason": "Larger comparison: repeated viewpoint or weaker framing; stronger alternatives retained."
+    }
+  ],
+  "sourceCollections": {
+    "CameraBackups2026": "../dumps/west-bengal-camera-additions"
+  },
+  "additionalReviews": [
+    {
+      "reviewId": "camera-backups-2026-12-02",
+      "sourceCollection": "CameraBackups2026",
+      "candidateImageCount": 38,
+      "reviewedImageCount": 38,
+      "decodedImageCount": 38,
+      "selectedImageCount": 10,
+      "dateSource": "Camera-local EXIF DateTimeOriginal and recorded OffsetTimeOriginal.",
+      "reviewScope": "Every candidate decoded and visually reviewed in chronological contact sheets; all shortlisted frames reviewed again at larger size. Existing album framing, cover and earlier selections retained unless a documented move is required.",
+      "omissionReason": "Repeated burst or view, weaker framing/exposure/focus, private household/work/document record, or less distinctive scene; stronger alternatives retained.",
+      "omittedSources": [
+        "arijit_camera_dec_2023/IMG_20231028_104620.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_104726.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_104730.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_104753.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_104802.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_151905.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_155400.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_164702.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_210249.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_210253.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_210257.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_210310.jpg",
+        "arijit_camera_dec_2023/IMG_20231028_210318.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_052024.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_052036.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_094741.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_094746.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_124241.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_124243.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_124355.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_124358.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_124428.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_142348.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_142355.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_145842.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_190423.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_190433.jpg",
+        "arijit_camera_dec_2023/IMG_20231029_190436.jpg"
+      ]
     }
   ]
 }

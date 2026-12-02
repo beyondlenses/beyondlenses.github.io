@@ -3,7 +3,7 @@
   "title": "Sonar Bangla",
   "subtitle": "Sea mist at Mandarmani, market colours and shaded paths in Santiniketan, and old courtyards at Surul and Raipur.",
   "country": "India",
-  "location": "Mandarmani · Bolpur · Santiniketan · Surul · Raipur",
+  "location": "Mandarmani · Purulia · Bolpur · Santiniketan · Surul · Raipur",
   "category": "Coast, art and old courtyards",
   "order": 25,
   "demo": false,
@@ -280,6 +280,118 @@
           "height": 1080,
           "capturedOn": "2022-02-27",
           "location": "Mandarmani"
+        }
+      ]
+    },
+    {
+      "title": "Painted walls and a forest walk",
+      "date": "2023-10-28",
+      "location": "Purulia district, West Bengal",
+      "paragraphs": [
+        "Painted red walls and a shaded veranda lead into a woodland walk, carved rocks and a hill rising beyond the trees."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/a-portrait-beside-a-brightly-painted-red-wall-and-doorway.webp",
+          "alt": "A portrait beside a brightly painted red wall and doorway.",
+          "caption": "A portrait beside a brightly painted red wall and doorway.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-10-28",
+          "location": "Purulia district, West Bengal"
+        },
+        {
+          "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/painted-wall-panels-beneath-a-shaded-veranda-roof.webp",
+          "alt": "Painted wall panels beneath a shaded veranda roof.",
+          "caption": "Painted wall panels beneath a shaded veranda roof.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-10-28",
+          "location": "Purulia district, West Bengal"
+        },
+        {
+          "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/a-colourful-building-beyond-a-small-green-lawn.webp",
+          "alt": "A colourful building beyond a small green lawn.",
+          "caption": "A colourful building beyond a small green lawn.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-10-28",
+          "location": "Purulia district, West Bengal"
+        },
+        {
+          "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/walking-along-a-leaf-covered-woodland-path.webp",
+          "alt": "Walking along a leaf-covered woodland path.",
+          "caption": "Walking along a leaf-covered woodland path.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-10-28",
+          "location": "Purulia district, West Bengal"
+        },
+        {
+          "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/carved-patterns-on-a-large-rock-among-trees.webp",
+          "alt": "Carved patterns on a large rock among trees.",
+          "caption": "Carved patterns on a large rock among trees.",
+          "width": 2000,
+          "height": 1502,
+          "capturedOn": "2023-10-28",
+          "location": "Purulia district, West Bengal"
+        },
+        {
+          "src": "/photos/west-bengal/2023-10-28-purulia-district-west-bengal/a-steep-rocky-hill-rising-beyond-a-wooded-landscape.webp",
+          "alt": "A steep rocky hill rising beyond a wooded landscape.",
+          "caption": "A steep rocky hill rising beyond a wooded landscape.",
+          "width": 1502,
+          "height": 2000,
+          "capturedOn": "2023-10-28",
+          "location": "Purulia district, West Bengal"
+        }
+      ]
+    },
+    {
+      "title": "Green hills around Ajodhya",
+      "date": "2023-10-29",
+      "location": "Ajodhya Hills area, Purulia",
+      "paragraphs": [
+        "Green ridges, a sunny woodland clearing and open fields lead back past village shopfronts."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/west-bengal/2023-10-29-ajodhya-hills-area-purulia/green-wooded-hills-beneath-a-clear-blue-sky.webp",
+          "alt": "Green wooded hills beneath a clear blue sky.",
+          "caption": "Green wooded hills beneath a clear blue sky.",
+          "width": 2000,
+          "height": 1500,
+          "capturedOn": "2023-10-29",
+          "location": "Ajodhya Hills area, Purulia"
+        },
+        {
+          "src": "/photos/west-bengal/2023-10-29-ajodhya-hills-area-purulia/a-person-in-a-red-sari-standing-in-a-sunny-woodland-clearing.webp",
+          "alt": "A person in a red sari standing in a sunny woodland clearing.",
+          "caption": "A person in a red sari standing in a sunny woodland clearing.",
+          "width": 2000,
+          "height": 1502,
+          "capturedOn": "2023-10-29",
+          "location": "Ajodhya Hills area, Purulia"
+        },
+        {
+          "src": "/photos/west-bengal/2023-10-29-ajodhya-hills-area-purulia/rocky-hills-beyond-open-green-fields-and-trees.webp",
+          "alt": "Rocky hills beyond open green fields and trees.",
+          "caption": "Rocky hills beyond open green fields and trees.",
+          "width": 2000,
+          "height": 1262,
+          "capturedOn": "2023-10-29",
+          "location": "Ajodhya Hills area, Purulia"
+        },
+        {
+          "src": "/photos/west-bengal/2023-10-29-ajodhya-hills-area-purulia/colourful-doors-and-shutters-on-a-small-village-shopfront.webp",
+          "alt": "Colourful doors and shutters on a small village shopfront.",
+          "caption": "Colourful doors and shutters on a small village shopfront.",
+          "width": 2000,
+          "height": 1502,
+          "capturedOn": "2023-10-29",
+          "location": "Ajodhya Hills area, Purulia"
         }
       ]
     },

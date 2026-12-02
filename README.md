@@ -3,7 +3,7 @@
 A personal travel photo journal with a world map, dated photo essays, country filters,
 and a keyboard-accessible viewer. Works on desktop and mobile.
 
-The site contains **28 albums across 15 countries**, with **3,460 selected photographs**.
+The site contains **28 albums across 15 countries**, with **3,470 selected photographs**.
 
 | Album | Photographs | Dates | Places |
 | --- | ---: | --- | --- |
@@ -17,7 +17,7 @@ The site contains **28 albums across 15 countries**, with **3,460 selected photo
 | Andhra Pradesh and Chhattisgarh | 134 | 2026-01-04–2026-01-08 | Visakhapatnam · Araku · Kanger Valley · Dantewada · Barsur · Chitrakote |
 | Along the coast of Victoria | 130 | 2025-11-10–2025-11-18 | Melbourne · Williamstown · St Kilda · Great Ocean Road |
 | Britain, from stone to skyline | 176 | 2025-08-10–2025-08-18 | Glasgow · Edinburgh · London |
-| Sonar Bangla | 79 | 2022-02-26–2025-07-13 | Mandarmani · Bolpur · Santiniketan · Surul · Raipur |
+| Sonar Bangla | 89 | 2022-02-26–2025-07-13 | Mandarmani · Purulia · Bolpur · Santiniketan · Surul · Raipur |
 | California | 134 | 2023-04-08–2025-06-27 | Berkeley · San Francisco · Marin County |
 | Turkey, from coast to Cappadocia | 189 | 2025-04-26–2025-05-10 | İstanbul · the Aegean · the Mediterranean · Cappadocia |
 | Daily life in Toronto | 399 | 2023-12-29–2025-04-25 | Toronto, Ontario |
