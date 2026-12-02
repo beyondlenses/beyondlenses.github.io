@@ -51,9 +51,9 @@ test('Japan dates match the selected original-photo manifest in February 2026', 
   const trip = content.trips.find(({ slug }) => slug === 'japan');
   const manifest = JSON.parse(await readFile(path.join(root, 'content/selections/japan.json'), 'utf8'));
   const dates = new Map(manifest.photos.map(({ src, capturedOn }) => [src, capturedOn]));
-  assert.equal(trip.startDate, '2026-02-04');
+  assert.equal(trip.startDate, '2026-02-01');
   assert.equal(trip.endDate, '2026-02-08');
-  assert.equal(allPhotos(trip).length, 37);
+  assert.equal(allPhotos(trip).length, 45);
   for (const photo of allPhotos(trip)) assert.equal(photo.capturedOn, dates.get(photo.src));
   const story = renderStory(content.site, trip);
   assert.ok(story.includes('<time datetime="2026-02-08">8 Feb 2026</time>'));
@@ -453,6 +453,9 @@ test('content loading fails clearly when photographs are missing', async (t) => 
   const projectRoot = await mkdtemp(path.join(os.tmpdir(), 'beyondlenses-missing-'));
   t.after(() => rm(projectRoot, { recursive: true, force: true }));
   await cp(path.join(root, 'content'), path.join(projectRoot, 'content'), { recursive: true });
+  const localTrip = structuredClone(content.trips.find(({ slug }) => slug === 'japan'));
+  localTrip.photoStorage = 'local';
+  await writeFile(path.join(projectRoot, 'content/trips/japan.json'), JSON.stringify(localTrip));
   await assert.rejects(loadContent(projectRoot), /Missing photograph: public\//);
 });
 
@@ -460,9 +463,12 @@ test('unused photographs and private reference images are not published', async 
   const projectRoot = await mkdtemp(path.join(os.tmpdir(), 'beyondlenses-selection-'));
   t.after(() => rm(projectRoot, { recursive: true, force: true }));
   const { site, trips } = fresh();
-  const trip = trips.find((trip) => trip.photoStorage !== 'r2');
-  trip.chapters = [trip.chapters[0]];
-  trip.chapters[0].photos = [trip.chapters[0].photos[0]];
+  const trip = trips.find(({ slug }) => slug === 'japan');
+  trip.photoStorage = 'local';
+  // Keep this local-storage fixture reproducible from tracked legacy exports.
+  const chapter = trip.chapters.find(({ photos }) => photos.some(({ src }) => src === '/photos/japan/coastal-shrine.webp'));
+  trip.chapters = [chapter];
+  chapter.photos = [chapter.photos.find(({ src }) => src === '/photos/japan/coastal-shrine.webp')];
   await mkdir(path.join(projectRoot, 'content/trips'), { recursive: true });
   await mkdir(path.join(projectRoot, 'public/photos'), { recursive: true });
   await cp(path.join(root, 'src'), path.join(projectRoot, 'src'), { recursive: true });

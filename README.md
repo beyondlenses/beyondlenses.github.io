@@ -3,7 +3,7 @@
 A personal travel photo journal with a world map, dated photo essays, country filters,
 and a keyboard-accessible viewer. Works on desktop and mobile.
 
-The site contains **28 albums across 15 countries**, with **3,483 selected photographs**.
+The site contains **28 albums across 15 countries**, with **3,491 selected photographs**.
 
 | Album | Photographs | Dates | Places |
 | --- | ---: | --- | --- |
@@ -13,7 +13,7 @@ The site contains **28 albums across 15 countries**, with **3,483 selected photo
 | Indian Cities | 36 | 2023-10-24–2026-07-08 | Kharagpur · Medinipur · Hyderabad · Gandhinagar · Chennai |
 | Darjeeling | 81 | 2026-06-26–2026-06-28 | Darjeeling · Margaret’s Deck · Ghum · Chowrasta |
 | Atlanta | 187 | 2025-08-04–2026-05-13 | Atlanta, Georgia |
-| Arigato, Japan! | 37 | 2026-02-04–2026-02-08 | Tokyo, Nikkō & the coast |
+| Arigato, Japan! | 45 | 2026-02-01–2026-02-08 | Tokyo · Nikkō · Zushi · Hayama |
 | Hente Dekho Kolkata | 71 | 2021-10-02–2026-01-18 | Kumortuli · Hooghly riverfront · College Street · central Kolkata · Park Street |
 | Andhra Pradesh and Chhattisgarh | 134 | 2026-01-04–2026-01-08 | Visakhapatnam · Araku · Kanger Valley · Dantewada · Barsur · Chitrakote |
 | Along the coast of Victoria | 130 | 2025-11-10–2025-11-18 | Melbourne · Williamstown · St Kilda · Great Ocean Road |

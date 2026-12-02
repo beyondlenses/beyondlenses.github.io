@@ -3,7 +3,7 @@
   "title": "Arigato, Japan!",
   "subtitle": "A winter journey through coastal light, Tokyo nights, and the cedar forests of Nikkō.",
   "country": "Japan",
-  "location": "Tokyo, Nikkō & the coast",
+  "location": "Tokyo · Nikkō · Zushi · Hayama",
   "category": "Cities & quiet corners",
   "order": 1,
   "demo": false,
@@ -17,6 +17,111 @@
     "capturedOn": "2026-02-06"
   },
   "chapters": [
+    {
+      "title": "South through Kanagawa by train",
+      "date": "2026-02-01",
+      "location": "Kanagawa, Japan",
+      "paragraphs": [
+        "Station platforms, a river crossing and hanging hand straps mark the train journey toward the coast."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/japan/2026-02-01-kanagawa-japan/a-japanese-railway-platform-beneath-a-broad-metal-roof.webp",
+          "alt": "A Japanese railway platform beneath a broad metal roof.",
+          "caption": "A Japanese railway platform beneath a broad metal roof.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-01",
+          "location": "Kanagawa, Japan"
+        },
+        {
+          "src": "/photos/japan/2026-02-01-kanagawa-japan/a-white-arched-bridge-across-a-river-viewed-from-a-train.webp",
+          "alt": "A white arched bridge across a river, viewed from a train.",
+          "caption": "A white arched bridge across a river, viewed from a train.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-01",
+          "location": "Kanagawa, Japan"
+        },
+        {
+          "src": "/photos/japan/2026-02-01-kanagawa-japan/hanging-hand-straps-and-seated-passengers-inside-a-japanese-train.webp",
+          "alt": "Hanging hand straps and seated passengers inside a Japanese train.",
+          "caption": "Hanging hand straps and seated passengers inside a Japanese train.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-02-01",
+          "location": "Kanagawa, Japan"
+        },
+        {
+          "src": "/photos/japan/2026-02-01-kanagawa-japan/a-quiet-railway-platform-and-tracks-in-the-afternoon-sun.webp",
+          "alt": "A quiet railway platform and tracks in the afternoon sun.",
+          "caption": "A quiet railway platform and tracks in the afternoon sun.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-02-01",
+          "location": "Kanagawa, Japan"
+        }
+      ]
+    },
+    {
+      "title": "Arriving in Zushi",
+      "date": "2026-02-01",
+      "location": "Zushi, Kanagawa",
+      "paragraphs": [
+        "A welcome sign gives way to narrow streets, overhead wires and the last warm light."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/japan/2026-02-01-zushi-kanagawa/a-welcome-to-zushi-and-hayama-sign-above-a-station-exit.webp",
+          "alt": "A welcome to Zushi and Hayama sign above a station exit.",
+          "caption": "A welcome to Zushi and Hayama sign above a station exit.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-01",
+          "location": "Zushi, Kanagawa"
+        },
+        {
+          "src": "/photos/japan/2026-02-01-zushi-kanagawa/evening-light-at-the-end-of-a-narrow-street-beneath-overhead-wires.webp",
+          "alt": "Evening light at the end of a narrow street beneath overhead wires.",
+          "caption": "Evening light at the end of a narrow street beneath overhead wires.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-02-01",
+          "location": "Zushi, Kanagawa"
+        },
+        {
+          "src": "/photos/japan/2026-02-01-zushi-kanagawa/a-quiet-zushi-street-leading-toward-wooded-hills.webp",
+          "alt": "A quiet Zushi street leading toward wooded hills.",
+          "caption": "A quiet Zushi street leading toward wooded hills.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-02-01",
+          "location": "Zushi, Kanagawa"
+        }
+      ]
+    },
+    {
+      "title": "Fuji from the Hayama hills",
+      "date": "2026-02-03",
+      "location": "Hayama, Kanagawa",
+      "paragraphs": [
+        "Snow-covered Mount Fuji rises above distant blue ridges beneath a clear morning sky."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/japan/2026-02-03-hayama-kanagawa/snow-covered-mount-fuji-above-layered-blue-hills-beneath-a-clear-sky.webp",
+          "alt": "Snow-covered Mount Fuji above layered blue hills beneath a clear sky.",
+          "caption": "Snow-covered Mount Fuji above layered blue hills beneath a clear sky.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-03",
+          "location": "Hayama, Kanagawa"
+        }
+      ]
+    },
     {
       "title": "Between the hills and the sea",
       "paragraphs": [
@@ -384,6 +489,7 @@
       287
     ]
   },
-  "startDate": "2026-02-04",
-  "endDate": "2026-02-08"
+  "startDate": "2026-02-01",
+  "endDate": "2026-02-08",
+  "photoStorage": "r2"
 }

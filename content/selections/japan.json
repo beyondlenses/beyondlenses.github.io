@@ -2,7 +2,7 @@
   "trip": "japan",
   "sourceDirectoryHint": "../dumps/japan",
   "reviewedImageCount": 1202,
-  "selectedImageCount": 37,
+  "selectedImageCount": 45,
   "criteria": [
     "Visually reviewed all 1,202 photographs using chronological contact sheets.",
     "Compared shortlisted scenes at larger size for focus, composition, exposure, and foreground obstructions.",
@@ -454,7 +454,239 @@
       "capturedOn": "2026-02-08",
       "capturedAtLocal": "2026-02-08T14:54:07",
       "offsetTimeOriginal": "+09:00"
+    },
+    {
+      "source": "arijit_camera_july_2026/PXL_20260201_065401401.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "b49a8f859f520a3cf22c8d134abab182a5b245af9407df009c0060d505b41fd1",
+      "src": "/photos/japan/2026-02-01-kanagawa-japan/a-japanese-railway-platform-beneath-a-broad-metal-roof.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2026-02-01",
+      "capturedAtLocal": "2026-02-01T15:54:01",
+      "utcOffset": "+09:00",
+      "location": "Kanagawa, Japan",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_july_2026/PXL_20260201_065550312.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "8c6864a8e18530d9118bd1f921419491227d8ed021f404a57cf98426b0a64706",
+      "src": "/photos/japan/2026-02-01-kanagawa-japan/a-white-arched-bridge-across-a-river-viewed-from-a-train.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2026-02-01",
+      "capturedAtLocal": "2026-02-01T15:55:50",
+      "utcOffset": "+09:00",
+      "location": "Kanagawa, Japan",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_july_2026/PXL_20260201_065736709.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "82f57493b737abdc8514651844ab1462672a4452114a63110378d3dbd621f2a6",
+      "src": "/photos/japan/2026-02-01-kanagawa-japan/hanging-hand-straps-and-seated-passengers-inside-a-japanese-train.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2026-02-01",
+      "capturedAtLocal": "2026-02-01T15:57:36",
+      "utcOffset": "+09:00",
+      "location": "Kanagawa, Japan",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_july_2026/PXL_20260201_071406082.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "4091cbca048ca1173f54f938f59d853ebf5af4ead3035333071e045d9198dcfa",
+      "src": "/photos/japan/2026-02-01-kanagawa-japan/a-quiet-railway-platform-and-tracks-in-the-afternoon-sun.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2026-02-01",
+      "capturedAtLocal": "2026-02-01T16:14:06",
+      "utcOffset": "+09:00",
+      "location": "Kanagawa, Japan",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_july_2026/PXL_20260201_074229312.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "38952db544b30703a2267c22f4338d11e2b97aca1b1e65401520c96f5201132d",
+      "src": "/photos/japan/2026-02-01-zushi-kanagawa/a-welcome-to-zushi-and-hayama-sign-above-a-station-exit.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2026-02-01",
+      "capturedAtLocal": "2026-02-01T16:42:29",
+      "utcOffset": "+09:00",
+      "location": "Zushi, Kanagawa",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_july_2026/PXL_20260201_080938624.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "5f04c81ab4057e39415cd77ca647493b0d2a53a3917cef1298715130aadca601",
+      "src": "/photos/japan/2026-02-01-zushi-kanagawa/evening-light-at-the-end-of-a-narrow-street-beneath-overhead-wires.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2026-02-01",
+      "capturedAtLocal": "2026-02-01T17:09:38",
+      "utcOffset": "+09:00",
+      "location": "Zushi, Kanagawa",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_july_2026/PXL_20260201_080953440.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "7c0d15489b9c7520caeae19db859b3c2d97be5c1f51f4f854469c9a761fac312",
+      "src": "/photos/japan/2026-02-01-zushi-kanagawa/a-quiet-zushi-street-leading-toward-wooded-hills.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2026-02-01",
+      "capturedAtLocal": "2026-02-01T17:09:53",
+      "utcOffset": "+09:00",
+      "location": "Zushi, Kanagawa",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
+    },
+    {
+      "source": "arijit_camera_july_2026/PXL_20260202_224207278.jpg",
+      "sourceCollection": "CameraBackups2026",
+      "sourceSha256": "b59aaf1e8a17af8548f93a79e41501205d16f0ed089be8899adc745b4d94d185",
+      "src": "/photos/japan/2026-02-03-hayama-kanagawa/snow-covered-mount-fuji-above-layered-blue-hills-beneath-a-clear-sky.webp",
+      "role": "gallery",
+      "maxEdge": 2000,
+      "quality": 84,
+      "capturedOn": "2026-02-03",
+      "capturedAtLocal": "2026-02-03T07:42:07",
+      "utcOffset": "+09:00",
+      "location": "Hayama, Kanagawa",
+      "locationBasis": "Original GPS, visible signs/landmarks and capture sequence; broader city or area labels retained where an exact site is uncertain.",
+      "selectionReason": "Distinct view retained after complete candidate contact sheets and larger shortlist comparison; similar bursts and weaker frames omitted."
     }
   ],
-  "dateSource": "EXIF DateTimeOriginal read from all 37 selected originals and verified against the recorded SHA-256 hashes. Camera-local timestamps and the recorded +09:00 OffsetTimeOriginal are retained; filename UTC timestamps are not used as local dates."
+  "dateSource": "EXIF DateTimeOriginal read from all 37 selected originals and verified against the recorded SHA-256 hashes. Camera-local timestamps and the recorded +09:00 OffsetTimeOriginal are retained; filename UTC timestamps are not used as local dates.",
+  "sourceCollections": {
+    "CameraBackups2026": "../dumps/japan-camera-additions"
+  },
+  "peoplePhotoSources": [
+    "arijit_camera_july_2026/PXL_20260201_065736709.jpg",
+    "arijit_camera_july_2026/PXL_20260201_074229312.jpg"
+  ],
+  "additionalReviews": [
+    {
+      "reviewId": "camera-backups-2026-12-02",
+      "sourceCollection": "CameraBackups2026",
+      "candidateImageCount": 39,
+      "reviewedImageCount": 39,
+      "decodedImageCount": 39,
+      "selectedImageCount": 8,
+      "dateSource": "Camera-local EXIF DateTimeOriginal and recorded OffsetTimeOriginal.",
+      "reviewScope": "Every candidate decoded and visually reviewed in chronological contact sheets; all shortlisted frames reviewed again at larger size. Existing album framing, cover and earlier selections retained unless a documented move is required.",
+      "omissionReason": "Repeated burst or view, weaker framing/exposure/focus, private household/work/document record, or less distinctive scene; stronger alternatives retained.",
+      "omittedSources": [
+        "arijit_camera_july_2026/PXL_20260201_065428744.jpg",
+        "arijit_camera_july_2026/PXL_20260201_065439041.jpg",
+        "arijit_camera_july_2026/PXL_20260201_065441802.jpg",
+        "arijit_camera_july_2026/PXL_20260201_065547735.jpg",
+        "arijit_camera_july_2026/PXL_20260201_065833457.jpg",
+        "arijit_camera_july_2026/PXL_20260201_070001483.jpg",
+        "arijit_camera_july_2026/PXL_20260201_070003654.jpg",
+        "arijit_camera_july_2026/PXL_20260201_071345961.jpg",
+        "arijit_camera_july_2026/PXL_20260201_071351180.jpg",
+        "arijit_camera_july_2026/PXL_20260201_071400072.jpg",
+        "arijit_camera_july_2026/PXL_20260201_071408570.jpg",
+        "arijit_camera_july_2026/PXL_20260201_073536196.jpg",
+        "arijit_camera_july_2026/PXL_20260201_073906770.jpg",
+        "arijit_camera_july_2026/PXL_20260201_074231477.jpg",
+        "arijit_camera_july_2026/PXL_20260201_080942978.jpg",
+        "arijit_camera_july_2026/PXL_20260201_080946163.jpg",
+        "arijit_camera_july_2026/PXL_20260201_080955663.jpg",
+        "arijit_camera_july_2026/PXL_20260201_081414150.jpg",
+        "arijit_camera_july_2026/PXL_20260201_081415883.jpg",
+        "arijit_camera_july_2026/PXL_20260201_083732342.jpg",
+        "arijit_camera_july_2026/PXL_20260201_083733938.jpg",
+        "arijit_camera_july_2026/PXL_20260201_083829278.jpg",
+        "arijit_camera_july_2026/PXL_20260201_102842850.jpg",
+        "arijit_camera_july_2026/PXL_20260202_061158778.jpg",
+        "arijit_camera_july_2026/PXL_20260202_080231229.jpg",
+        "arijit_camera_july_2026/PXL_20260202_133846235.jpg",
+        "arijit_camera_july_2026/PXL_20260202_141216638.jpg",
+        "arijit_camera_july_2026/PXL_20260202_224210596.jpg",
+        "arijit_camera_july_2026/PXL_20260203_040346721.jpg",
+        "arijit_camera_july_2026/PXL_20260203_044554197.jpg",
+        "arijit_camera_july_2026/PXL_20260203_104434220.jpg"
+      ]
+    }
+  ],
+  "dailyCounts": {
+    "2026-02-01": 7,
+    "2026-02-03": 1,
+    "2026-02-04": 2,
+    "2026-02-05": 4,
+    "2026-02-06": 15,
+    "2026-02-07": 9,
+    "2026-02-08": 7
+  },
+  "chapterCounts": [
+    {
+      "title": "South through Kanagawa by train",
+      "date": "2026-02-01",
+      "count": 4
+    },
+    {
+      "title": "Arriving in Zushi",
+      "date": "2026-02-01",
+      "count": 3
+    },
+    {
+      "title": "Fuji from the Hayama hills",
+      "date": "2026-02-03",
+      "count": 1
+    },
+    {
+      "title": "Between the hills and the sea",
+      "date": null,
+      "count": 6
+    },
+    {
+      "title": "Asakusa, in the details",
+      "date": null,
+      "count": 7
+    },
+    {
+      "title": "After the lights come on",
+      "date": null,
+      "count": 8
+    },
+    {
+      "title": "Nikkō, beneath the cedars",
+      "date": null,
+      "count": 8
+    },
+    {
+      "title": "Tokyo, under snow",
+      "date": null,
+      "count": 6
+    },
+    {
+      "title": "One more crossing",
+      "date": null,
+      "count": 1
+    }
+  ],
+  "migrationNotes": [
+    "2026-12-02: Serve the complete Japan album from R2 so the eight new camera-backup exports remain outside Git. The 37 existing tracked WebP exports and their bytes remain unchanged. Upload and verify all 45 active selections before publishing the content change."
+  ]
 }
