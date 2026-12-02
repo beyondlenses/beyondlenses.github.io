@@ -3,13 +3,13 @@
   "title": "Hente Dekho Kolkata",
   "subtitle": "Clay and colour in Kumortuli, time beside the river, rooms of light at Metcalfe Hall and festive city streets.",
   "country": "India",
-  "location": "Kumortuli · Hooghly riverfront · College Street · Metcalfe Hall · Park Street",
+  "location": "Kumortuli · Hooghly riverfront · College Street · central Kolkata · Park Street",
   "category": "City walks and celebrations",
   "order": 26,
   "demo": false,
   "photoStorage": "r2",
   "startDate": "2021-10-02",
-  "endDate": "2022-12-22",
+  "endDate": "2026-01-18",
   "showChapterIndex": false,
   "cover": {
     "src": "/photos/kolkata/2021-10-02-kumortuli/lamplight-on-yellow-faces.webp",
@@ -668,6 +668,167 @@
           "height": 1126,
           "capturedOn": "2022-12-22",
           "location": "Allen Park, Kolkata"
+        }
+      ]
+    },
+    {
+      "title": "A mural and the Marble Palace gate",
+      "date": "2026-01-18",
+      "location": "North Kolkata",
+      "paragraphs": [
+        "A painted wall and the gate of Marble Palace begin an afternoon through the city."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/kolkata/2026-01-18-north-kolkata/a-large-bengali-wall-painting-beside-the-pavement.webp",
+          "alt": "A large Bengali wall painting beside the pavement.",
+          "caption": "A large Bengali wall painting beside the pavement.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-01-18",
+          "location": "North Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-north-kolkata/signs-on-the-closed-gate-of-marble-palace.webp",
+          "alt": "Signs on the closed gate of Marble Palace.",
+          "caption": "Signs on the closed gate of Marble Palace.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-01-18",
+          "location": "North Kolkata"
+        }
+      ]
+    },
+    {
+      "title": "Money, machines and museum rooms",
+      "date": "2026-01-18",
+      "location": "The RBI Museum, Kolkata",
+      "paragraphs": [
+        "Display cases, an old machine, a tall display of banknote bundles and gold-coloured bars fill the museum rooms."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/kolkata/2026-01-18-the-rbi-museum-kolkata/a-visitor-reading-an-illuminated-museum-display.webp",
+          "alt": "A visitor reading an illuminated museum display.",
+          "caption": "A visitor reading an illuminated museum display.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-01-18",
+          "location": "The RBI Museum, Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-the-rbi-museum-kolkata/an-old-metal-machine-displayed-against-a-brick-wall.webp",
+          "alt": "An old metal machine displayed against a brick wall.",
+          "caption": "An old metal machine displayed against a brick wall.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-01-18",
+          "location": "The RBI Museum, Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-the-rbi-museum-kolkata/a-visitor-beside-a-tall-display-of-banknote-bundles.webp",
+          "alt": "A visitor beside a tall display of banknote bundles.",
+          "caption": "A visitor beside a tall display of banknote bundles.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-01-18",
+          "location": "The RBI Museum, Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-the-rbi-museum-kolkata/walking-down-a-staircase-beside-a-tall-metal-lift-enclosure.webp",
+          "alt": "Walking down a staircase beside a tall metal lift enclosure.",
+          "caption": "Walking down a staircase beside a tall metal lift enclosure.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-01-18",
+          "location": "The RBI Museum, Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-the-rbi-museum-kolkata/a-visitor-looking-through-a-circular-museum-opening.webp",
+          "alt": "A visitor looking through a circular museum opening.",
+          "caption": "A visitor looking through a circular museum opening.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-01-18",
+          "location": "The RBI Museum, Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-the-rbi-museum-kolkata/gold-coloured-bars-arranged-on-shelves-inside-a-museum.webp",
+          "alt": "Gold-coloured bars arranged on shelves inside a museum.",
+          "caption": "Gold-coloured bars arranged on shelves inside a museum.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-01-18",
+          "location": "The RBI Museum, Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-the-rbi-museum-kolkata/a-portrait-beneath-the-illuminated-rbi-museum-entrance-sign.webp",
+          "alt": "A portrait beneath the illuminated RBI Museum entrance sign.",
+          "caption": "A portrait beneath the illuminated RBI Museum entrance sign.",
+          "width": 1500,
+          "height": 2000,
+          "capturedOn": "2026-01-18",
+          "location": "The RBI Museum, Kolkata"
+        }
+      ]
+    },
+    {
+      "title": "At the church gate",
+      "date": "2026-01-18",
+      "location": "St. John’s Church, Kolkata",
+      "paragraphs": [
+        "A short pause at the iron gate beneath the blue heritage plaque."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/kolkata/2026-01-18-st-john-s-church-kolkata/a-visitor-at-the-iron-gate-of-st-john-s-church.webp",
+          "alt": "A visitor at the iron gate of St. John’s Church.",
+          "caption": "A visitor at the iron gate of St. John’s Church.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-01-18",
+          "location": "St. John’s Church, Kolkata"
+        }
+      ]
+    },
+    {
+      "title": "A cafe pause in the city centre",
+      "date": "2026-01-18",
+      "location": "Central Kolkata",
+      "paragraphs": [
+        "Framed pictures, a cup on the table and a shared pizza make a quieter end to the walk."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/kolkata/2026-01-18-central-kolkata/a-cafe-table-beneath-walls-filled-with-framed-pictures.webp",
+          "alt": "A cafe table beneath walls filled with framed pictures.",
+          "caption": "A cafe table beneath walls filled with framed pictures.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-01-18",
+          "location": "Central Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-central-kolkata/a-large-pizza-on-a-wooden-board-at-a-cafe-table.webp",
+          "alt": "A large pizza on a wooden board at a cafe table.",
+          "caption": "A large pizza on a wooden board at a cafe table.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-01-18",
+          "location": "Central Kolkata"
+        },
+        {
+          "src": "/photos/kolkata/2026-01-18-central-kolkata/a-portrait-on-a-staircase-beneath-a-wall-of-framed-pictures.webp",
+          "alt": "A portrait on a staircase beneath a wall of framed pictures.",
+          "caption": "A portrait on a staircase beneath a wall of framed pictures.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-01-18",
+          "location": "Central Kolkata"
         }
       ]
     }

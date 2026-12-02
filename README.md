@@ -3,7 +3,7 @@
 A personal travel photo journal with a world map, dated photo essays, country filters,
 and a keyboard-accessible viewer. Works on desktop and mobile.
 
-The site contains **28 albums across 15 countries**, with **3,470 selected photographs**.
+The site contains **28 albums across 15 countries**, with **3,483 selected photographs**.
 
 | Album | Photographs | Dates | Places |
 | --- | ---: | --- | --- |
@@ -14,6 +14,7 @@ The site contains **28 albums across 15 countries**, with **3,470 selected photo
 | Darjeeling | 81 | 2026-06-26–2026-06-28 | Darjeeling · Margaret’s Deck · Ghum · Chowrasta |
 | Atlanta | 187 | 2025-08-04–2026-05-13 | Atlanta, Georgia |
 | Arigato, Japan! | 37 | 2026-02-04–2026-02-08 | Tokyo, Nikkō & the coast |
+| Hente Dekho Kolkata | 71 | 2021-10-02–2026-01-18 | Kumortuli · Hooghly riverfront · College Street · central Kolkata · Park Street |
 | Andhra Pradesh and Chhattisgarh | 134 | 2026-01-04–2026-01-08 | Visakhapatnam · Araku · Kanger Valley · Dantewada · Barsur · Chitrakote |
 | Along the coast of Victoria | 130 | 2025-11-10–2025-11-18 | Melbourne · Williamstown · St Kilda · Great Ocean Road |
 | Britain, from stone to skyline | 176 | 2025-08-10–2025-08-18 | Glasgow · Edinburgh · London |
@@ -32,7 +33,6 @@ The site contains **28 albums across 15 countries**, with **3,470 selected photo
 | Nagaland | 158 | 2023-12-08–2023-12-13 | Dimapur · Kisama · Dzükou · Kohima · Dzüleke · Khonoma |
 | Singapore | 175 | 2019-07-15–2023-10-18 | Marina Bay · Chinatown · Kent Ridge · Southern Islands |
 | Vietnam, from lanterns to terraces | 146 | 2023-05-27–2023-06-01 | Mỹ Sơn · Hội An · Huế · Ninh Bình · Sa Pa · Hà Nội |
-| Hente Dekho Kolkata | 58 | 2021-10-02–2022-12-22 | Kumortuli · Hooghly riverfront · College Street · Metcalfe Hall · Park Street |
 | Sikkim | 61 | 2022-04-01–2022-04-03 | Gangtok · Tsomgo Lake · Nathu La · Teesta Valley |
 | Malaysia, beyond the city lights | 113 | 2019-10-12–2019-11-25 | Melaka · Kuala Lumpur · Penang · Langkawi |
 
