@@ -8,8 +8,8 @@
   "order": 12,
   "demo": false,
   "photoStorage": "r2",
-  "startDate": "2025-08-23",
-  "endDate": "2025-12-23",
+  "startDate": "2025-08-04",
+  "endDate": "2026-05-13",
   "showChapterIndex": false,
   "cover": {
     "src": "/photos/atlanta/2025-12-20-piedmont-park/midtown-reflected-in-lake-clara-meer.webp",
@@ -21,6 +21,214 @@
     "location": "Lake Clara Meer, Piedmont Park, Atlanta"
   },
   "chapters": [
+    {
+      "title": "First campus paths",
+      "date": "2025-08-04",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A train curving between green embankments toward the Atlanta skyline. A tree-lined path between brick campus buildings."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2025-08-04-atlanta-georgia/a-train-curving-between-green-embankments-toward-the-atlanta-skyline.webp",
+          "alt": "A train curving between green embankments toward the Atlanta skyline.",
+          "caption": "A train curving between green embankments toward the Atlanta skyline.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-04",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-04-atlanta-georgia/rain-on-a-path-beside-modern-georgia-tech-campus-buildings.webp",
+          "alt": "Rain on a path beside modern Georgia Tech campus buildings.",
+          "caption": "Rain on a path beside modern Georgia Tech campus buildings.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-04",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-04-atlanta-georgia/the-seated-albert-einstein-sculpture-beneath-a-spreading-tree.webp",
+          "alt": "The seated Albert Einstein sculpture beneath a spreading tree.",
+          "caption": "The seated Albert Einstein sculpture beneath a spreading tree.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-04",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-04-atlanta-georgia/a-tree-lined-path-between-brick-campus-buildings.webp",
+          "alt": "A tree-lined path between brick campus buildings.",
+          "caption": "A tree-lined path between brick campus buildings.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-04",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Sculpture, lunch and painted walls",
+      "date": "2025-08-05",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A seated campus statue decorated with yellow and white flowers. A brightly painted mural across a low building."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2025-08-05-atlanta-georgia/a-seated-campus-statue-decorated-with-yellow-and-white-flowers.webp",
+          "alt": "A seated campus statue decorated with yellow and white flowers.",
+          "caption": "A seated campus statue decorated with yellow and white flowers.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-08-05",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-05-atlanta-georgia/rice-vegetables-and-meat-in-a-takeaway-lunch-box.webp",
+          "alt": "Rice, vegetables and meat in a takeaway lunch box.",
+          "caption": "Rice, vegetables and meat in a takeaway lunch box.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-08-05",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-05-atlanta-georgia/a-tall-white-abstract-sculpture-with-curved-open-forms.webp",
+          "alt": "A tall white abstract sculpture with curved open forms.",
+          "caption": "A tall white abstract sculpture with curved open forms.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-08-05",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-05-atlanta-georgia/a-narrow-paved-path-winding-through-dense-trees.webp",
+          "alt": "A narrow paved path winding through dense trees.",
+          "caption": "A narrow paved path winding through dense trees.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-05",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-05-atlanta-georgia/a-brightly-painted-mural-across-a-low-building.webp",
+          "alt": "A brightly painted mural across a low building.",
+          "caption": "A brightly painted mural across a low building.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-05",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Rainbow steps and evening streets",
+      "date": "2025-08-06",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "An uphill neighbourhood street beneath overhead wires. Evening light on a long brick building beside the road."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2025-08-06-atlanta-georgia/an-uphill-neighbourhood-street-beneath-overhead-wires.webp",
+          "alt": "An uphill neighbourhood street beneath overhead wires.",
+          "caption": "An uphill neighbourhood street beneath overhead wires.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-06",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-06-atlanta-georgia/rainbow-painted-steps-beneath-a-glass-campus-building.webp",
+          "alt": "Rainbow-painted steps beneath a glass campus building.",
+          "caption": "Rainbow-painted steps beneath a glass campus building.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-08-06",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-06-atlanta-georgia/a-narrow-pointed-sculpture-rising-into-the-evening-sky.webp",
+          "alt": "A narrow pointed sculpture rising into the evening sky.",
+          "caption": "A narrow pointed sculpture rising into the evening sky.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-08-06",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-06-atlanta-georgia/atlanta-towers-seen-at-the-end-of-a-quiet-campus-street.webp",
+          "alt": "Atlanta towers seen at the end of a quiet campus street.",
+          "caption": "Atlanta towers seen at the end of a quiet campus street.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-08-06",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-06-atlanta-georgia/evening-light-on-a-long-brick-building-beside-the-road.webp",
+          "alt": "Evening light on a long brick building beside the road.",
+          "caption": "Evening light on a long brick building beside the road.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-06",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Pines beneath an evening sky",
+      "date": "2025-08-07",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Layered evening clouds above trees and distant buildings. Tall pine trees beside a quiet residential road."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2025-08-07-atlanta-georgia/layered-evening-clouds-above-trees-and-distant-buildings.webp",
+          "alt": "Layered evening clouds above trees and distant buildings.",
+          "caption": "Layered evening clouds above trees and distant buildings.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-07",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-08-07-atlanta-georgia/tall-pine-trees-beside-a-quiet-residential-road.webp",
+          "alt": "Tall pine trees beside a quiet residential road.",
+          "caption": "Tall pine trees beside a quiet residential road.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-07",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Through the MARTA entrance",
+      "date": "2025-08-08",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A colourful MARTA entrance beside the pavement."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2025-08-08-atlanta-georgia/a-colourful-marta-entrance-beside-the-pavement.webp",
+          "alt": "A colourful MARTA entrance beside the pavement.",
+          "caption": "A colourful MARTA entrance beside the pavement.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-08-08",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
     {
       "title": "First evenings in Atlanta",
       "date": "2025-08-23",
@@ -1254,6 +1462,1026 @@
           "height": 2000,
           "capturedOn": "2025-12-23",
           "location": "Georgia Tech, Atlanta"
+        }
+      ]
+    },
+    {
+      "title": "A winter campus street",
+      "date": "2025-12-24",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A green cycle lane on a winter campus street."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2025-12-24-atlanta-georgia/a-green-cycle-lane-on-a-winter-campus-street.webp",
+          "alt": "A green cycle lane on a winter campus street.",
+          "caption": "A green cycle lane on a winter campus street.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-12-24",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "A clear Christmas sunset",
+      "date": "2025-12-25",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "The sun setting over a low city skyline."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2025-12-25-atlanta-georgia/the-sun-setting-over-a-low-city-skyline.webp",
+          "alt": "The sun setting over a low city skyline.",
+          "caption": "The sun setting over a low city skyline.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-12-25",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Fog and fallen leaves",
+      "date": "2025-12-26",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Fog obscuring the buildings beyond a broad highway. Fallen leaves carpeting a long tree-lined pavement."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2025-12-26-atlanta-georgia/fog-obscuring-the-buildings-beyond-a-broad-highway.webp",
+          "alt": "Fog obscuring the buildings beyond a broad highway.",
+          "caption": "Fog obscuring the buildings beyond a broad highway.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-12-26",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2025-12-26-atlanta-georgia/fallen-leaves-carpeting-a-long-tree-lined-pavement.webp",
+          "alt": "Fallen leaves carpeting a long tree-lined pavement.",
+          "caption": "Fallen leaves carpeting a long tree-lined pavement.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-12-26",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Arches and a sloping street",
+      "date": "2026-01-21",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "An arched passage beneath the Salesforce Tower sign. A street descending between brick and glass buildings."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-01-21-atlanta-georgia/an-arched-passage-beneath-the-salesforce-tower-sign.webp",
+          "alt": "An arched passage beneath the Salesforce Tower sign.",
+          "caption": "An arched passage beneath the Salesforce Tower sign.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-01-21",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-01-21-atlanta-georgia/a-street-descending-between-brick-and-glass-buildings.webp",
+          "alt": "A street descending between brick and glass buildings.",
+          "caption": "A street descending between brick and glass buildings.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-01-21",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "City lights after dark",
+      "date": "2026-01-30",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Night traffic passing illuminated towers along a city avenue."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-01-30-atlanta-georgia/night-traffic-passing-illuminated-towers-along-a-city-avenue.webp",
+          "alt": "Night traffic passing illuminated towers along a city avenue.",
+          "caption": "Night traffic passing illuminated towers along a city avenue.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-01-30",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "The skyline across the lake",
+      "date": "2026-02-12",
+      "location": "Piedmont Park, Atlanta",
+      "paragraphs": [
+        "The Atlanta skyline reflected in still park water at dusk. Bare branches framing the city skyline and its reflection."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-02-12-piedmont-park-atlanta/the-atlanta-skyline-reflected-in-still-park-water-at-dusk.webp",
+          "alt": "The Atlanta skyline reflected in still park water at dusk.",
+          "caption": "The Atlanta skyline reflected in still park water at dusk.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-12",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-02-12-piedmont-park-atlanta/bare-branches-framing-the-city-skyline-and-its-reflection.webp",
+          "alt": "Bare branches framing the city skyline and its reflection.",
+          "caption": "Bare branches framing the city skyline and its reflection.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-12",
+          "location": "Piedmont Park, Atlanta"
+        }
+      ]
+    },
+    {
+      "title": "Valentine colours",
+      "date": "2026-02-13",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Red and pink Valentine balloons above a shop display."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-02-13-atlanta-georgia/red-and-pink-valentine-balloons-above-a-shop-display.webp",
+          "alt": "Red and pink Valentine balloons above a shop display.",
+          "caption": "Red and pink Valentine balloons above a shop display.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-02-13",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Winter paths in Piedmont Park",
+      "date": "2026-02-22",
+      "location": "Piedmont Park, Atlanta",
+      "paragraphs": [
+        "The Atlanta skyline beyond a sunny winter park meadow. Bare branches arching above a quiet park walkway."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-02-22-piedmont-park-atlanta/the-atlanta-skyline-beyond-a-sunny-winter-park-meadow.webp",
+          "alt": "The Atlanta skyline beyond a sunny winter park meadow.",
+          "caption": "The Atlanta skyline beyond a sunny winter park meadow.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-22",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-02-22-piedmont-park-atlanta/a-paved-park-path-descending-toward-bare-trees.webp",
+          "alt": "A paved park path descending toward bare trees.",
+          "caption": "A paved park path descending toward bare trees.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-22",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-02-22-piedmont-park-atlanta/a-stone-arched-bridge-over-a-winding-park-path.webp",
+          "alt": "A stone-arched bridge over a winding park path.",
+          "caption": "A stone-arched bridge over a winding park path.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-22",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-02-22-piedmont-park-atlanta/bare-branches-arching-above-a-quiet-park-walkway.webp",
+          "alt": "Bare branches arching above a quiet park walkway.",
+          "caption": "Bare branches arching above a quiet park walkway.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-22",
+          "location": "Piedmont Park, Atlanta"
+        }
+      ]
+    },
+    {
+      "title": "A winter meadow and small city details",
+      "date": "2026-02-28",
+      "location": "Piedmont Park, Atlanta",
+      "paragraphs": [
+        "City towers above an open winter meadow. Small delivery robots lined up along a city pavement."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-02-28-piedmont-park-atlanta/city-towers-above-an-open-winter-meadow.webp",
+          "alt": "City towers above an open winter meadow.",
+          "caption": "City towers above an open winter meadow.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-28",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-02-28-piedmont-park-atlanta/a-portrait-relief-set-into-a-pale-stone-park-monument.webp",
+          "alt": "A portrait relief set into a pale stone park monument.",
+          "caption": "A portrait relief set into a pale stone park monument.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-28",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-02-28-piedmont-park-atlanta/stone-walls-and-bare-trees-in-a-small-garden.webp",
+          "alt": "Stone walls and bare trees in a small garden.",
+          "caption": "Stone walls and bare trees in a small garden.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-28",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-02-28-piedmont-park-atlanta/rows-of-round-mirrors-on-thin-posts-beneath-a-tree.webp",
+          "alt": "Rows of round mirrors on thin posts beneath a tree.",
+          "caption": "Rows of round mirrors on thin posts beneath a tree.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-28",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-02-28-piedmont-park-atlanta/small-delivery-robots-lined-up-along-a-city-pavement.webp",
+          "alt": "Small delivery robots lined up along a city pavement.",
+          "caption": "Small delivery robots lined up along a city pavement.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-02-28",
+          "location": "Piedmont Park, Atlanta"
+        }
+      ]
+    },
+    {
+      "title": "An afternoon of Holi colours",
+      "date": "2026-03-07",
+      "location": "Atlanta area, Georgia",
+      "paragraphs": [
+        "People covered in bright Holi colours gathering on a field. Two people with coloured powder on their faces after Holi."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-03-07-atlanta-area-georgia/people-covered-in-bright-holi-colours-gathering-on-a-field.webp",
+          "alt": "People covered in bright Holi colours gathering on a field.",
+          "caption": "People covered in bright Holi colours gathering on a field.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-03-07",
+          "location": "Atlanta area, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-03-07-atlanta-area-georgia/a-participant-covered-in-pink-and-purple-holi-colour.webp",
+          "alt": "A participant covered in pink and purple Holi colour.",
+          "caption": "A participant covered in pink and purple Holi colour.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-03-07",
+          "location": "Atlanta area, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-03-07-atlanta-area-georgia/two-people-with-coloured-powder-on-their-faces-after-holi.webp",
+          "alt": "Two people with coloured powder on their faces after Holi.",
+          "caption": "Two people with coloured powder on their faces after Holi.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-03-07",
+          "location": "Atlanta area, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Cooking at home",
+      "date": "2026-03-13",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Preparing a meal in a small kitchen."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-03-13-atlanta-georgia/preparing-a-meal-in-a-small-kitchen.webp",
+          "alt": "Preparing a meal in a small kitchen.",
+          "caption": "Preparing a meal in a small kitchen.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-03-13",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "The first spring colours",
+      "date": "2026-03-14",
+      "location": "Piedmont Park, Atlanta",
+      "paragraphs": [
+        "A shallow stream winding through early spring woodland. Fresh green leaves above colourful tents in the park."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-03-14-piedmont-park-atlanta/a-shallow-stream-winding-through-early-spring-woodland.webp",
+          "alt": "A shallow stream winding through early spring woodland.",
+          "caption": "A shallow stream winding through early spring woodland.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-03-14",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-03-14-piedmont-park-atlanta/tall-trees-above-a-green-woodland-floor.webp",
+          "alt": "Tall trees above a green woodland floor.",
+          "caption": "Tall trees above a green woodland floor.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-03-14",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-03-14-piedmont-park-atlanta/pink-blossom-against-a-clear-blue-spring-sky.webp",
+          "alt": "Pink blossom against a clear blue spring sky.",
+          "caption": "Pink blossom against a clear blue spring sky.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-03-14",
+          "location": "Piedmont Park, Atlanta"
+        },
+        {
+          "src": "/photos/atlanta/2026-03-14-piedmont-park-atlanta/fresh-green-leaves-above-colourful-tents-in-the-park.webp",
+          "alt": "Fresh green leaves above colourful tents in the park.",
+          "caption": "Fresh green leaves above colourful tents in the park.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-03-14",
+          "location": "Piedmont Park, Atlanta"
+        }
+      ]
+    },
+    {
+      "title": "Light beneath the clouds",
+      "date": "2026-03-16",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Warm light on the skyline beneath dark clouds and a green crane. A city street beneath a deep blue evening sky."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-03-16-atlanta-georgia/warm-light-on-the-skyline-beneath-dark-clouds-and-a-green-crane.webp",
+          "alt": "Warm light on the skyline beneath dark clouds and a green crane.",
+          "caption": "Warm light on the skyline beneath dark clouds and a green crane.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-03-16",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-03-16-atlanta-georgia/a-city-street-beneath-a-deep-blue-evening-sky.webp",
+          "alt": "A city street beneath a deep blue evening sky.",
+          "caption": "A city street beneath a deep blue evening sky.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-03-16",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Bicycles, sunset and a night visitor",
+      "date": "2026-03-25",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A bright green shared bicycle beside a stone wall. A raccoon beside rocks after dark."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-03-25-atlanta-georgia/a-bright-green-shared-bicycle-beside-a-stone-wall.webp",
+          "alt": "A bright green shared bicycle beside a stone wall.",
+          "caption": "A bright green shared bicycle beside a stone wall.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-03-25",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-03-25-atlanta-georgia/an-orange-sunset-at-the-end-of-a-downtown-street.webp",
+          "alt": "An orange sunset at the end of a downtown street.",
+          "caption": "An orange sunset at the end of a downtown street.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-03-25",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-03-25-atlanta-georgia/a-raccoon-beside-rocks-after-dark.webp",
+          "alt": "A raccoon beside rocks after dark.",
+          "caption": "A raccoon beside rocks after dark.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-03-25",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Flowers beside the campus path",
+      "date": "2026-04-03",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Pink and white flowering shrubs beside a campus path. White flowers among dark green leaves."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-03-atlanta-georgia/pink-and-white-flowering-shrubs-beside-a-campus-path.webp",
+          "alt": "Pink and white flowering shrubs beside a campus path.",
+          "caption": "Pink and white flowering shrubs beside a campus path.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-03",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-04-03-atlanta-georgia/a-close-view-of-bright-pink-flowers.webp",
+          "alt": "A close view of bright pink flowers.",
+          "caption": "A close view of bright pink flowers.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-04-03",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-04-03-atlanta-georgia/white-flowers-among-dark-green-leaves.webp",
+          "alt": "White flowers among dark green leaves.",
+          "caption": "White flowers among dark green leaves.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-04-03",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "A night walk under the trees",
+      "date": "2026-04-04",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Street lamps illuminating a tree-lined pavement at night."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-04-atlanta-georgia/street-lamps-illuminating-a-tree-lined-pavement-at-night.webp",
+          "alt": "Street lamps illuminating a tree-lined pavement at night.",
+          "caption": "Street lamps illuminating a tree-lined pavement at night.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-04",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "A red line below the clouds",
+      "date": "2026-04-06",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A thin red sunset beneath a broad bank of dark cloud."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-06-atlanta-georgia/a-thin-red-sunset-beneath-a-broad-bank-of-dark-cloud.webp",
+          "alt": "A thin red sunset beneath a broad bank of dark cloud.",
+          "caption": "A thin red sunset beneath a broad bank of dark cloud.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-06",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Green returning to the city",
+      "date": "2026-04-12",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Green spring trees around campus buildings beyond the highway."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-12-atlanta-georgia/green-spring-trees-around-campus-buildings-beyond-the-highway.webp",
+          "alt": "Green spring trees around campus buildings beyond the highway.",
+          "caption": "Green spring trees around campus buildings beyond the highway.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-12",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "A pause on the campus lawn",
+      "date": "2026-04-14",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Relaxing in a green chair beneath trees on the campus lawn."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-14-atlanta-georgia/relaxing-in-a-green-chair-beneath-trees-on-the-campus-lawn.webp",
+          "alt": "Relaxing in a green chair beneath trees on the campus lawn.",
+          "caption": "Relaxing in a green chair beneath trees on the campus lawn.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-04-14",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Murals along the trail",
+      "date": "2026-04-18",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A paved trail curving through green plants toward a painted wall. A wall of small painted panels beside houses and a trail."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-18-atlanta-georgia/a-paved-trail-curving-through-green-plants-toward-a-painted-wall.webp",
+          "alt": "A paved trail curving through green plants toward a painted wall.",
+          "caption": "A paved trail curving through green plants toward a painted wall.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-18",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-04-18-atlanta-georgia/a-colourful-make-friends-mural-above-a-trail-tunnel.webp",
+          "alt": "A colourful Make Friends mural above a trail tunnel.",
+          "caption": "A colourful Make Friends mural above a trail tunnel.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-18",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-04-18-atlanta-georgia/a-blue-mural-partly-screened-by-young-trees.webp",
+          "alt": "A blue mural partly screened by young trees.",
+          "caption": "A blue mural partly screened by young trees.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-18",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-04-18-atlanta-georgia/a-wall-of-small-painted-panels-beside-houses-and-a-trail.webp",
+          "alt": "A wall of small painted panels beside houses and a trail.",
+          "caption": "A wall of small painted panels beside houses and a trail.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-18",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "A city of lights",
+      "date": "2026-04-19",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Light trails along a highway between illuminated city towers. A person beside a colourful reflective wall on a city pavement."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-19-atlanta-georgia/light-trails-along-a-highway-between-illuminated-city-towers.webp",
+          "alt": "Light trails along a highway between illuminated city towers.",
+          "caption": "Light trails along a highway between illuminated city towers.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-04-19",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-04-19-atlanta-georgia/a-person-beside-a-colourful-reflective-wall-on-a-city-pavement.webp",
+          "alt": "A person beside a colourful reflective wall on a city pavement.",
+          "caption": "A person beside a colourful reflective wall on a city pavement.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-04-19",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Dinner with the sunset",
+      "date": "2026-04-22",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Dinner on a windowsill beside the setting sun."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-22-atlanta-georgia/dinner-on-a-windowsill-beside-the-setting-sun.webp",
+          "alt": "Dinner on a windowsill beside the setting sun.",
+          "caption": "Dinner on a windowsill beside the setting sun.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-04-22",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Rain over the highway",
+      "date": "2026-04-25",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Rain falling over highway traffic and green trees."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-25-atlanta-georgia/rain-falling-over-highway-traffic-and-green-trees.webp",
+          "alt": "Rain falling over highway traffic and green trees.",
+          "caption": "Rain falling over highway traffic and green trees.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-04-25",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Rays through the clouds",
+      "date": "2026-04-26",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Sunbeams breaking through dark clouds above the city."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-26-atlanta-georgia/sunbeams-breaking-through-dark-clouds-above-the-city.webp",
+          "alt": "Sunbeams breaking through dark clouds above the city.",
+          "caption": "Sunbeams breaking through dark clouds above the city.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-26",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Satellite dishes in the sun",
+      "date": "2026-04-30",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Large white satellite dishes beside a campus building."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-04-30-atlanta-georgia/large-white-satellite-dishes-beside-a-campus-building.webp",
+          "alt": "Large white satellite dishes beside a campus building.",
+          "caption": "Large white satellite dishes beside a campus building.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-04-30",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "An evening at Ponce City Market",
+      "date": "2026-05-02",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "An evening view down a long city avenue toward the skyline. An open multilevel market interior with food counters and visitors."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-05-02-atlanta-georgia/an-evening-view-down-a-long-city-avenue-toward-the-skyline.webp",
+          "alt": "An evening view down a long city avenue toward the skyline.",
+          "caption": "An evening view down a long city avenue toward the skyline.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-02",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-02-atlanta-georgia/the-ponce-city-market-entrance-and-its-large-sign.webp",
+          "alt": "The Ponce City Market entrance and its large sign.",
+          "caption": "The Ponce City Market entrance and its large sign.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-02",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-02-atlanta-georgia/a-brick-entrance-leading-into-ponce-city-market.webp",
+          "alt": "A brick entrance leading into Ponce City Market.",
+          "caption": "A brick entrance leading into Ponce City Market.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-02",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-02-atlanta-georgia/an-open-multilevel-market-interior-with-food-counters-and-visitors.webp",
+          "alt": "An open multilevel market interior with food counters and visitors.",
+          "caption": "An open multilevel market interior with food counters and visitors.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-02",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Towers and monuments at dusk",
+      "date": "2026-05-03",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A tall clock tower above city buildings. Brick and glass city buildings catching the evening light."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-05-03-atlanta-georgia/a-tall-clock-tower-above-city-buildings.webp",
+          "alt": "A tall clock tower above city buildings.",
+          "caption": "A tall clock tower above city buildings.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-03",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-03-atlanta-georgia/a-footbridge-crossing-a-small-lake-at-dusk.webp",
+          "alt": "A footbridge crossing a small lake at dusk.",
+          "caption": "A footbridge crossing a small lake at dusk.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-03",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-03-atlanta-georgia/a-winged-figure-on-a-pale-stone-column-beside-a-path.webp",
+          "alt": "A winged figure on a pale stone column beside a path.",
+          "caption": "A winged figure on a pale stone column beside a path.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-03",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-03-atlanta-georgia/a-standing-bronze-figure-on-a-stone-pedestal.webp",
+          "alt": "A standing bronze figure on a stone pedestal.",
+          "caption": "A standing bronze figure on a stone pedestal.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-03",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-03-atlanta-georgia/brick-and-glass-city-buildings-catching-the-evening-light.webp",
+          "alt": "Brick and glass city buildings catching the evening light.",
+          "caption": "Brick and glass city buildings catching the evening light.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-03",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Dinner in the city",
+      "date": "2026-05-04",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Dinner at a restaurant table surrounded by colourful walls."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-05-04-atlanta-georgia/dinner-at-a-restaurant-table-surrounded-by-colourful-walls.webp",
+          "alt": "Dinner at a restaurant table surrounded by colourful walls.",
+          "caption": "Dinner at a restaurant table surrounded by colourful walls.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-04",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "An arcade and a street sculpture",
+      "date": "2026-05-07",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A glass-roofed shopping arcade viewed from an upper floor. A dark crouching sculpture outside a modern building."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-05-07-atlanta-georgia/a-glass-roofed-shopping-arcade-viewed-from-an-upper-floor.webp",
+          "alt": "A glass-roofed shopping arcade viewed from an upper floor.",
+          "caption": "A glass-roofed shopping arcade viewed from an upper floor.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-07",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-07-atlanta-georgia/a-dark-crouching-sculpture-outside-a-modern-building.webp",
+          "alt": "A dark crouching sculpture outside a modern building.",
+          "caption": "A dark crouching sculpture outside a modern building.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-07",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "A restaurant window after dark",
+      "date": "2026-05-08",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A colourful restaurant window beneath the Xi’an Gourmet House sign."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-05-08-atlanta-georgia/a-colourful-restaurant-window-beneath-the-xi-an-gourmet-house-sign.webp",
+          "alt": "A colourful restaurant window beneath the Xi’an Gourmet House sign.",
+          "caption": "A colourful restaurant window beneath the Xi’an Gourmet House sign.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-08",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "A cycle ride through west Atlanta",
+      "date": "2026-05-09",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "A painted bridge spanning a road beyond traffic lights. A long colourful mural beside the road."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/a-painted-bridge-spanning-a-road-beyond-traffic-lights.webp",
+          "alt": "A painted bridge spanning a road beyond traffic lights.",
+          "caption": "A painted bridge spanning a road beyond traffic lights.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/a-residential-street-descending-and-rising-beneath-overhead-wires.webp",
+          "alt": "A residential street descending and rising beneath overhead wires.",
+          "caption": "A residential street descending and rising beneath overhead wires.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/damaged-brick-buildings-viewed-from-a-raised-path.webp",
+          "alt": "Damaged brick buildings viewed from a raised path.",
+          "caption": "Damaged brick buildings viewed from a raised path.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/trees-and-a-rocky-bank-reflected-in-still-lake-water.webp",
+          "alt": "Trees and a rocky bank reflected in still lake water.",
+          "caption": "Trees and a rocky bank reflected in still lake water.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/a-distant-city-skyline-above-a-broad-lake-and-wooded-banks.webp",
+          "alt": "A distant city skyline above a broad lake and wooded banks.",
+          "caption": "A distant city skyline above a broad lake and wooded banks.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/a-smooth-path-bending-through-dense-green-woodland.webp",
+          "alt": "A smooth path bending through dense green woodland.",
+          "caption": "A smooth path bending through dense green woodland.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/a-cyclist-approaching-beneath-tall-trees.webp",
+          "alt": "A cyclist approaching beneath tall trees.",
+          "caption": "A cyclist approaching beneath tall trees.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/a-narrow-rocky-stream-bordered-by-dense-green-plants.webp",
+          "alt": "A narrow rocky stream bordered by dense green plants.",
+          "caption": "A narrow rocky stream bordered by dense green plants.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        },
+        {
+          "src": "/photos/atlanta/2026-05-09-atlanta-georgia/a-long-colourful-mural-beside-the-road.webp",
+          "alt": "A long colourful mural beside the road.",
+          "caption": "A long colourful mural beside the road.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-09",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "Pink clouds at the end of the day",
+      "date": "2026-05-11",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Pink and purple evening clouds stretching above the city skyline."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-05-11-atlanta-georgia/pink-and-purple-evening-clouds-stretching-above-the-city-skyline.webp",
+          "alt": "Pink and purple evening clouds stretching above the city skyline.",
+          "caption": "Pink and purple evening clouds stretching above the city skyline.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-11",
+          "location": "Atlanta, Georgia"
+        }
+      ]
+    },
+    {
+      "title": "The skyline after midnight",
+      "date": "2026-05-13",
+      "location": "Atlanta, Georgia",
+      "paragraphs": [
+        "Illuminated city towers beneath a dark night sky."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/atlanta/2026-05-13-atlanta-georgia/illuminated-city-towers-beneath-a-dark-night-sky.webp",
+          "alt": "Illuminated city towers beneath a dark night sky.",
+          "caption": "Illuminated city towers beneath a dark night sky.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2026-05-13",
+          "location": "Atlanta, Georgia"
         }
       ]
     }
