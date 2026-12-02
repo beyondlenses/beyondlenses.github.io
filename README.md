@@ -3,7 +3,7 @@
 A personal travel photo journal with a world map, dated photo essays, country filters,
 and a keyboard-accessible viewer. Works on desktop and mobile.
 
-The site contains **28 albums across 15 countries**, with **3,423 selected photographs**.
+The site contains **28 albums across 15 countries**, with **3,460 selected photographs**.
 
 | Album | Photographs | Dates | Places |
 | --- | ---: | --- | --- |
@@ -18,6 +18,7 @@ The site contains **28 albums across 15 countries**, with **3,423 selected photo
 | Along the coast of Victoria | 130 | 2025-11-10–2025-11-18 | Melbourne · Williamstown · St Kilda · Great Ocean Road |
 | Britain, from stone to skyline | 176 | 2025-08-10–2025-08-18 | Glasgow · Edinburgh · London |
 | Sonar Bangla | 79 | 2022-02-26–2025-07-13 | Mandarmani · Bolpur · Santiniketan · Surul · Raipur |
+| California | 134 | 2023-04-08–2025-06-27 | Berkeley · San Francisco · Marin County |
 | Turkey, from coast to Cappadocia | 189 | 2025-04-26–2025-05-10 | İstanbul · the Aegean · the Mediterranean · Cappadocia |
 | Daily life in Toronto | 399 | 2023-12-29–2025-04-25 | Toronto, Ontario |
 | Around Ontario | 130 | 2024-03-24–2025-02-17 | Ontario |
@@ -31,7 +32,6 @@ The site contains **28 albums across 15 countries**, with **3,423 selected photo
 | Nagaland | 158 | 2023-12-08–2023-12-13 | Dimapur · Kisama · Dzükou · Kohima · Dzüleke · Khonoma |
 | Singapore | 175 | 2019-07-15–2023-10-18 | Marina Bay · Chinatown · Kent Ridge · Southern Islands |
 | Vietnam, from lanterns to terraces | 146 | 2023-05-27–2023-06-01 | Mỹ Sơn · Hội An · Huế · Ninh Bình · Sa Pa · Hà Nội |
-| California | 97 | 2023-04-08–2023-05-07 | Berkeley · San Francisco · Marin County |
 | Hente Dekho Kolkata | 58 | 2021-10-02–2022-12-22 | Kumortuli · Hooghly riverfront · College Street · Metcalfe Hall · Park Street |
 | Sikkim | 61 | 2022-04-01–2022-04-03 | Gangtok · Tsomgo Lake · Nathu La · Teesta Valley |
 | Malaysia, beyond the city lights | 113 | 2019-10-12–2019-11-25 | Melaka · Kuala Lumpur · Penang · Langkawi |

@@ -9,7 +9,7 @@
   "demo": false,
   "photoStorage": "r2",
   "startDate": "2023-04-08",
-  "endDate": "2023-05-07",
+  "endDate": "2025-06-27",
   "showChapterIndex": false,
   "cover": {
     "src": "/photos/california/2023-05-07-san-francisco-bay/san-francisco-from-the-ferry.webp",
@@ -1084,6 +1084,460 @@
           "height": 1500,
           "capturedOn": "2023-05-07",
           "location": "San Francisco Bay · San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "Back on the cable car streets",
+      "date": "2025-06-21",
+      "location": "San Francisco",
+      "paragraphs": [
+        "Cable cars climb through the city centre beneath rows of old facades."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-21-san-francisco/people-waiting-beside-a-cable-car-beneath-tall-city-buildings.webp",
+          "alt": "People waiting beside a cable car beneath tall city buildings.",
+          "caption": "People waiting beside a cable car beneath tall city buildings.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-21",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-21-san-francisco/a-cable-car-travelling-along-a-tree-lined-san-francisco-street.webp",
+          "alt": "A cable car travelling along a tree-lined San Francisco street.",
+          "caption": "A cable car travelling along a tree-lined San Francisco street.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-21",
+          "location": "San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "A passing street performance",
+      "date": "2025-06-22",
+      "location": "San Francisco",
+      "paragraphs": [
+        "Public transport and a bright costume bring movement and colour to the pavement."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-22-san-francisco/a-brown-and-yellow-cable-car-seen-across-a-bike-rack.webp",
+          "alt": "A brown and yellow cable car seen across a bike rack.",
+          "caption": "A brown and yellow cable car seen across a bike rack.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-22",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-22-san-francisco/a-person-in-a-bright-orange-and-gold-costume-on-a-city-pavement.webp",
+          "alt": "A person in a bright orange and gold costume on a city pavement.",
+          "caption": "A person in a bright orange and gold costume on a city pavement.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-22",
+          "location": "San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "Streetcars and a late meal",
+      "date": "2025-06-23",
+      "location": "San Francisco",
+      "paragraphs": [
+        "A yellow streetcar passes old facades before a simple meal at a red tabletop."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-23-san-francisco/a-corner-street-and-crosswalk-framed-by-old-city-buildings.webp",
+          "alt": "A corner street and crosswalk framed by old city buildings.",
+          "caption": "A corner street and crosswalk framed by old city buildings.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-23",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-23-san-francisco/a-yellow-heritage-streetcar-passing-a-long-stone-facade.webp",
+          "alt": "A yellow heritage streetcar passing a long stone facade.",
+          "caption": "A yellow heritage streetcar passing a long stone facade.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-23",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-23-san-francisco/a-foil-wrapped-takeaway-meal-on-a-red-tabletop.webp",
+          "alt": "A foil-wrapped takeaway meal on a red tabletop.",
+          "caption": "A foil-wrapped takeaway meal on a red tabletop.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-23",
+          "location": "San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "A tower and a cup of tea",
+      "date": "2025-06-24",
+      "location": "San Francisco",
+      "paragraphs": [
+        "The repeating windows of a tall building give way to a small street-side detail."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-24-san-francisco/repeating-arched-windows-on-a-tall-stepped-city-tower.webp",
+          "alt": "Repeating arched windows on a tall stepped city tower.",
+          "caption": "Repeating arched windows on a tall stepped city tower.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-24",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-24-san-francisco/a-cup-of-bubble-tea-held-above-a-city-pavement.webp",
+          "alt": "A cup of bubble tea held above a city pavement.",
+          "caption": "A cup of bubble tea held above a city pavement.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-24",
+          "location": "San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "A foggy morning between conference sessions",
+      "date": "2025-06-25",
+      "location": "San Francisco",
+      "paragraphs": [
+        "Fog softens the skyline; a meal and one moment beside a research poster record the visit."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-25-san-francisco/a-tall-building-fading-into-fog-above-low-city-rooftops.webp",
+          "alt": "A tall building fading into fog above low city rooftops.",
+          "caption": "A tall building fading into fog above low city rooftops.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-25",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-25-san-francisco/a-platter-of-rice-salad-fries-and-bread-on-a-red-table.webp",
+          "alt": "A platter of rice, salad, fries and bread on a red table.",
+          "caption": "A platter of rice, salad, fries and bread on a red table.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-25",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-25-san-francisco/beside-a-research-poster-at-a-conference.webp",
+          "alt": "Beside a research poster at a conference.",
+          "caption": "Beside a research poster at a conference.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-25",
+          "location": "San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "Caltrain platforms",
+      "date": "2025-06-26",
+      "location": "San Francisco Bay Area",
+      "paragraphs": [
+        "Red and white electric trains stand beside long platforms beneath overhead lines."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-26-san-francisco-bay-area/a-long-platform-between-red-and-white-caltrain-carriages.webp",
+          "alt": "A long platform between red and white Caltrain carriages.",
+          "caption": "A long platform between red and white Caltrain carriages.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-26",
+          "location": "San Francisco Bay Area"
+        },
+        {
+          "src": "/photos/california/2025-06-26-san-francisco-bay-area/rounded-red-and-white-electric-caltrain-units-beside-the-platform.webp",
+          "alt": "Rounded red and white electric Caltrain units beside the platform.",
+          "caption": "Rounded red and white electric Caltrain units beside the platform.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-26",
+          "location": "San Francisco Bay Area"
+        }
+      ]
+    },
+    {
+      "title": "Sunny corners downtown",
+      "date": "2025-06-27",
+      "location": "San Francisco",
+      "paragraphs": [
+        "Narrow corners, theatre signs and a large coloured facade lead toward the Civic Center."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-small-yellow-open-touring-car-passing-a-city-storefront.webp",
+          "alt": "A small yellow open touring car passing a city storefront.",
+          "caption": "A small yellow open touring car passing a city storefront.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-narrow-corner-building-with-a-clock-above-its-entrance.webp",
+          "alt": "A narrow corner building with a clock above its entrance.",
+          "caption": "A narrow corner building with a clock above its entrance.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/trees-beside-a-modern-geometric-building-facade.webp",
+          "alt": "Trees beside a modern geometric building facade.",
+          "caption": "Trees beside a modern geometric building facade.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/the-golden-gate-theatre-sign-above-a-busy-street-corner.webp",
+          "alt": "The Golden Gate Theatre sign above a busy street corner.",
+          "caption": "The Golden Gate Theatre sign above a busy street corner.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-large-multicoloured-geometric-design-covering-a-building-wall.webp",
+          "alt": "A large multicoloured geometric design covering a building wall.",
+          "caption": "A large multicoloured geometric design covering a building wall.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-stone-civic-building-beneath-a-flag-and-clear-blue-sky.webp",
+          "alt": "A stone civic building beneath a flag and clear blue sky.",
+          "caption": "A stone civic building beneath a flag and clear blue sky.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/san-francisco-city-hall-at-the-far-end-of-a-tree-lined-street.webp",
+          "alt": "San Francisco City Hall at the far end of a tree-lined street.",
+          "caption": "San Francisco City Hall at the far end of a tree-lined street.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "Facades and a sculptural courtyard",
+      "date": "2025-06-27",
+      "location": "San Francisco",
+      "paragraphs": [
+        "Broad civic architecture and blue sculptures give way to hotel fronts and painted storefronts."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-long-pale-civic-facade-beneath-overhead-transit-wires.webp",
+          "alt": "A long pale civic facade beneath overhead transit wires.",
+          "caption": "A long pale civic facade beneath overhead transit wires.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/large-blue-sculptures-in-a-courtyard-with-a-geometric-tiled-floor.webp",
+          "alt": "Large blue sculptures in a courtyard with a geometric tiled floor.",
+          "caption": "Large blue sculptures in a courtyard with a geometric tiled floor.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/the-golden-gate-theatre-s-rounded-corner-tower.webp",
+          "alt": "The Golden Gate Theatre’s rounded corner tower.",
+          "caption": "The Golden Gate Theatre’s rounded corner tower.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-broad-downtown-street-lined-with-old-facades-and-overhead-wires.webp",
+          "alt": "A broad downtown street lined with old facades and overhead wires.",
+          "caption": "A broad downtown street lined with old facades and overhead wires.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-colourful-painted-storefront-and-palm-tree-beside-the-street.webp",
+          "alt": "A colourful painted storefront and palm tree beside the street.",
+          "caption": "A colourful painted storefront and palm tree beside the street.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "The bay beneath low clouds",
+      "date": "2025-06-27",
+      "location": "San Francisco waterfront",
+      "paragraphs": [
+        "Low clouds settle around the Golden Gate Bridge while sandy paths lead away from the water."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-27-san-francisco-waterfront/the-golden-gate-bridge-across-a-dark-bay-beneath-low-clouds.webp",
+          "alt": "The Golden Gate Bridge across a dark bay beneath low clouds.",
+          "caption": "The Golden Gate Bridge across a dark bay beneath low clouds.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco waterfront"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco-waterfront/a-sandy-path-between-low-plants-near-the-waterfront.webp",
+          "alt": "A sandy path between low plants near the waterfront.",
+          "caption": "A sandy path between low plants near the waterfront.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco waterfront"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco-waterfront/a-road-bridge-and-tunnel-entrance-beside-the-waterfront.webp",
+          "alt": "A road bridge and tunnel entrance beside the waterfront.",
+          "caption": "A road bridge and tunnel entrance beside the waterfront.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco waterfront"
+        }
+      ]
+    },
+    {
+      "title": "Gardens at dusk",
+      "date": "2025-06-27",
+      "location": "San Francisco",
+      "paragraphs": [
+        "A quiet garden and reflective pond fill the last light before the bus ride back."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-garden-path-winding-past-rocks-and-tall-trees-at-dusk.webp",
+          "alt": "A garden path winding past rocks and tall trees at dusk.",
+          "caption": "A garden path winding past rocks and tall trees at dusk.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/trees-and-garden-plants-reflected-in-a-still-pond.webp",
+          "alt": "Trees and garden plants reflected in a still pond.",
+          "caption": "Trees and garden plants reflected in a still pond.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-green-and-yellow-city-bus-waiting-beside-the-pavement.webp",
+          "alt": "A green and yellow city bus waiting beside the pavement.",
+          "caption": "A green and yellow city bus waiting beside the pavement.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/yellow-handrails-inside-a-city-bus.webp",
+          "alt": "Yellow handrails inside a city bus.",
+          "caption": "Yellow handrails inside a city bus.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        }
+      ]
+    },
+    {
+      "title": "Union Square after dark",
+      "date": "2025-06-27",
+      "location": "San Francisco",
+      "paragraphs": [
+        "The column above Union Square and blue-lit rooflines lead back to a brick-walled lobby and an old lift."
+      ],
+      "layout": "editorial",
+      "photos": [
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/the-union-square-column-and-surrounding-buildings-lit-at-night.webp",
+          "alt": "The Union Square column and surrounding buildings lit at night.",
+          "caption": "The Union Square column and surrounding buildings lit at night.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/blue-roofline-lights-above-a-downtown-street-after-dark.webp",
+          "alt": "Blue roofline lights above a downtown street after dark.",
+          "caption": "Blue roofline lights above a downtown street after dark.",
+          "width": 2000,
+          "height": 1506,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/a-brick-walled-hotel-lobby-with-dark-wood-furniture.webp",
+          "alt": "A brick-walled hotel lobby with dark wood furniture.",
+          "caption": "A brick-walled hotel lobby with dark wood furniture.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
+        },
+        {
+          "src": "/photos/california/2025-06-27-san-francisco/an-old-lift-doorway-with-a-large-monochrome-photograph-inside.webp",
+          "alt": "An old lift doorway with a large monochrome photograph inside.",
+          "caption": "An old lift doorway with a large monochrome photograph inside.",
+          "width": 1506,
+          "height": 2000,
+          "capturedOn": "2025-06-27",
+          "location": "San Francisco"
         }
       ]
     }
